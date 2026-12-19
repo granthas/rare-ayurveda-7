@@ -1,0 +1,492 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-commentaryonhind00wise-text/commentary-on-the-hindu-system-of-medicine.html">
+<link rel="prev" href="preliminary-remarks.html">
+<link rel="next" href="chapter-v.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e8ec730c0f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. COMMENTARY ON THE HINDU SYSTEM OF MEDICINE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-commentary-on-the-hindu-system-of-medicine" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. COMMENTARY ON THE HINDU SYSTEM OF MEDICINE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Commentary on the Hindu System of Medicine (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY REMARKS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. COMMENTARY ON THE HINDU SYSTEM OF MEDICINE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="commentary-on-the-hindu-system-of-medicine.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. COMMENTARY ON THE HINDU SYSTEM OF MEDICINE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-commentary-on-the-hindu-system-of-medicine" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 COMMENTARY ON THE HINDU SYSTEM OF MEDICINE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii-therapeutics.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK III. THERAPEUTICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BOOK IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-commentary-on-the-hindu-system-of-medicine" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 COMMENTARY ON THE HINDU SYSTEM OF MEDICINE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-commentary-on-the-hindu-system-of-medicine">Chapter 1: COMMENTARY ON THE HINDU SYSTEM OF MEDICINE<a class="headerlink" href="#chapter-1-commentary-on-the-hindu-system-of-medicine" title="Permanent link">&para;</a></h1>
+<h2 id="11-commentary-on-the-hindu-system-of-medicine">1.1 COMMENTARY ON THE HINDU SYSTEM OF MEDICINE<a class="headerlink" href="#11-commentary-on-the-hindu-system-of-medicine" title="Permanent link">&para;</a></h2>
+<p>AND DUTIES OF TEACHERS ; OF THE CHARACTER AND DUTIES OF</p>
+<p>PUPILS; OF THE DUTIES OF THE PHYSICIAN, ATTENDANTS, AND</p>
+<p>PATIENT ; AND OF THE RECOMPENCE OF PRACTITIONERS.</p>
+<p>CHAPTER I.</p>
+<p>Origin and History of Medicine. In the sacred works of the Hindus it is recorded that the four immortal Védas*, named Rig, Yajur, Sáma, and Atharva were received from Bramhá, one having been produced from each of his four mouths. These works were the original code of divine legislation, and contained all the knowledge required by mankind during the Satya Yuga†, or the first age, during which man remained prosperous, virtuous, happy, and free from disease. In the second age, or Treta Yuga, a third of mankind were reprobate; and disease appeared, life was curtailed, and memory impaired. * From ved, to know. Besides the four Vedas, the Hindús have other sacred records; as the Shastres, or commentaries upon the Vedas, nowthe great rule of faith. Eighteen of the most celebrated Puranas werewritten by Vyása, the “compiler,” an inspired Brahman, one of the sevenimmortal be celebrated Pandits such as Paila, Vaisam Payana, Jaymini, and Súmantú. Besides these, the Hindús have numerous other commentators of their sacred works. † From Satya, truth and Yuga, age. In the third age, or Dwápara Yuga, half of the human race were depraved ; and during the Káli Yuga, the present age, the corruption of mankind was such as to cause a still farther curtailment of life, and embittered it by numerous diseases. Bramha, however, had such compassion on man's weakness and suffering, that, he produced a second class of sacred books called Upavédas*, one of which named Ayur-veda, which was intended to teach the proper manner of living in this world, by preventing and curing diseases in the present state; and while the individual thus enjoyed health he may perform the various purposes of this world, and thereby ensure his happiness and prosperity in another state. Other Shastres say that this Ayur-veda was obtained from Siva. It is the sacred medical record of the Hindus; and is of the highest antiquity, and authority. This work is said to have consisted of one thousand sections, of a hundred stanzas each, or a lack of verses (slokas). Bramha, pitying the weakness and suffering of mankind, and the impossibility of their learning so large a work, abridged it, and divided it into eight parts (tantra). Little of the original work has escaped the destructive ravages of time. Fragments only have been preserved, in the works of commentators ; but, as all their information on the science was derived from what was considered the full and true account of every branch of the healing art, we are enabled, through their works, to judge of the arrangement of the great original : these divisions are as follows :---- 1st.-Salya, Surgery, included the mode of removing external substances accidently introduced into the body, as grass, wood, stones, iron, earth, bones, hair, and nails. Pus, which has not been evacuated, and also the means of removing the dead child from its mother ; of healing wounds inflicted by sharp instruments, as knives; of applying bandages, and using surgical instruments, in the different operations ; of applying escharotics and fire ; and of the treatment of different kinds of inflammation, abscesses, and other surgical diseases. 2nd.-Sálákya, includes the description and the treatment of external and organic diseases of the eyes, ears, mouth, nose, and other diseases which are situated above the clavicles. These two divisions constitute the surgical diseases of modern schools.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">1</a></sup> 3rd.—Káyachikitsá. That is describes the diseases which affect the whole body; as fevers, dysentery (otesára), hematemisis (raktapeta), consumption (soshá), mania (unmada), epilesy (apasnara), Leprosy (kusta), diabetes, (bamutra), gonorrhæa (maha), and other diseases of the same kind. This may be considered as constituting the practice of Physic. 4th.-Bhutavídya, or the means of restoring the deranged faculties of the mind, supposed to be produced by demoniacal possessions; as by the anger of the God's (Devtas), devils (asurs), or another kind of devils (gandarba), demigods or devils (Jaksha), giants resembling devils (rakshas), spirits of dead men (petrigriha), and other kinds of devils (pihochas). These various demigods, when enraged, were supposed to enter into the person, and produce the various diseases of the mind ; which could only be removed by prayers, medicines, ablutions, and offerings to the offended deity. 5th.-Kaumárabhritya, comprised the treatment of Infants, the effects of bad milk and improper diet ; the nature of infant diseases, including those produced by the displeasure of certain demigods (Graha)*. In this division also was included the treatment of wet-nurses when their milk was bad. 6th.-Agadatantra. In this division the administration of antidotes for poisons was considered ; as for preventing the effects and diseases produced by mineral, vegetable, and animal poisons; as the bites of dangerous serpents, insects, &amp;c. 7th.-Rasáyanatantra treated of those medicines which cure diseases in general, and restore youth, beauty, and happiness. This division embraced chemistry, or more properly alchemy; as the chief end of the chemical combinations described in it are mostly metallurgic, and the intention was to discover the universal medicine, the panacea that would render health permanent and life perpetual. Such a medicine was supposed to preserve the energies of youth, strengthen memory, lengthen life, and prevent as well as cure diseases. 8th .-- Vájíkarana-tantra. This division made known the best means of increasing the human race, by pointing out the mode by which tone was given to the weakened organs of generation, when the sensibility of these parts became diminished or deranged. These remarks, on the division of this most ancient work, as given<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">2</a></sup> in Susruta, &amp;c., are the only parts which have come down to us. They afford the most incontestable evidence of the Hindú Medical writings having been the result of observation and experience; although the authors assigned a divine origin to them, in order to increase the respect paid to the books, and to themselves. They thus seem to have arranged the diseases according to the frequency of the assistance required from the art, and in the order in which the knowledge of medicine naturally advanced. The sacred Ayar Veda contained also a description of the structure of the human body obtained from dissection ; an account of the causes and diseases to which it is subject, reduced to a systematic form ; the enumeration of many useful remedies ; and the precepts for preserving health, and curing diseases. In some of the shastres (Charaka, Susruta) it is stated that Bramha first instructed Dakhsa the Prajapati, the father of Durga, in the Ayur Veda, as he was an ocean of wisdom. He wrote a book named the Chikitsa-Darshana, and by him it was communi cated to the two Ashwins, or offspring of the Sun (Surja). Others say that Bramha gave the Ayur Veda to Surja, who like the Phoebus of the Greeks, was supposed to be the fountain of medical knowledge among the Hindus. The Ashwins became the medical attendants of the Gods, wrote works on medicine named Chikitsa-ratnatantra, and the Bramhagya. By their remarkable cures, the Ashwins became very celebrated. When the fifth head of Bramha was cut off by Bayraba, it was joined again by them, so great was their knowledge of Surgery. They also cured immediately the wounds in the battle between the Gods (devtas), and giants (asura). Indra. had another opportunity of judging of their knowledge by their curing his paralytic arm. Many other remarkable cures were accomplished by the two Ashwins. On witnessing these effects Indra became desirous of examining the Ayur-veda, and he was taught by the Ashwins.</p>
+<p>Some time after this, mankind, in consequence of their wickedness, became divided into sects, ignorant, restless, unhappy, and afflicted with numerous painful, and dangerous diseases ; and as health is the origin of desire, virtue, holiness, riches, and external happiness, so disease diminishes strength, energy, faith, knowledge, holiness, and length of life. It also debilitates the senses, and defiles and destroys the soul.</p>
+<p>The sacred Sages (Munis) were grieved at a spectacle so melancholy, and, in order to search for a remedy, Bharadwaja, Atreya, with numerous sages, met in the Himaleya Mountains.</p>
+<p>According to Charaka their names were as follows :-- Angira, Jamadagni, Vasishto, Kasyapo, Bhrigu, Atreya, Gautama, Sánkhya, Pulastya, Nárada, Osita, Agasta, Bamadeva, Markandeya, Aswanúyan Parikshi, Bhikshuratreya, Bharadwaja, Kapinjala, Viswamitra, Aswaranya, Bhargaba, Chyabana, Obhijit, Gargya, Sandilya, Kaundilya, Abarkshi, Devala, Galavo, Sankritya, Vaijavapi, Kusika, Vadarayana, Barisa, Saraloma, Kapya, Katyayana, Kankayana, Kuikasaey, Dhauma, Marichi, Casyapo, Sarkarakshyo, Hiranyakshyo, Lokakshya, Paingi, Saunaka, Sakuneya, Maitreyao, Gautamayani* and others. These holy sages were distressed at the sight of the weakness and sufferings of mankind, which had increased to such a degree, that they saw, with the eyes of their understandings, that the only method of removing such calamities was by the assistance of Indra. These prophets resolved to send one of their number to the thousand eyed Indra in Heaven, to make known to him the condition of mankind. Bharadwaja agreed to go to Indra to acquire a knowledge of medicine. He went, and beheld him resplendant like fire, and by the following prayer propitiated his favor : Oh ! king of the Gods ! created for the salvation of mankind, I have been sent by the sages of the earth, to ask your assistance. Take pity on the weakness and infirmities of man, and teach us the Ayurveda. Indra was pleased to grant the prayer of the petitioner, and enlighten him in the precepts of the science of medicine ; as, from his acquirements, these alone were required to be imparted. These precepts embraced an enumeration of the causes, symptoms, and the properties of medicines for those in health, as well as in sickness. With this knowledge of Ayur-veda, the sage returned, and related to the Rishis the principles which he had thus acquired. These consisted of :---</p>
+<p>General character of every thing (Sámana.)</p>
+<p>Classification (Visesa.)</p>
+<p>Elements (Drabya.)</p>
+<p>Qualities (Guna.)</p>
+<p>Actions (Karma.)</p>
+<p>Combinations (Sanjoga.) By means of such a knowledge, the Rishis remained healthy. and happy. Among these Atreya imparted the knowledge which he had thus acquired to his pupils, for the good of mankind; among these, the chief were Agnibesa, Bhela, Jatukarna, Parasaro, Harita, and Kshyarapani.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">3</a></sup> The understandings of these sages being opened, by the instruction they received, and they distinguished the peculiarities of diseases, the qualities of medicines, and gained much distinction by the cures they performed. They are said to have lived in health to a very old age. These sages wrote works called by their own names, as Agnibesatantra, Bhelatantra, Jatukarnusanhita, Purasárasanhíta, Haritasanhíta and Kshyarapanitantra. These works were read before the assembly of the sages (Rishis), who were so much pleased with their arrangement, and the instruction conveyed, that with a noise which reached to Heaven they resounded the praises of the authors. Aquibesa was clared to have produced the best practical work, and after it was corrected by Charaka it received his name. He therefore became the instructor of practitioners upon earth, as the Prajapati were in Heaven; and this is the most ancient and the most celebrated Hindú Médical work. As it is arranged in the form of dialogues between the master and his pupils, the plan is desultory ; for although it follows the division into eight parts of the Ayur Véda, the subjects discussed seem naturally to have arisen at the conferences, between the master and students. Thus, the 1st division contains the Materia Medica, the arrangement, and the uses of Medicines, the rank of practitioners, the origin of medicine, &amp;c. The following may be offered as an example of the manner in which philosophical subjects are treated in one of the chapters of Charaka. They are the questions asked by the pupil Agnibesa, which were answered by Atreya their teacher. "What is the soul? How is it produced? What is the cause of the formation of the body? Is the soul ignorant or wise? Is it eternal or destructable? What are the temperaments? What are the diseases? What are the proofs of the existance of the soul? Why do some pundits say that the soul is inert, independent, represses the passions (bhassi), omnipresent, and omnipotent? Why do they call the soul ketragan, or emanation of the deity? Why is it called witness of the actions of the body (Sáki)? If inert, why do we see its actions? If independent, why does it enter the body? When a represser of the passions (bhassi), why is it always desirous of enjoying the passions, and greaving over our misfortunes? If the soul is omnipresent, why does it not feel the pains of others? If omniscient why do we not see it in mountains, and hills, and other things? Does the soul exist before or after the formation of the body? If the soul is the science or witness, has it any other judge? How does it support the pains of disease? Do practitioners employ means to prevent disease, to cure them when present, and what is the treatment? What is the cause of pain in disease, and where is it situated ? How many kinds of pains are there ? How are the pains removed ?" The work of Charaka is of the highest rank ; but from the author's want of exact anatomical and pathological knowledge, his manner of treating the subject, and arrangement of diseases it is often obscure, although his descriptions may be accurate. In this work simple medicines are described, as well as their combinations. These remedies increased in number, and became more extravagant in their combinations, in the theraputical department of more modern works. In other works of authority, it is stated that when the Vedas were lost in the deluge they were recovered by the great serpent Ananta*, upon the thousand head of which the world rests. At the churning of the ocean by the gods (Devtas), and demons (Asuras), the water of the ocean was converted into milk, and then into butter, from which precious gifts (ratnas) were derived.</p>
+<p>Among these was Dhanwantari, the physician, or holy sage, the possessor of the water of life (Amrita†) drank by the immortals. Dhanwantari was instructed in the Ayur Véda by Indra, and practised medicine with great success in Heaven, and became celebrated there: But witnessing the ignorance and misery of mankind, and the frequency and fatality of the diseases which afflicted them, he descended upon earth to cure their maladies, and to instruct them in the means of preventing, as well as of curing diseases. He became king of Kasí, or Benares, and acquired much celebrity by the cures which he performed. The divine sages, aware of his great knowledge, and witnessing the misery of mankind in consequence of their ignorance, resolved to petition Dhanwantari to assist them.</p>
+<p>With this intention Oupudhnuba, Baiturana, Aurabhra, Poushkalabata, Karabirja, Goupuraa, Rukeeta, Susruta, were selected to visit Devadasa or Dhanwantari, king of Kasi, formerly the practitioner of Heaven. On their arrival at Benares, they found that Dhanwantari had retired to the Jungles. They followed him to his retirement, and as they approached him, after mutual salutations, they delivered the following address :--- " Deign Sovereign Ruler, to bestow upon us the power of preventing and curing the many diseases under which mankind is suffering, ---affecting their bodies (Sarira), tormenting their minds (Manah), and which, with the nu-</p>
+<p>* A devta also Vishnu; which is to say the end, endless, eternal, boundless.</p>
+<p>† Amrita, that which gives life. merous accidental (agunta) and natural diseases (swabhabika), distress them so much that they seem to be without friends.</p>
+<p>Their seeming destitution grieves us much, and we pray that you will bestow upon us a work to instruct us in the cause, the nature, and the cure of diseases; for retaining health, and for promoting the welfare of the soul in another world. Like scholars, we come to receive this information from you." Dhanwantari answered, "Your wishes shall be granted." The sages then informed their preceptor that as they were all of the same sect; one of them should ask the questions, and write down the answers required, and the others observe the answers. Susruta, son of Visámitra, a contemporary of Rama, was chosen to be the person to be instructed in Medicine. Dhanwantari said that Ayur-véda is for the cure of diseases, and for the preservation of health. But it is too voluminous to be recollected by the present degenerate race of mankind ; he therefore recommended Sursuta to abridge it, and to arrange it into parts, so as to be easily understood by every one who perused it with attention. The work which Susruta prepared is still preserved, and after Charaka, it is the oldest book in Medicine which the Hindús possess, and is still of high authority. The manner in which it was produced is as follows :--- Dhanwantari asked his pupils, on what shall I first lecture? They answered, on Surgery; because formerly there were no diseases among the gods, and wounds were the first injuries which required treatment. Besides the practice of surgery is more respected, as affording immediate relief, and is connected with the practice of medicine ; although the latter has no connexion with surgery. This was agreed to; and we find the explanation of the eight parts of Avur-véda, in six Books of Susruta, as follows :---</p>
+<p>1st.—Surgery (Sútra Sthána), in which is considered the origin of medicine ; the rules for teaching, the duty of practitioners, the selection and uses of instruments and medicines, the influence of the weather on health, and the practice to be followed after surgical operations. Then follows the description of the diseases of the humours and surgical diseases; the restoration of defective ears and noses ; and the removal of extraneous substances which have entered the body; the different stages of inflammation with their treatment, different forms of wounds and ulcers, and the regimen of patients labouring under surgical diseases. The description of good and bad diet; of prognosis; the kind of messengers to be employed by the sick ; and of diseases,<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">4</a></sup> produced by the deranged actions of the senses, and of incurable diseases. Then follows the preparations required for accompanying a rajah in war, the duty of the practitioners, the difference of climates, the different classes of medicines according to their sensible qualities, a description of the fluids, and of the different preparations, and articles of food. These subjects are treated of in forty-six chapters. 2nd.-Nosology (Nidána Sthána) the description and Diagnosis of diseases produced by vitiated humours, or derangements of blood, bile, wind, and phlegm. The symptoms and causes of Rheumatic diseases, of piles, stone, fistulo-in-ano, leprosy, diabetes, gonorrhœa, and ascitis; the symptoms of unnatural presentations in midwifery, large internal abscesses, erysipelas, scrofula, hydrocele, venereal diseases, and diseases of the mouth. These subjects are considered in sixteen chapters. 3rd.—Anatomy (Saríra Sthána), or structure of the body. The description of the soul, and the elementary parts of the body; of puberty ; of conception ; of the growth of the different parts of the body; of bleeding; of the treatment of pregnancy, and of infants. This division has ten chapters. 4th.-Therapia (Chikitsa Sthána), in which the exhibition of medicines, the history of inflammations, the treatment of fractures, rheumatic diseases, piles, stone, fistula-in-ano, leprosy, diabetes, and dropsy are given : the manner of extracting the child in unusual positions, the remedies for restoring health and strength, and for prolonging life; the means of preventing diseases; the use of clysters; and of errhines, and the use of the smoke of different substances. These are considered in forty different chapters. 5th.—Toxocology (Kalpa Sthána).</p>
+<p>The means of distinguishing poisoned food, and descriptions of different mineral, vegetable, and animal poisons, with their antidotes is given under this head.</p>
+<p>This division is treated of in eight chapters. 6th.-The supplementary section (Locales Uttara Sthána) includes various local diseases ; as those of the eye, nose, ears, and head, with their treatment ; the symptoms and treatment of fever, and its varieties ; dysentery ; consumption ; gulma ; diseases of the heart; jaundice; discharges of blood, and fainting. This is followed by the treatment of intoxication, of cough, hiccough, asthma, hoarseness of voice, worms, sterterous vomiting, cholera, dispepsia, and disuria. It also treats of madness, epilepsy, apoplexy, the different tastes of substances with their effects ; the means of retaining health, and the different opinions of practitioners regarding the humours. These subjects are treated in sixty-six chapters. It thus appears that the ancient commentators on the ayur-veda did not allow the prejudices that now exist against touching the dead Body, to interfere with that important and necessary branch of knowledge, which can alone be acquired by dissection. The Charaka and Susruta are the ground work of the more recent medical systems; in which their authors have uniformly adhered to the classification, and general details of the originals. But these imitators being ignorant of anatomy, and the usual causes of diseases, are still more defective in their descriptions particularly when they did not follow the more ancient writers. It was by means of the works of Charaka and Susruta that all the sages (Munis) are alleged to have been instructed in medicine; and the variety of opinion to be found in the treatises they afterwards wrote, was in consequence of the shortness of their compilations, their poetical form, and the great extent and difficulty of the subject. These Sages are said to have practised medicine as a means of accomplishing much good to mankind; and they became famous by the number of lives which they saved. Those who were taught by Charaka, became Physicians; and the followers of Susruta, Surgeons. Charaka is superior to Susruta in the accuracy of his descriptions, in the classification of diseases, and in the plan of treatment which he recommends. While Susruta is principally celebrated for his anatomical descriptions, and judicious principles of surgery which his work contains. To such authorities the Hindu practitioners invariably looked, to the entire neglect of that careful and continued examination of the progress of diseases, by which alone their true nature, and successful treatment are discovered.</p>
+<p>The works of these commentators embraced the whole system, and the erroneous principles upon which their theoretical speculations were built is not detected, in consequence of the contracted space occupied in their descriptions, which discard minute observations on disease, or specific details regarding the opinions of others. The two following Medical works deserve to be mentioned here. Babhata compiled a treatise called Ostongo-reedoya. This was principally taken from Charaka and Susruta. The manner of treating the subject, and the arrangements are much the same.</p>
+<p>It is written in a clear style, and the author explains passages which were not before understood, in the original works. About three hundred years ago, a compilation was made from all the most celebrated medical works, and called Baboprukasa.</p>
+<p>The author collected all that was most precious from the works left by other sages, and named the work after himself. By its clearness, and excellent arrangement this work explains the difficulties of the more ancient medical shastres, forgotten, and corrupted.</p>
+<p>This work was compiled for the use of practitioners, and is prefered by them, as it gives an admirable account of all the practical parts of the Hindu medical science.</p>
+<p>CHAPTER II.</p>
+<p>Rank of Practitioners, and Duties of Teachers.</p>
+<p>In the Puránas it is stated that a young woman of the Vaisya caste, called Ambá, was serving as a menial to Galaba, the Muni. He was much pleased with her, and while blessing her, informed her, that she would have a beautiful and respected son. She told this to her parents, who asked the sage how that could be, as she was not married; and that the birth of a child would bring disgrace upon the whole family. The sage told them that it would be so; that the child should be called Virabhadra (very fortunate), that he would be much respected, and his profession would be that of medicine. This child was the first of the Vaidya, * or Medical caste. His thirteen sons were taught by the sacred Sages the works they had written, and they became most learned pundits, and skilful physicians. It is from their descendants that the Hindu physicians are derived, and now form the caste of Vaidhyas. These physicians have free access to various shastres, or commentaries on the sacred writings. Brahmans learn the medical shastres for their advantage; Khetriyas for the benefit of their health, and Vaidyas for their</p>
+<p>The two first castes are not allowed to receive any subsistence. pecuniary recompense for their assistance to the sick. Other castes may learn the medical works when they are honest, learned, and men of good descent. Even those of the degraded Sudra caste may be taught the Ayur-veda, under such circumstances. Teacher. "The feet of the Teacher is the origin of all happiness, and, like a light in a dark room, he will illuminate the contracted, and dark mind of the pupil; or, as quicksilver, properly mixed with other metals and exposed to heat, will be changed to gold, so will the words that come out of his mouth be pure and valuable."<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">5</a></sup> In the ancient works it is stated that the teachers of the medical profession were Rishis, or Ascetic sages. They conveyed their instruction in the form of lectures, which were delivered in open public places, at which many students attended. These sages travelled about with their pupils, curing diseases, so as to afford them the means of witnessing the effects of different manners and customs, and different medicines, climates, and forms of diseases.</p>
+<p>The pupils kept notes of these lectures, and many of these compilations are still in existence. At present the Teacher instructs three or four pupils, in many cases his relations, who are maintained at their own houses. other cases the Teacher supports them. They continue five or six years reading the shastres, seeing the preparation of medicines, and their employment, for the cure of the sick. The teacher in many cases receives no emolument from his pupils, being content with the honor and merit of bestowing knowledge.</p>
+<p>This merit is considered to be of the very first order; procuring for him renown in this world, and the highest benefits in a future state.</p>
+<p>In most cases however, an allowance is made to such Teachers by their rich neighbours. "A good teacher is like rain falling upon the germinating seed, and should possess the following qualifications :--- A perfect knowledge of the shastres, joined to extensive practical knowledge and skill. He should be kind and humble to every one; he should have no defects of body, and should always be ready to expose the good, rather than the bad qualities of others ; he should be clean and neat in his person, and possess and exhibit to his pupils all kinds of medicines and instruments. He should always be increasing his knowledge of books, and should neither be angry by the improprieties of others, nor fatigued by their importunities. He should be kind and considerate to his pupils and be able to explain the most complicated statements, in the simplest, and most perspicuous language. Such a person as this, who instructs a pupil, when of good parentage, is like the seasonable cloud and rain upon the corn field, which quickly matures its valuable produce." "Such a man is not therefore aged, though his hair is gray. The Gods considered as aged, the person who, though young in years, has read, and understands the vedas. As an elephant made of wood, or an antelope made of earth, such is an unlearned Brahman : who has nothing but the name." (Menu, p. 44. and 156 157.) Should a Teacher give improper instructions to his pupil, or peruse with him bad books, he will bear the weight of the sin of his pupil, and the seeds which he sows will not produce good fruits. These vaidya teachers are often more learned, and have less pride than the Brahmans.* "They are usually poets, grammarians, rhetoricians and moralists ; and may be esteemed in general the most virtuous, and amiable of the Hindus. Instead of the vedas, they study the Ayur ved, and Rajaniti, or instruction of Princes, and instead of law, the Nitisastras, or general system of Ethics. Their Sahitya, or Cavya Sastra, contains innumerable poems written chiefly by physicians, which supplies the place of the Puranas, since they contain all the stories of the Ramayan, Bharata, and Bhagawata : they have access to many treatises of Alankára or rhetoric, with a variety of works in modulated prose ; to the Nátaka, which answers to the Gandharvaveda, consisting of regular dramatic pieces, in Sanscrit and Prakit. Besides which they usually get by heart some entire dictionary and grammar."</p>
+<p>CHAPTER III.</p>
+<p>Character and duties of Pupils. Brahmans should teach the sons of Brahmans, of Khetriyas, and of Vaidyas, who belong to the third order of Hindu castes. The last are the professed, though not the exclusive medical class among the Hindus. Other shastus state that a Khetriya should teach the son of a Khetriya, and Vaidyas a Vaidya, &amp;c. " In all cases the Medical student should be the son of a respectable and ancient family, who is either the son of a practitioner, or of one who respects the medical profession. He should be inquisitive and observant, not covetous, zealous, or lazy; he should be a philanthropist, possess a generous heart, and his disposition should be amiable, and happy. The indications of such qualifications are, an agreeable voice, a small tongue, eyes, and nose straight, with thin lips, short teeth, which do not expose the gums, and thick hair which retains its vigour."</p>
+<p>"With such qualifications even the son of the Sudra may be taught<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">6</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">7</a></sup> Rajah, and after death the Teacher will go to the heaven of Indra (Indraloka). The successful student should be active in his duties, and not fatigued by his studies, he should possess gravity, a good memory, acute senses, and considerable acquirements. Without such qualifications and indications the youth should be rejected. These students of medicine enter their names as the pupils of some celebrated Brahman or Vaidya, who teach the science of medicine. When the student has learned one branch of the medical art, or that followed by his Father, he is not allowed to change it for another branch, although he can change his profession at any time. A fortunate day is to be selected for the pupil to commence reading the shastres. On that occasion he is to be clean in his person, and the place in which he is to study should be purified. A raised part of the room, a cubit square, is to be cleaned with cows' dung and strewed with Kusa grass, after which fire is to be placed upon it, with several kinds of sacred wood, upon which ghee is to be poured, while prayers (mantras) are repeated. The pupil while being initiated should stand near the fire with his face towards the east. The master (Guru) and other Brahmans are then to pray over some dried rice, and the Guru should sprinkle water over the assembly. He is then to place a Brahman on his right hand, over which he prays as he throws a mixture of curdled milk, honey, and ghee over the sacred fire.</p>
+<p>The scholar does the same, and his lesson begins. The Guru declares that he must henceforth discard lust, anger, covetousness, ignorance, laziness, vanity, pride, envy, revenge, cruelty, lying, and evil actions. He must always be engaged in the search after truth, and in the performance of good actions; he must be clean in his person, wear a humble and peculiar kind of co-oured clothes; and his beard and nails should not be cut during the period of his study. He must always respect his teacher and parents; put the dust of their feet upon his head, and obey them in every thing. He is thus addressed by the guru :--- "When I say you may eat, drink, sleep, and rise from bed, you must immediately obey. If the scholar does not perform all this he sins, his understanding will diminish, and his glory will be quenched." "Whatever I say you must believe, and carefully follow my instructions. You must be careful to act so as to please me, and if I do not acknowledge your good actions, I shall sin and my knowledge will be barren." " In the treatment of the diseases of Brahmans, Gurus, and the poor and helpless or people who come from a distance, you must be as careful as you would be of your own relations, by which you will make more friends, acquire virtue, wealth, and a good name. You must not be displeased at my treating you as a son, a servant, or a beggar, you must harbour no bad thoughts, you must be moderate in the indulgence of your appetites, and you must be contented with a small recompence. By night and by day your anxious desire should always be to consider how you are to cure the sick under your care. You will avoid bad company, and neither give medicines to a culprit who has been condemned by a Rajah, to a woman whose husband and guardians are absent, nor receive any thing but food from a wife, without the consent of the husband. You must avoid entering a house, as a medical man, without an invitation, you must walk slowly, without gazing, and observe deliberately, but you must only observe the patient, and the symptoms of his disease ; and you must not express the period of a fatal disease. You must not vaunt your own knowledge, for although the learned may be pleased, the ignorant will be angry at the exhibition of learning in such a situation. After visiting the sick, should the disease be complicated, you must detail the symptoms, and consult other physicians as to their nature and treatment." "As the shastres contain the precepts of numerous prophets and great physicians with their descriptions of diseases reduced to a proper order, you must study them with care ; by which the stupid and illiterate pupil will be instructed in his duties, and the intelligent and industrious in the manner in which that knowledge is to be improved and extended." " The shastres are not to be read on unlucky (astami) days, or when the sun is obscured by clouds ; on the two first days of a new moon; when it thunders; at unseasonable times; at the morning dawn, or evening twilight. The student must not study on holidays, or the day on which he meets a corpse, on which the Governor of the province is sick, when fighting occurs, or when war approaches." The Brahmans were first called Brahmanha, and when they have received the string they are called Dwija, or twice born ; in like manner, the Physicians are called Ambashta, and Vaidya (बेद्य) from Veda (बेर) when they have acquired the ayur-veda, or medical shastres. Besides the Ayur-veda, the physician requires to know different other sciences. But if a Vaidya does not know or does not follow the precepts of the shastres, he will be like a thief, and such a person exercising medicine, will commit as great a sin, as beating a Brahman. The preceptor, during the time he teaches his pupil, should wear two pieces of cloth, his mind should be calm, and he should be regular in his attendance. In teaching, the progress of the student must be at first slow, commencing with the nomenclature of the profession, and then acquiring single subjects, and lastly the whole system. He must first read slowly and distinctly, without much effort, and avoid a monotonous intonation, or acquiring a dislike to the subject. The instruction should be given without pain to the instructed ; and sweet gentle speech must be used by a Preceptor who cherishes virtue. When at his lesson, care must be taken not to allow any one to pass between the pupil and Teacher, as it will interrupt the supposed passage of good qualities from the latter to the former. If the Student seek for long life, he should eat with his face to the east ; if for exalted fame, to the south ; if for prosperity, to the west; if for truth and its reward, to the north. (Menu p. 28 ch 2 52) When a student has studied medicine, and has understood, examined, and remembered the symptoms of disease with the actions of medicines and has acted for himself, he is to receive the authority of the Rajah to practice medicine.</p>
+<p>CHAPTER IV.</p>
+<p>Duties of the Physician, of his attendants, and of the Patient. There are four circumstances required in the cure of a disease,— a physician; a disease that is known; a reasonable patient; and medicines, instruments, and attendants. Each of these subjects will be considered in this order.</p>
+<p>The duty of a Physician relates to his Duties of a Physician. person, character, acquirements, and observances. Person. The Physician should possess a healthy body; he should keep his nails and beard short; his body pure, his clothes clean, and wear shoes, and a small turban. He should carry an umbrella, and stick in his hand. Should the Practitioner not know his duty, the cure of the disease will be tedious and imperfect; it will also be so when the pulse cannot be felt at the root of the neck, and when the senses are affected. In such cases the Practitioner should always inform the relations and friends of the sick person of the state in which he is in, before prescribing.</p>
+<p>Character. The successful student, after leaving his preceptor, should be cleanly in his person, love and obey his Teacher, and should be active and studious to find out the proper meaning of the difficult passages he had learned by heart. Should these passages not be understood, or should the student know the shastres, and not practice the profession, he will be like an ass carrying a heavy load of fragrant wood without discovering, and enjoying the fragrance of his burthen.</p>
+<p>The Physician should possess a good memory, and be always amiable, cheerful, and collected. His language should be mild, candid and encouraging, rather like that of a friend than an acquaintance, and he should be always ready to assist the sick. His heart should be pure and charitable, and he should carefully follow the instructions of his Guru, and of his predecessors. Such a physician should possess a character for strict veracity, of calm temper, and of the greatest sobriety, and chastity. He should be a man of sense and benevolence, and his constant study should be how he is to do good. As a person may be afraid of his father and mother, friends, and guru, but not of his Physician ; so the physician should be more kind and considerate to the sick than a father, a mother, a friend, or a guru. To these qualities should be added, that of affection for learned friends, the constant habit of visiting the sick, and seeing them treated by experienced persons. Without such a combination of qualities, knowledge will retard rather than advance his progress. He should know the causes and varieties of disease, and the means of preventing and curing them, and have the reputation of accomplishing cures quickly. He should study to remove curable diseases, but must avoid treating healthy persons. A good physician will continue to visit his patients diligently, examine them carefully, and be not fearful, but give medicines always when the patient can live : But if a physician attempts to treat an incurable disease, it will diminish his reputation, friends, and riches. Acquirements. A good Physician should be acquainted with his profession, but so various are the qualifications that the combination is rarely to be found, even in heaven. He should be acquainted,- 1st.-With the introductory remarks of Sutrusthána, which considers the relation of customs and habits, and the knowledge of those duties which the shastres regulate, with reference to disease. 2nd.-Sáríra, or structure of the body. 3rd.-Nidán, which includes the invasion (Purbura); and symptoms (Rupa) of diseases. 4th.-Chikitsa and upasáya concerning the regimen and the Medicines which cure diseases. 5th .-- Upadraba, including all unusual symptoms which develope themselves in the course of disease ; as delirium, thirst, &amp;c. 6th.-Kolpa, concerning poisons. To such acquirements, the physician must have practised his profession as well as studied the shastres, which were compassionately revealed by the Gods. Without such a knowledge of books he will be confused, like a soldier afraid in the time of action, will be a great sinner, and should be capitally punished by the rajah. On the other hand, a want of practical knowledge will impede his advancement, and his senses will be bewildered, when called on to treat acute diseases. Such a physician will not be esteemed by the great, as he cannot pratice with success when only instructed in half his duty. Such a person is the murderer of his species, and the medicine prescribed by him may be compared to poison, or lightning-such ignorance prevents all the good effects of remedies. As the two wheels of a chariot, or the two wings of a bird, assist in their progress, so will the knowledge of the shastres, and of practice, lead the physician to proceed with safety and success in the treatment of the diseased; but, should the physician want either of these essential qualifications, his progress will be impeded, as one wing or one wheel will impede the progress of the bird, or the chariot. It is the combination of both these qualifications which is required ; when medicine becomes like the water of immortality (Amrita). Such a physician, if he is to acquire celebrity, must still daily endeavour to improve his mind by an attentive perusal of scientific books. If such a physician does not gain money after he has been taught the shastres it is his own fault. When such a Vydya is spoken to by a patient in a peevish or hasty manner, he will remain calm, mild, and courageous; and cherish a cheerful hope of being able to save the sufferer's life. The practitioner should avoid frivolous or improper language, particularly with females ; he should not sit down upon the same bed, and the only presents he should receive from them is food. should be frank, communicative, impartial, and liberal, yet ever rigid in exacting an adherence to whatever regimen or rules he may think it necessary to enjoin.</p>
+<p>Should death occur under the care of such an earthly saint, it can only be considered as his inevitable fate, and not the consequence of presumptuous ignorance. The presence of a physician for the cure of a disease is most important; indeed, as indispensable as a pilot is to a boat, as a coachman in guiding a chariot, or as a general to an army. If a physician is not consulted when a person is ill, he will soon die, as a lamp exposed to wind is continually liable to be extinguished. Some severe diseases are cured immediately, by a good physician; but simple diseases are increased much by the want of early assis-</p>
+<p>At the commencement, like a young plant, it is readily tance. rooted up, but as it expands and grows in strength the difficulties are much increased. Even for a slight disease the assistance of a practitioner will be of much use; for as a large man at the bottom of a pit may get out by long continued exertion, his extrication will be much facilitated by the assistance of a friendly hand. As in war, a sword may defend many, so in the hand of an enemy it will destroy. In like manner the shastres and water may become the cause of destruction instead of benefit to mankind. Some practitioners have many instruments and medicine which they do not know how to use, such are calculated to deceive ; and by their arrogant manners, and being without a knowledge of the shastres, are enemies to mankind, and are called Chhadmachara. Those who possess the favourable qualities of Physicians, without the necessary knowledge, are called Pratirúpaka; and those who know the medical shastres, and are well acquainted with the causes, symptoms, and means of curing disease, and their prevention, will be fit to be the physician to a Rajah. Such persons are called Sidhi Sádhaka. The first two are sometimes allowed to practice by the neglect of the Rajah, and they may be known by their vanity, and ill will towards the good physician. Such persons flatter the patients friends, are diligent, take reduced fees, are hesitating and doubtful in performing difficult operations, and pretend that their bad success is caused by the bad attendants, &amp;c. ; such persons avoid the society of learned persons as they would a jungle. Still some patients will be saved when under the care of such a physician, as a worm in destroying one of the sacred shastres will sometimes leave in its depredations the rude representations of some of the sacred letters. A bad physician may cure one patient, by which he endeavours to establish his fame, without considering the thousands he has killed ; such a person is like a boat in a storm without a pilot, or a blind man in the performance of any work, and is to be looked upon as the angel of death. If such a fellow has his fancy inflamed, he is like a deadly serpent, and should be avoided. The Practitioner who knows the value of quicksilver, &amp;c. ; is like a god; one who knows the qualities of herbs and roots is like a man; one who knows the use of the knife and of fire resembles a demon (Asur); and those who know the proper prayers to be offered up in the time of sickness is like a prophet. The following characters will never be respected as Physicians :--- When the person is born in, and inhabits a village which has a bad name, or visits the sick without being called. A bad Physician does not pay respect to the Brahmans, spiritual Teachers, or superiors ; he leaves the duties due to the memory of his father unfulfilled ; wears bad clothes, speaks on improper subjects, and in an improper manner, or neither speaks nor gives medicines. Such a person does not pay respect to astrologers, to the seasons and times, to the influence of the planets, to the opinion of friends, or acknowledges the power of holy men. Such a physician will never be respected; and the great physician, Dhanwantari himself, possessed of such qualities, would not be liked or esteemed. Should a proud physician reject the shastres, and the advice of his Guru, all sorts of evils will follow him ; and if he cannot repeat the usual prayers, is ignorant of the nature of disease, and takes money, he should be punished by the Rajah, as a thief.</p>
+<p>Should a physician speak disrespectfully of the shastres, or incorrectly of the Ayur-veda, or of astrology, the same punishment shall be inflicted, on him as that for killing a Brahman. From these observations, it appears that the duties of a physician requires the exercise of sound judgement, unimpeachable integrity, profound learning, embracing an intimate acquaintance with many shastres, and a constant and extensive practice of his profession. To these qualities must be joined unremitting attention, a good heart and disposition, a knowledge of the appearance and varieties of disease, and the manner of preparing, and exhibiting the proper remedies.</p>
+<p>A physician should not visit the enemy of a Rajah; as he should always speak the truth, avoid speaking disrespectfully of ancestors, and of other good, exalted, and pious persons. He is not to walk with the wicked, foolish, or low-born persons, or with the patients enemy. He must avoid riding on wicked horses, elephants, or the like, living in empty houses, or in places where bodies are burnt; in very retired places, containing wild beasts or reptiles, where people are quarrelling, especially with cutting instruments in their hands, or animals armed with horns. He is carefully to avoid walking behind biers containing dead bodies, moving in the shadow of the images of the Gods, of cows, Brahmans, or in the smoke of burning bodies, diseased persons, or great sinners. The physician as well as other persons should neither look at the rising nor setting sun. He should neither inform a person that a cow is eating what belongs to him, nor speak ill of a Rajah. He should not walk upon the tops of rocks, beat the water or earth with his hands or feet, prevent or resist any inclination of the body, to discharge any thing. He should avoid drinking or eating out of a broken vessel, or out of the hand; and should not sleep with his face to the north. Ganesah had his head chopped off for so doing by Sunni, and the head of an elephant substituted, as it was found sleeping with its head in the same direction. Observances. When called upon to attend a patient, the physician is to mark the following circumstances :- He is to observe the manner, speech, and dress of the messenger ; the state of the planets, and the time of the day; and the good or bad omens. He should note the occurrence of accidents, in walking, or in seeing impure, weak, imperfect, or divided objects : In such cases the person will die of the disease. This will be rendered more inevitable, should neither presents nor respect be shewn to the practitioner. Before a physician visits a patient, he should first remark the position he is in when the messenger arrives to consult with him; and, by the persons countenance and conversation, endeayour to ascertain, whether or not the patient will survive. As he proceeds to visit the sick person, he must carefully note any good or bad omens that may occur regarding the messenger, the flight of birds, the relative position of animals, &amp;c. Seeing cows, or Brahmans on the right hand side are favourable, as also corpses, jackals, vessels of water, &amp;c., when seen on the left side. It is unfavourable when lizards are heard when leaving the house, when vultures, or bad characters are seen, or when the Physician is called by another person, or is hit by any thing behind, or when a person sneezes. If the physician meets a person carrying out a vessel of water, earth, seeds, fruit, ghee, sees a bull, Brahman, or scorpion, when coming out of the sick person's house ; or the figure of a geni, a fire vessel, or a bow for arrows, the person will die. Seeing animals in unclean situations, on the right and left hand, bad sinners, very old and blind persons, or an enemy, are bad omens.</p>
+<p>If the Physician arrives at the same time at the patients house with milk, the omen is favourable.</p>
+<p>The physician should avoid visiting a sick person during the night. When he gets up in the morning, and has performed the necessary purifications, he is to visit the patient residing in a clean place.</p>
+<p>The physician should avoid visiting a patient in a place where there is hair, bones, spikes, stones, chaff, ashes, broken stone vessels, charcoal, or in impure situations.</p>
+<p>If the first object seen in the morning is a holy man, the person's money will increase ; and if a bad man it will diminish. Should the person be at enmity with a soothsayer, he will become poor; with a physician, he will soon die; and with a Brahman toil will be the only recompence he will get for his exertions, and he will soon lose his life. Should the air at the time be cool, and pleasantly scented it is favourable; but if with a strong wind blowing with a disagreeable smell, the prognosis of the disease should be more guarded. These and various other indications are explainded in the Medical works, and seem to be founded on the Hindu belief in fatalism ; a system, though sufficiently plausable with the ignorant, is fraught with many and great evils. Useful indications are supposed to be derived from the dreams of the physician, as well as from those of the sick person ; and a long list of the good and bad subjects of dreams are given. In general, favourable dreams consist in seeing brahmans, cows, rajahs, clean water, splendid houses, &amp;c.; and the reverse in seeing the person cleaning himself, riding on an unclean animal, low caste persons, dead acquaintances, killing or fighting, unclean animals, falling down a precipice, loss of eye-sight, and other impure objects or defects, &amp;c. The good and bad dreams in different diseases is likewise given, which seem to be good or bad according to the greater or less importance of the changes of the symptoms which they indicate. The physician should first ask questions at the attendant regarding the disease ; what things he has eaten, and what he has done to produce, or to influence the disease. The physician should then mark the signs of longivity in his patient. These are long arms and fingers; large eyes, forehead, trunk, teeth, mouth, and hands, feet, and shoulders. Persons will live to an old age who have long respirations, and a large space between the mamilæ, the fore-legs short and fleshy, the neck short, and speak and act sensibly. A person with a large body and good voice, deep navel, vessels and joints well formed, much hair on the body, the external ears long, the body strong, more particularly the head, quickly dries when wet with oil or water, from above downwards, and the senses are good: such a person will live long, and should be treated by the physician. The want of such signs will indicate a short life, not exceeding 50 years; and when moderate in their manner of living, and rich, they will not exceed the age of 70 years. When such a person has not been diseased from his birth, has grown fat gradually, as well as in his knowledge of the shastres, he will live long. The person will live a moderate period when the lines on the palms of his hands, and long longitudinal lines on the back are well formed, but with large external ears, and the end of the nose prominent, the person may live 70</p>
+<p>When the bones of the fingers and forearm are short, testivears. cles pendulous, breast and back contracted, ears short, nose prominent, and gums are seen on laughing, and eyes are not steady, such a person will live 50 years. Then follows the proper proportions of both the large and small members, and the proportions of the size of each part of the body for indicating the length of the persons life. It is necessary to recollect that a good Brahman, and a Rajah, will be cured of a disease with difficulty, as they will not always take the proper remedies, and the physician is afraid to urge his instructions strongly. The same is the case with women, children, and old people, who do not observe the proper directions. In like manner, those who do not explain their complaints, who are weak in intellect, are poor, and avaritious ; who will not spend their money, or have bad tempers or dispositions, are dissipated, and are without friends, will be cured of their diseases with difficulty, as they will not strictly follow the directions of the physicians. In such cases the disease may be rendered incurable.</p>
+<p>The Nature of the Disease. The physician (chikitsáka) 2nd. should next mark the nature of the disease, the seasons of the year, and enquire from what country the patient comes. He is to mark which of the humours (dhátu) are diseased, and how they can be cured. There are three kinds of these duties :--- 1st.-To cure the diseases of wind (vayu), bile (pitta), and phlegm (kaph) which occur without causing other diseases. These derangements are the usual cause of disease, and produce the change of disposition, and the peculiar feelings of the sick ; besides one disease may produce another, which sometimes diminishes the symptoms of the first. 2nd.—When a disease is present, how it is to be cured? and 3rd .--- When a primary and secondary disease are present, and require to be cured? The physician is to observe the general appearance of the sick person, his age, and the condition of his body, his temperament and strength, the state of the mind, and the food which he has been used to. He should examine the symptoms of the disease with his eyes; consider the probable result of the disease by his judgement, and its similarity with other diseases ; as there is a good and a bad form of every disease. The symptoms enumerated in the shastres, should be observed, more especially the state of the pulse, of the tongue as to moisture and dryness, the condition of the bowels, urine, and sleep ; his general feeling, more especially the state of the nose, head, hands, feet and abdomen. The state of the patient's appetite and internal fire; the part of the body attacked, and the state of the various vessels (seracute{a}), and the abdomen (kastha); particularly where the stomach presses upon the food to digest it (pokasia); where the undigested portion is situated (ámasia); where digestion takes place (pakasaya); and where the dejections are retained (molásaya) next the bladder and pelvis. The seat of the blood (Jokerit, &amp;c.) the heart (hit) and the lungs (phuspus) are to be considered ; and the period when the disease increases, and intermissions occur. The kind of caste, temper, and disposition; the degree of fear; the state of the dejections ; and, in females, the state of the cataminia, &amp;c. If the patient cannot speak, those about him should be asked the usual questions about the disease. The disease is next to be examined by the five active senses, and by speech. By the touch is distinguished the feverish heat or coldness of the surface, the dryness or moisture, the softness or hardness, the size of the vessels, and the irregularities of the skin. By the hearing, the passage of air in deep seated abscesses, wounds ; and in the intestines, by coughing, &amp;c. By the signs of longivity and strength of the body, and the changes in the colour of the skin, &amp;c. ; as leprosy, and various forms of cutaneous diseases ; by the state of the tongue and of the urine; the quantity of which is to be noted, and the quality, which is known by ants being fond of it, by the sight, and by the smell. In like manner the other secretions and discharges, as from ulcers, &amp;c., are to be examined. By speech, the Practitioner learns the time of invasion and progress of the disease, the sex and habit of body ; the nature and degree of pain ; and the state of the appetite, the strength, and the evacuations. Unless the disease is well explained, seen, and known the practitioner will not understand it, and will be made foolish by his ignorance ; whereas the knowledge, and judgment of the physician, like a lamp which illuminates a room, enables him to understand the nature of the diseases of the body. The physician has special duties to perform to a Rajah as they differ from other men; not in the formation of the body, but by their nature, which is to command and to pardon. These qualities are received from God; and, as an exalted being, he is distinguished by the superiority of his voice and manner, by the pureness of his heart, and by the justness of his actions. The physician should be careful in the time of war, to point out the road he is to travel ; of his water, food, and shelter ; and of the food of his horses and elephants. The physician is to live near the person of the Rajah, and be like his shadow, or his standard. Medicines and instruments should always be at hand; and he should be allowed to have free intercourse with the sick. But the care of the physician should not end here. It should extend to the water, and the food of the army, as well as of the beasts of burthen which the enemy may endeavour to destroy by poison*. The good physician will detect this, and may be the means of saving the army. 3rd. Medicines and Instruments. When called to a patient, the practitioner is first to remark if there is still life, and strength, in the sick person ; his age, temperament, and country, and this knowledge will modify the kind and quantity of medicine to be given. As long as life remains in the root of the throat, and the senses remain perfect, the physician may give medicines, as the person, under such circumstances, may be cured. Even old, inveterate, and incurable diseases, may be alleviated by a judicious line of treatment. If, therefore, a practitioner, after the necessary examination, knows the disease, and that it may be cured even with difficulty, his duty is to endeavour to alleviate the sufferings of his patient. Should the alloted period of his life upon earth have expired, he will die notwithstanding the best directed means for his recovery.</p>
+<p>It is proper, however, that much caution be used in the employment of medicine in fatal diseases, as a physician may alleviate pain, but cannot give life ; and by administering medicines in such cases, without previously stating the danger the patient is in to his relations, he will only bring discredit on himself, and on his profession. Taking such precautions, the practitioner may give medicine even when the patient is senseless, without any pulse, and only breathes. The medicines proper for the individual case, and the manner in which it will be most proper to administer them, must be carefully observed ; care must also be taken that the medicines be obtained from a good soil and neighbourhood. Those from Hímálava Mountains are the best. The physician should, however, not only know the names but likewise the various qualities of these medicines. For this purpose he should penetrate forests, and climb mountains, to examine them in their natural situations; and should not despise the information obtained from hunters and shepherds, who may have<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">8</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">9</a></sup> The medicines should be collected on a fortunate day, and at a lucky hour. They should be gathered by the physician himself, with suitable prayers. Should a person of another caste touch or prepare the medicines, and not the physician who prescribes, they will be rendered inert, even should a Brahmun have prepared them. When the proper medicine has been gathered and prepared in the prescribed manner, and administered at the proper time, the effect will be as if Vishnu had administered, and entered into the body of the sick person; but the medicine will be of no use to the sick unless administered by a physician, as it will otherwise be like the lump of prepared clay, without the aid of the potter to fashion it. A physician should, therefore, be his own apothecary, preparing and prescribing those medicines which are peculiarly appropriate to each particular case, and being unknown to others, constitutes one of his peculiar excellencies. The qualities of medicines, depend on their colour, smell, and kind of juice. The active power of medicine should be great, but the quantity should be small. These quantities should be carefully observed, and the medicines given at the proper season, and stage of the disease. The person's disease is then to be examined, the state of the humours and blood; the seven essential parts (dhátu), and lastly the evacuations. He is next to decide on the nature of the disease. administer the proper medicines, and give directions regarding diet and regimen. It is of much importance that the disease be treated at the proper time ; and the patient be of the proper degree of strength to admit of the disease being cured. Active treatment should not be employed in a slight disease, nor a mild treatment in an acute disease. Should the treatment employed be doing no good, it should be changed; but when the symptoms are yielding, under a particular plan of treatment, it should be continued. That kind of treatment will be successful which diminishes the disease, by equalizing all the humours; and that is bad treatment. which increases one, as it diminishes another humour.</p>
+<p>The treatment should be commenced from the first appearance, of the disease; as it is like fire, poison, or the enemy, and a small portion deranges health.</p>
+<p>Should a physician exhibit medicines the first day he has seen the patient, without properly ascertaining the nature of the disease, he will be like the angel of death (Yama). Such medicines as cure vital air, bile, and phlegm when diseased, are not disagreeable to the person; do not produce any bad effects; and, given at the proper time, are the remedies to be employed. A Vaidhya should prepare the medicines; although this is stated in other shastres to be the province of Brahmans. The susruta shastre says that any competent person may administer medicine, but the Vaidya declares whoever does not take medicine from this caste will go to hell. Even Brahmans are declared to have no authority in the practice of physic. Any other caste preparing or touching medicine, but the physician who orders its preparation, will render it inert. 4th. Messenger and attendants. The person who is sent for the physician should not be of low caste, a fool, one of questionable veracity, or a great sinner ; he should not appear before the physician distressed from fatigue, by a rapid journey, or appear to be fearful of the result of the sick persons ailment.</p>
+<p>The messenger who has his hair knotted, clothes old or wet, or is scantily or slovenly dressed, carries a cutting instrument, &amp;c., as a sword or stick, holds ashes in his hands, will be as the angel of death. If he be a Dandí or Faqír, or is deformed, or defective in a member, or rides upon an ass, camel, or buffaloe; or wears a band of red flowers round his neck, the prognosis is unfavourable. If the Messenger has his body anointed with oil, or if covered with the deposit of a river, or blood be flowing from his body; or if he be of a bad temper or disposition, so as to speak hastily or indiscretely it will be unfavourable. If he rubs his shoulders, back, head, or hair with his hand while speaking, it will be like a decree of Yama, the angel of death. Should the Messenger arrive so as to meet the physician on the south, and the physician not wishing to visit the sick ; or if the messenger stands on one foot, sneezes, or stumbles at the patient or physician's house, these signs are unfavourable. Should he find the practitioner with his face turned towards the south; with cutting instruments near him; in an unclean situation; naked, bathing, eating, sleeping, or making holes in any thing ; these signs are unfavourable. It is also a bad omen when the Messenger finds the physician preparing a body for the funeral pile, killing birds or the like, or boiling or preparing medicines with fire. Should the messenger arrive at the house of the physician at twelve at night, or at noon, or when certain stars are in the ascendant the prognosis is unfavourable. The messenger should always present a present to the physician. He should be of the same caste as the sick person, and should be dressed in clean white clothes, have a good appearance, and be strong and intelligent; of a mild disposition, and know the lucky seasons, and the shastres. The medicines should be given by a healthy dependant, possessed of an amiable character, so as to prevent the machinations of the patients enemies. The friend who relates the progress of the disease must be exact in his descriptions, and be careful that the patient takes the medicines regularly.</p>
+<p>Duty of the Patient. A person rejecting a Vaidya, or phy- 5th. sician, will be punished in Hell ; whereas when a Vaidya is employed the patient will go to heaven, even should he not be able to see the sacred Ganges in his dying moments*. The diseased person will carefully recollect the directions of the physician, must follow them with exactness, and must not be afraid of the effects of the medicines which have been ordered. Should the disease commence at an unfavourable time, or if the physician visits the patient at night, or during an unlucky hour, or should he have been borne at an unfavourable moment, the person</p>
+<p>A patient with a good disposition, with his will die of the disease. body of the natural colour, and with the signs of longivity ; who is patient, has a strong mind, senses perfect, with no fatal symptoms, and has confidence in his physician, is easily treated, and will have the best chance of being cured. Should the patient be strong, the disease curable, and he has riches to defray the necessary expence, and follow the usual customs and directions of the physician; and his mind is favourably influenced by the shastres, and has faith in his physician, he will recover. The prognosis will be unfavourable when the sick person is impatient, angry, and disobedient ; wanting in courage, is ungrateful, and desponds ; also, with those who have no confidence in the practitioner, fatal symptoms will quickly follow. Persons at enmity with the physician, and endeavour to deceive him, are cured with difficulty, and are to be avoided as much as possible. The patient will die who lives in the house of a person who despises the physician.</p>
+<p>The different appearances observed on the physician's approaching and leaving his patient will vary his prognosis. The patient is to expect to be visited in the morning, after the . customary prayers and ablutions, is to prepare the medicine as ordered, and is to sit in a clean, convenient part of the house for both the sick person, and the physician.<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">10</a></sup></p>
+<p><em>Scan pages 33–60 of the <a href="https://archive.org/details/commentaryonhind00wise">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p34-1">
+<p>Joined to, or appended to. A kind of supplementary Vida, said tobe derived immediately from the Vedas. There are four of these, the first is called Ayur-veda; Ayus, signifying the period of living; and ved, to know.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Many of the diseases of children are still supposed to be producedby the entrance of devils, into the child's body; which are expelled byparticular prayers offered up to Panchanana (Siva.)&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>I give these names, as their meaning is now unknown; provingthis work to have existed before the Hindú Pantheon was instituted, from which their proper names are now derived.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>From Su, well and Sruta, Shastres.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Or one who understands vidy dot{alpha} (i. e.) the Ayur-ved, or Medical Shastre.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>the shastres, with the exception of certain prayers (mantras). The teachers faith in God will thus remain, and be conveyed to such a pupil; and the teacher will afford glory to the scholar, even should he be a&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>The reverence with which a Brahman is held is not surprising when it is considered that they are sprung from the mouth of Bramha, thatthey are the guardians of the sacred books, that all the offices andbenefits of religion must proceed from them, and, as Gods, they hold the destinies of man at their disposal.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>had opportunities of witnessing their effects.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>The Burmese are said to sprinkle the decoction of some poisonousplants upon the trees, so as to destroy the elephants belonging to their enemies.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Many respectable Hindus will only receive medicines from a Vaidya.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preliminary-remarks.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PRELIMINARY REMARKS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PRELIMINARY REMARKS
+</div>
+</div>
+</a>
+<a href="chapter-v.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTER V">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTER V
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

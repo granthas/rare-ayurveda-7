@@ -1,0 +1,959 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-in-gov-ignca-8087-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e8ec730c0f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. आयुर्वेदे चतुर्थप्रश्नः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. आयुर्वेदे चतुर्थप्रश्नः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Āyurvedasūtram (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयुर्वेदसूत्र विषयानुकमणी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. आयुर्वेदसूत्रम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. प्रथमप्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. आयुर्वेदे द्वितीयप्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. आयुर्वेदे तृतीयप्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. आयुर्वेदे चतुर्थप्रश्नः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. आयुर्वेदे चतुर्थप्रश्नः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 आयुर्वेदे चतुर्थप्रश्नः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. आयुर्वदे पञ्चमप्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ठः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतुर्दशः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. सप्तदशः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अष्टादशः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. एकोनविंशतिः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. विंशतिः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. एकविंशतिः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. द्विविंशतिः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. त्रिंशत् प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. चतुर्विंशतिः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. पञ्चविंशतिः प्रश्नः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. षट्चत्वारिंशत् प्रश्नः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 आयुर्वेदे चतुर्थप्रश्नः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: आयुर्वेदे चतुर्थप्रश्नः<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 आयुर्वेदे चतुर्थप्रश्नः<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>आयुर्वेदे चतुर्थप्रभः</p>
+<p>नतु रसादीनां धातुपोपकत्वं वक्तमशक्यम् कुण्डलिनी- स्थितभ्वातो छ्वासपवनस्पैव असृतप्रदत्वेन प्रतिपादितत्वात् । रसादनां धातुपोयकत्वं कथं स्यादित्यस्वरसादाह-गतेति।</p>
+<p>गतागतामृतवशादागतसमाधिकियया योग- सात्रिध्यम् ' ॥ १ ॥</p>
+<p>कुण्डलिन्याः अगिलानलचकारमकत्यादेव भ्वासपवनस्य अनिअचकात्मकस्य प्रथमप्रयाणगतस्य ऊष्मरूपत्वादेव शिरा- कमलस्थामृतमाहर्तुं शक्यत्वादित्यर्थः । तस्मादमृतवशादातुपोष- कत्वं समाधिदेतुकमिति कृत्वा तत्कियया योगानां साम्निध्यं भवतीखर्यः। तस्माद्योगस्य धातुपोषकत्वं परम्परया प्रतिपा- विवमिति भावः।</p>
+<p>धातूनां पोपणंग्रति रसादि हेनुभेवतीति रसादीनां हेतुत्व- प्रतिपादनं रसवट्टव्यादनेन भाज्यम्, तद्वाधदनस्य अन्वय- ध्यतिरेकाभ्यां धातुपोपणंपति हेतुत्यप्रतिपादनात् । समाधयो धातुपोषका इति कथं प्रतिपद्यत इत्यस्यरसादाइ-तीवेति।</p>
+<p>तीव्रसंयोगाख्यामासन्नः समाधिः ॥ २॥</p>
+<p>मनस आत्मानिदिध्यासनस्य तविसंयोगत्वं नाम इतरार्थज्ञान- बापकसामग्रचसमर्थितत्वे सति आत्मसमवेतत्वम् । तेपामात्मवि-</p>
+<p>2 बोग. 1. 1, 21</p>
+<p>1 गताचतानिलवज्ञा-A &amp; B.</p>
+<p>आय्वेदम्बे 146 पयकविषयेतरवानंगति हेतुरेव समाधिरित्यर्थः । ननु परमात्मना विभुत्वेन मनस आत्मना साकं धृहतरसंस्कारस्य स्वत एव सिदत्वादित्यस्वरसादाइ-संबग इति।</p>
+<p>संवेगः कियाहेतुईढतरसंस्कारः ॥ ३ ॥</p>
+<p>संवगा नाम कारणम्। तस्य लक्षणं क्रियाविरोषमात्रवेल- क्षण्यं तद्यच्छेदकम् । स एव क्रियाहत्भवति इडतरसंस्कारोऽपि भवतात्यर्थः । तरशब्देन सुतरां हेतुरित भावः ।</p>
+<p>नजु एतत्समाधानमजुपपनं, तथा च श्रतिः-</p>
+<p>" अन्नाङ्गतानि जायन्ते जातान्यन्नेन वर्धन्ते । अद्यतेऽत्ति च भूतानि तस्मादचं नडुच्यत इति । अजमसृतं तमु जीवातुमाहुः " इति श्रुतेः विद्यमानत्वात् । एतत्प्रमाणप्रतिपादितसमाधेरदृष्टत्वा- दित्यस्वरसान्।इ-गतेति।</p>
+<p>गतागतोपायभेदवतां समाधिफलं चासन्नम् ॥</p>
+<p>अत्र गतागतविषयकज्ञानमात्रं न विवक्तिम् । अच्चाद्ना- भावे सति धातुपायकशरीरपुष्टिवस्यास्ति तस्येदं विवाझितम् । ते तु परमयोगिनो भवन्ति । तेषालवच्छेदकं गतागतोपायभेद- ज्ञानवत्त्वम् । गतागतरूपद्वासोछ्वासाभ्यां दारीरदाख्यौंपायं, भि- बत हात भेदः अत्राद्ताजातजनकयोगजन्यभेद इत्यर्थः। समाधेः फलं शारीरहाडर्यकरणम् । शरीरेण सर्वकर्माधिकारी भवति । शरीरं सत्कर्मादिमोझहेतुकं मवतीति भावः।</p>
+<p>नतु आसोङ्वासानिलयोगैतागतत्वस्य शरीरिणां स्वत एव सिद्धत्वात् स्वतीस्सद्धकर्मणः विशेषविधि विना कथं शरीर- दाढर्चकारकत्वं कथं वा मोक्षोपयोागिकत्वं भवतीत्याशङ्क्षाह- साहाति।</p>
+<p>147</p>
+<p>चत्रवं प्रसः</p>
+<p>मृदुमध्यातिमात्रत्वात्ततो विशेषः '॥ ५॥</p>
+<p>श्वासामितः इडामागं गत्वा मन्द्रंमन्द्रं सञ्चरन् शरीरं नोरोगं करोति । स एव मोझहेतुको भवति । तद्नन्तरं मध्यमार्गे गत्वा नामिप्रदेशवर्यन्तं मन्दंमन्दं सञ्चरन् शरी- रदाढर्घकारको मोक्षदेतुकश्च भवति । अतिमात्रगमनेन सुषुम्ना- मागै गत्वा अत्यन्तमुद्रमापूर्यते चेत् तस्य शरीरपिङ्ललामागै गत्वा दारीरस्य निरतिशयमोसहेतुको भवति। तेभ्यो विशेषा- दृश्यासवज्ञात् प्रयत्नाभाषेऽपि सर्वदा यः कुंभकं करोति सः अरोगी भूत्वा राजयोगमार्गसम्पादनेन सर्वकर्मपारित्यागवान् भव- ति । तेनैव मोक्षफलमध्नुते । तत्र आतिः---</p>
+<p>" संन्यासयोगाद्यतयः शुद्धसत्वाः ते ब्रह्मलोके तु परान्त- काले पराम्तात्परिमुच्यन्ति सर्वे " इति अतिप्रमाणेन असंशय- ज्ञानगोचरचान्भूत्वा दारीरदाढचैकमेकरणद्वारेण सर्वावेषयभोगा- नुपभुज्य तन्होगविषयकपदार्थांत्रम्बरानिति विज्ञाय संबदा आत्म- विषयकशानं इहलेकिऽपि सर्वदा परमानन्दानुभवहेतुकम् । स एव ततो विशेष इत्यर्थः । राजयोगोऽपि भवति । तस्य उपायेभ्यो मुद्वादिभेदभिग्रस्य उपायवतां विशेषो भवतीत्याह-मुद्विति ।</p>
+<p>मृदुमध्यातिमात्रा इत्युपायभेदाः ॥ ६ ॥</p>
+<p>प्वॉकरीत्या सुदुमध्यातिमात्रगमनं रोगनिवर्तकद्रव्यानिवृत्त- रोंगनिवृत्तवर्धम्। अयमेवोपायः शरीरदाडवक्मकरणद्वारा मो- क्षफलप्रापको भवतीत्यर्थः।</p>
+<p>ननु यत्तु त्रयाणां मार्गाणां दारीरदार्ज्यकर्मकरणधर्यन्त- मपि उपायो भवतीत्युक्तं ततोऽधिकमार्गपर्यन्तगमनमपि उपायो- भवतीत्याइ-मृद्धिति।</p>
+<p>1 min. L. 22. 148</p>
+<p>आयुर्वेदस्ते</p>
+<p>मृदुसंयागो मध्यमसंयोगस्तीवसंयोगश्च ॥ ७॥</p>
+<p>रडामार्गगमनमन्दानिलेनापि कुण्डल्युद्वाधकरणं उपायो भवति । एवं सुषुस्नामार्गगमनपयनेन कुण्डलीसंसर्गजातकुण्ड- च्युद्वौधकर्मणा च माझोपायो भवति । तच्छरीरदार्ख्यसम्पाद- नसामग्री उपायो भवतीत्यर्थः । तत्रिगुणहेतुकानिछानां शरीर- दार्ळ्यकरणमात्रस्याप्रयोजकत्वात् तदुणोपायव्यातीरिक्तकर्मणा यो- गाम्निसन्धुक्षणेन वहुजन्माजितपापसङ्घातं भस्मकित्य मोक्षहेतु- मेवतीत्याह-त्रिधेति।</p>
+<p>त्रिधा भेदनेन वायोर्नवयोगिनो भवन्ति ॥&lt;॥</p>
+<p>पवनस्य त्रिविधविकारत्वफलं क्रियते । सृदुपवनस्य संयो- गः मृतुपवनकुण्डलीसंयोगः । मध्यमवेगपवनस्य कुण्डलीसंयोगः । तीवगतिमार्गानिलस्य कुण्डलीसंयोगः तीवसंयोगः । मध्यमा- निलस्य संयोगः नामेरूष्वंप्रदेशस्थं हत्कमलपर्यन्तं आगत्य तत्र- स्यस्य निरुद्धपवनस्य अन्तःपद्मार्गमवलम्ब्य गचलतः आत्मनि समवस्थानम् । स एव समाधिः । आत्मज्ञानसम्भवालुभ्यते । स पव मध्यमसंयोगः । तत्रिसंयांगः तदुपरि शिरःकमलपर्य- न्तम् । तदुपरि सुषुद्धामागाँदागतपवनगतिहेतुकं सिरामागं- पूरणं सकछशरीराणामायुष्कारकम्, तत्कमेणः सकछशरीरो- पकारकत्वात्। शरीरारोग्यकरणार्धं नवप्रकारो भूत्वा शरीरं संरक्षतीत्यर्थः ।</p>
+<p>नजु बाईःपवनं इडापिङ्गलासुषुस्रामार्गमावृत्य उद्रमाषूर्य शरीरारोग्यमात्रोपकारकः समाधिः तस्य चलनस्य प्रधानाङ्गोप- कारकत्वाभावात्। चलनात्मकपवनस्य सिरापूरणमात्रप्रयोजकत्वेन " पते जडूमाः " इति कथं वक्तुं दाक्यत इत्यस्वरसादाह-पञ्चेति।</p>
+<p>चत्यंप्रथः</p>
+<p>पञ्चदशकमलं जङ्घादेशगतं सहस्रसिराधारकं पञ्चाहान्मर्मगतम् ॥ ९ ॥</p>
+<p>गतागतसंस्कारोपकारकपवनयोगस्समाधिः</p>
+<p>। कुण्डल्या- धारभूतपञ्चदशकमळं जङ्गाप्रदेशस्थं सहस्रासिरावृतं सत् मर्म- स्थानानुसन्धानकारकं जङ्घाभ्यां चलने।पकारकमिति वक्तुं शक्य- स्वादिति । तस्मादेते जङ्गमा इति प्रदर्शिताः । जङ्घापद्मप्रदे- शस्थपञ्चदशद्रुपवायच्छरीराङ्गं चलनात्मकक्रमोपकारकं, जङ्गम- शरीराङ्गकत्वात् यन्नैवं तन्नैवं यथा स्थाणुः । तत्पञ्चद्शपद्यकं पादसहस्रावलम्बकसहस्रसिरावृतं द्विशनपञ्चाशस्सिरावृनेका- इत्वात्, यस्त्रैवं तत्नैवं यथा स्थाणुशरीराङ्गम् । पञ्चाशन्ममंगतं पञ्चादाइणांत्मकं तत्तद्वर्णवोधकाभिनयचलनात्मकाङाधारमूतत्वा- त्, यज्ञैवं तज्जैवं यथा घटः ॥</p>
+<p>गतागतसंस्कारोपकारकपवनयोगस्तमाधिः॥</p>
+<p>सामधिरिति समाधिश्वलनकर्मविशिषकर्मा, पवनाश्चितज्ञा- नेच्छाप्रयत्नजन्यहेतुडायकद्रव्याश्चितत्वात् . यथा घट इति ।</p>
+<p>ताल्वोष्ठपुरव्यापारजातदाव्दानाह-हस्तेति। इस्तविन्यासा- नुस्ताज्ञाबोधकः तच्छव्द्जापकाभिनयकमंविशिष्टविषयकज्ञांगा- श्चितत्वात् । एवमनुमानप्रमाणेन आयुर्वेदम्वार्यव्याख्यानं छतम्॥</p>
+<p>नजु चैतन्याधिष्ठितं शरीरं चेष्टाश्रयं चेष्टाश्रयजन्यफला- जुभवानन्दात्मकत्वात् , यत्नैवं तत्नैवं चैतन्यरहितशरीरवत् । जी- वच्छरीरं सात्मकं, प्राणादिसस्वात् । यजीवच्छरीरं न भवति<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">1</a></sup> 150</p>
+<p>भाषवेंदस्त्री तत्माण।दिमल भवति, शवशरीरवत् । ईश्वरेच्छाचीना चेष्टा इंश्वरप्रेरितकः यांधीना भवतीत्यत आह-ईश्वरेति ।</p>
+<p>ईश्वरप्रेरितचेष्टाश्रयं हिताहितकार्योदेइयविष- यप्रवर्तकचेष्टाश्रयं इारीरम् ॥ ११ ॥</p>
+<p>ईश्वरप्रेरितचेष्टाश्रयं कीडशं चेतन्यं? चश्चर्वद्रुवग्राहकत्वामा- वात्, ओवेन्द्रियवञ्छव्द्रप्राइकत्वामावात् । तस्माचैतन्यस्वरूपं गृहतिमदाक्यामित्याद्यां मनसि निधायाह-हेश्वरोति।</p>
+<p>जन्यशब्द्झानं चेतनसङ्घोव प्रमाणम् । तथा हि-तत्त- दङ्गाधष्ठितवर्णाः ताल्वोष्ठपुटव्यापारादिना वर्गात्मकादशब्दाः ईश्वरप्रेरितदाव्दाः दारीराद्यजन्यत्वे लति जम्यव्यापारहतुकत्वात् । अङ्कराद्वित्।</p>
+<p>अङ्करादिकं सकर्तृकं कार्यत्वात् घटवत् । इति ईश्वरसङ्गा- वेऽनुमानं प्रमाणमिति तेन हेतुनोपलभ्यते । बीजभूमिजीवनसा- मग्रवां सत्यां कार्यमुरणचत इति न तेनापी श्वरसिद्धिः । अन्य यव्यतिरेकाभ्यां अङ्करायुत्पादकटष्टसामग्रीसत्त्वात् घटवत् । अङ्क- रादिवदुष्टान्तसङ्गावे भमाणम् । शरीरावच्छेरकं चेष्टाश्रयम् । चेषाधययोग्याङ्गानि बहुनि सन्ति। सर्वदा चलनप्रसङ्गम्येवोप- स्थितस्यात् । तथा सति अतिप्रसङ्ग एव स्यादित्यस्वरसादाद-</p>
+<p>चतुर्थपक्षः</p>
+<p>151</p>
+<p>नजु शरीरावच्छेदकं वेष्टाभयमित्युक्तम् । तथा सात सर्वदा चेष्टाकरणप्रसङ्गत्, ईश्वरस्य सर्वदारीराङ्ग्यापकत्वेन सिज्रत्वात् तस्य चेप्टाकरणमेव प्रयोजकं भवतीत्यस्वरसादाह-हिता- हितति ।</p>
+<p>हितप्राप्यर्थं अहितपरिहारार्थमेव स्पन्दनकरणं इंश्वरप्रेरित- म् । आत्मा मनसा संयुज्यते, मन इन्द्रियणे, इन्द्रियमयेन, इन्द्रियाणां प्राध्यकारित्वनियमात् । ईश्वरः यद्यंकप्रकरणमिच्छ- ति तावद्यांनुभवज्ञानेन अनन्दानुभववान् भवतात्ययः।</p>
+<p>ननु परिशुद्धरसाइनं यस्यास्ति तस्योन्द्रियादयः सुप्रसन्ना भवन्ति । रसवड्ब्यादनं चेप्राअवहेनुकं शरीराङ्गस्य रसादन- पापितत्वात् । तस्माच्छुद्धरसवद्रव्यादनस्य चलनात्मकशरीरस्य च इत्हेत्मन्नावयोरेव वक्तुं शक्यवात् इत्यस्वरसादाह-शु- वेति ।</p>
+<p>शुद्धरसाहारजन्यधातुप्रेरितसिरागतपवनवशा- चलनात्मकम् ॥ १२ ॥ तत्र बचन-</p>
+<p>आहारं पचति दिखी दीपानाहारवाजितः पचति।</p>
+<p>दोषक्षये च धातून्पचति च धातुलपेऽपि च शाणान्॥</p>
+<p>पतद्वचनानुसारेण शरीरदाढधैकरणं अ॥प्रचलनं च रसा- दनादेव नवतीत्वर्थः ॥</p>
+<p>ननु शुद्धरसादनं धातुपेषणमात्रं करोति । तेन रोगाभाषात् पञ्चेन्द्रियाण्यापि स्वविषयविषयकविषयज्ञानस्य शुद्धरसंबद्द- व्यादनेन लामात् तद्वति तत्प्रकारकत्वमापि ग्रहन्ति। तेन चल- नात्मककर्मापकारकत्वं न स्यादित्यस्वरसादाह-जङ्गेति । 152</p>
+<p>आयुवेदसुवे</p>
+<p>जङ्घापद्मपोपकामृतप्रवाहपरिणामयोगवशाच- लति ॥ १३ ॥</p>
+<p>जङ्घाप्रदेशस्थितपञ्चद्शदळपद्मं येन वशादागतामृतप्रवाहात् तत्पद्मं पोषयत् तचलनात्मककमोंपकारकं भवतीत्यर्थः।</p>
+<p>नतु ईश्वरसङ्घाव कि मानं? स्वहितफलप्रापकाविषये चल- नात्मककर्मप्रवृत्तिः । अहितफलनिवृत्तिविषये चलनात्मककर्मप्र- बुत्तिश्च । तदुभयमपि युद्धरसाहारजन्वं घातुदाव्यंकरणप्रयो- जकम । सकलकमंविषयकचलनात्मकक्रिया पवनन सिरागता- सृतप्रवाहप्रेरणावशात् चलति । पूर्वोक्तरीत्या ईश्वरेण विनापि शरीराङ्गचलनकियां कर्तुं कर्मकरणेनेव सिदत्वात्-</p>
+<p>"कमणैव हि संसिद्धिमास्थिता जनकादयः" इति । तस्मा- दीश्वरो न सिद्धचतीलस्वरसादाह लवणेति।</p>
+<p>लवणरसजन्यपवनयोगरसप्रवर्तकक्रेड्राकर्मवि- पाकाशयापरामृष्टः पुरुषविशेष ईश्वरः' ॥ १४ ॥</p>
+<p>अवणरसजन्धः तामसगुणविशिष्ट ईश्वर एकः शरीरे स्थितः । स ईश्वरः नित्योऽपि तामसगुणस्य अनिखत्वात् तद्र- णविशिष्टत्यात् तज्जन्थ इत्युक्तः । पवनजनकस्वातुरसवद्रव्याद्- नजन्यसास्विकगुणविशिष्ट रंश्वरः तहुणविशिष्टं शरीरे स्थितः अजः । क्वेशगुणविषाकाशय अजः। तस्मा२ परामृष्टः आमयरहितः ईश्वरः पुरुपविद्येषः । ताबुभावपि दारीरस्थितौ । तयोरेकः अज- रस्मवस्वतन्त्रोपि सवैदारीरं ज्याप्य सवैकर्मोपकारकः । स्वान-</p>
+<p>चतुर्वप्रसः</p>
+<p>153 न्दानुभवहेतुकपदार्थज्ञानेन इच्छा जायते। तचलनात्मकं कर्म प्रवृत्तिः । तत्स्वत्वक्षापितात्तदितर ईश्वरः मायाव्यतिरिक्तः नि- ष्कळङ्कः निर्गुणः निरवयवः नित्यानन्दात्मकः योगिनाभप्यगोचरः । ताबुभौ पतत्रिणौ शरीरवृश्चं परिष्यज्य स्थितावित्यर्थः । क्रेशक- मैविपाकांशयो जीवः । क्विट्यन्त इति क्वेशाः अविद्याद्यः। वस्यमाणानि अविहितानि नीषिद्धद्रव्याणि नम्बररूपाणि कमाँणि। वश्यमाणानि-विपच्यन्त इति विपाकाः कर्मफलानि जात्या- युस्सुखदुःखभोगात्मकानि फलानि। तानि तामसगुणहेतुकलव- णकटुरसद्रव्यादनहेतुकजातानि । तेपामाशयो निदानस्याना- त्मकः मायादावछितो जीवः । साद्ययस्थितजङ्घापग्रस्थितसहस्र- सिराभिः आत्मेच्छायाः प्रयत्नज्ञानात् गतागतप्रेरकपवनवद्यात्</p>
+<p>"जङ्घाभ्यां पद्धचां धर्मोऽस्मि। विदिा राजा प्रतिष्ठितः। मतिक्षत्रे प्रतितिष्ठामि राष्ट्रे। प्रत्यश्वेषु प्रतितिष्ठामि गोषु। प्रत्य- क्रेषु प्रतितिष्ठाम्यात्मन् । प्रतिप्राणेषु प्रतितिष्ठामि पृष्ठे । प्रति- द्यावापृथिव्योः प्रतितिष्ठामि यह्ने"</p>
+<p>इति अतिप्रतिपादितदारीरेषु विदान् कर्म करोमीलार्थाः॥</p>
+<p>नतु शरीराङ्गगतचेषादिकं आत्माधीनं, तेन परमात्मा सि- द्याति । परमात्मनः इच्छाविषयकणानकार्ये आरमेच्छाविषयकज्ञा- नपूर्वकं, शुद्धवैतन्यप्रेरितकर्मकार्यहेतुभूतत्वात् । यन्नैवं तन्नैवं यथा घटः । इत्यनुमानविधया परमात्मसदिः ।</p>
+<p>स्रोतोमार्गस्थितसिराप्रेरितसर्ववर्णज्ञापकाधारदेशस्थितकर- प्रसवाष्टाद्श्वदळपद्मावलम्वकताल्वोष्ठपुरज्यापारादिकं सकर्तुकं का- यत्वात् घटवत् इत्यनुमानेन आत्मासिदिः । तद्यं शरीराङ्गवेष्टां व्याचरं-स्रोत इति।<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">2</a></sup> 154</p>
+<p>आगुर्वेदस्त्रे</p>
+<p>स्रोतोमार्गसिरात्रिहातघराष्टादहादळ'पद्मं प्रती- तिगमनागमनचेष्टाश्रयं भवति ॥ १५॥</p>
+<p>तास्तिरा मर्मशः स्रोतोमार्गसञ्चरितास्त्रिशतसङ्घयाकाः। पतादशचेष्टाश्वयस्य शरीरस्य आत्माधिष्ठितत्वात् तास्सिराः स्रोतमार्गप्रयाहस्य बेलारूपा भवन्ति । कण्ठप्रदेशस्थिताष्ट्र - पग्नं सर्ववर्णोभारणहेतुभूतपवनप्रवर्तकं तत्प्राणदेवताधारं तस्मि- बेव कार्यहेतभूतज्ञाने सति चलनात्मककमंकरणात् आत्मा ज्ञात् जाक्यत प्रवेत्यर्थः।</p>
+<p>ननु चलनात्मकं कमें ईश्वरप्रेरणाजन्यम् । एतत्कर्म स- कर्तुकं कार्यत्वात् इत्यनुमानेन परमात्मा अन्तरिस्थतस्सन् कर्म कुरते। अत्र ईश्वरप्रयलजन्यभावः चलनात्मककर्ममावः। तथा सति अम्वयव्यतिरेकाभ्यां कार्यकारणभावस्य तथोरेव दष्टत्वात्। इत्यतुमानेन ईश्वरसिद्धिरित्यर्थः । गुणत्रयजनकस्वाह्रम्छलवणर- सादनेन पवनप्रकापा निवर्त्यते । तदआदनेन दार्रारमधिकारं सत् चलनात्मकं कर्म कुरुते । तत्ताईकारे सति तत्तत्कर्म कुरुते । कर्मप्र- वर्तकं च गुणत्रयन् । प्रतिपादकस्वाहम्लरसविरसादनेन सुष्ठ कर्म कर्ते न शक्यते । तत्र इडामागेण बहिःपवनस्तत्र भेषजं भवति, साध्यरोगाणामपि तश्चिवर्तकत्वात ।</p>
+<p>स्वाहम्छळवणरसविरसादनेन उदरामयो जायते । तस्यापि इत्मेच मेपजं भवति । पवनद्येषे अप्रकोपे सति दारीराङ्गकर्मक- रणं सूच्यते । तत्प्रकोपे सति शरीरजन्यकार्याभावो इद्यते । शरीरादिविकारहेतुभूतास्नादनं तत्तरकर्महेतुकम् । तस्माद्वचाधि- प्रागभावपारिपालनमेव फलीभूतं कार्यमिलार्थः।</p>
+<p>) अष्टदळ—इति व्याख्यानात प्रतीयते.</p>
+<p>155</p>
+<p>चत्र्यप्रथः</p>
+<p>ईश्वरस्तु करचरणाद्यवयवी भूत्वा प्रथञ्चोत्पादकं कमेकुरुते । तथाच श्रुतिः-</p>
+<p>" ब्राह्मणोऽस्य मुखमासीत् याह्र राजन्यः इतः । ऊरू तदस्य यद्वैश्यः पद्भवां ब्रुद्रोऽजायतः। चन्द्रमा मनसो जातः। चक्षो- स्सूयॉंऽजायत । मुखादिन्द्रआग्निश्च " इति शरीरान्तरात्मव्यति- रिकेश्वरसद्वावे प्रमाणम्।</p>
+<p>अन्तीस्वतस्सन् कर्म कुछते । तस्मात्यत्यहं पथ्यादनेन मा- व्यम् । अन्यथा रोगास्सम्भवन्ति । तेन शरीरिणः करणसामर्थ्या- भावात् असाध्य उद्रामयः । सिरामार्गेषु वहिःपवनपूरणं उद्र- रोगनिवर्तकं तदुपयोग्यनिवर्तकानिवृत्ते सति पवनपूरणयोगस्य करणस्य निवर्तकत्वात् । आत्ममनस्तंयोगो योगः योगार्जकत्वात् । स एव जठरानलप्रदो भवति । उद्रामयविषये आग्नप्रज्वलनद्रव्यं निवर्तकम्, योगाग्निजनकसामग्रचास्तत्र भेषजत्वात् । अर्जाणां- जातीदरामयनिदानं व्याचरे-स्वाद्विति।</p>
+<p>स्वादम्ललवणरसजन्यानिलसिरया पूरयन् जघनपद्मविषयं प्रचलति' ॥ १६॥</p>
+<p>स्वादुरसविरसद्रव्यादनादजीर्णादामाम्बुवृद्धिरु- दरं जायते ॥ १७॥</p>
+<p>स्वादुरसाधिरसद्रव्यादनं उद्ररामयहेतुकम्, तदनलेनाजीणे जाते सति तेन अम्बुभूताधिक्यप्रबृत्तेर्जातत्वात् तेन मन्दानलो भवति । अधिकानल्दोषो भवति । तत्र निदानवचनम्-<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">3</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">4</a></sup> 156</p>
+<p>आयुर्वेदस्त्रे</p>
+<p>ऊर्ष्वाधो धातवो रुद्वा वाहिनीरम्बुवाहिनीः।</p>
+<p>प्राणाग्रथपानान्सन्दूष्य कुर्युस्तवड्मांससान्धिमाः ॥</p>
+<p>आध्माप्य कुक्षिमुद्रमएधा तच भियते।</p>
+<p>रसविरसादनजाताजीणेन जातरोगः तन्त्रिवर्तकाभावसाम- त्रचा आमादिवृद्धि जनयति । तेन मन्दानिलोऽपि भवति । शरी- रस्य पञ्चभूतात्मकत्वेन स्वादुरसादनात्पवनप्रकोपो निवर्तते। तविरसद्रव्यादनात्पवनप्रकोपो डदयते । तस्मादुङ्गताभिष्टादितया सरन्ध्रकाभ्यन्तरवरासिराणामपि परिपीडनात् पवनसञ्चारामा- वत्वेन आपस्त्रवन्ति आ कुश्चिपरिपूरणात् । रसास्त्रआंसधातुषु सिरा इइयते । तस्मात्कुक्षिजलं ततु धातुवत् न जीयंते । स उदरामयो भवति। स प्याष्टधा मिद्यते इत्यथः।</p>
+<p>नजु उज्जूतरसविरसद्रव्यं पवनप्रकोपहेतुकं उज्जूतप्रहण- स्वातुरसविरसद्रव्यत्वात् । कथं तर्हि फलरसविरसद्रव्यजन्यरोग- स्य स्वादुरसवद्रव्यं न भेषजानिवृत्तनिवर्तकं पचनप्रकोपाप्रव- र्तकद्रव्यत्वात् यज्जैवं तज्जैवं यथा घटः । आमनिवृत्तिद्वारा उद- रामयोऽपि न जायते । तत्मागमावपरिपालनकार्यस्य तदुपयो- गिकरवात् इत्याह-स्वादिति।</p>
+<p>स्वादुरसवहिरेचनद्रव्यं तत्र भेषजम् ॥ १८॥</p>
+<p>उद्ररामयनिवर्तकद्रव्याणि काथकल्कावलेहभेषजद्रव्याणी- स्वर्थः । तत्र वातकृतोदरामये ते पदार्थाः । सर्वेपामपि स- म्माचितत्वात् इति तज्जिवतर्कस्य रेचनोपयोगिद्रव्यत्वेन तत्तद्- व्ययोग्यकालं विज्ञाय चिकित्सा कार्यति व्यपदिशति-शनैरिति ।<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">5</a></sup></p>
+<p>चतर्थवसः</p>
+<p>157</p>
+<p>शनैइशनैरेव रेचयेत्॥ १९॥</p>
+<p>सर्वजन्त्नामप्युदरं जलाधारकमिति, तेजश्च बलं च आ- युश्चेत्येतान्यनलाधारकाणीति मत्वा शनैइशनैरेव रेचयेत्। शरी- रान्तस्स्थितसिराजाताब्कार्थमुदरामयं, तथिवृत्तिकार्यं अन्तस्स्थ- तजलविरेचनकार्य कुवींत । तत्र निदानवचनम्-</p>
+<p>" सर्वेषु तन्द्रा सहनं मलसङ्गोऽल्पवहिता ।</p>
+<p>दाहः द्रश्वयथुराध्मानमन्ते सलिलसम्भवः॥</p>
+<p>सर्वे त्वतोयमच्णमशोफं नातिभारिकम् ।</p>
+<p>गवाझितं सिराजालैः सदा गुडगुडायते।</p>
+<p>नाभिमन्त्रं च विष्टम्य वेगं इत्वा प्रणड्यति ॥"</p>
+<p>पतत्वनान्सारेण सिराविकारजन्यजलनिवतंकं यत्तावे- रेचनकार्य, तेनोदरामयो निवर्तते सिराविकारजन्योदरामयहेतक- जलद्रव्यत्वाम्, तद्विरेचनयोग्यार्थः निवर्तक इत्यर्थः।</p>
+<p>ननु गजाश्वादीनामपि उद्रामयः प्राचुर्येण द्यांतते। स्वादुरसवद्वव्यं तत्र भेषजमिति ते पदार्थास्तत्र नोपयुक्ताः तेपामपि योग्यद्रव्याणां विवक्षितत्वात् । तदुइरामयानां आध्मा- ननिदानस्य सर्वजनसाधारणत्वात् । यावद्रवाध्युपयुक्तमागयो- ग्यद्रव्याणि पवनप्रकोर्धनिवर्तकानि । तत्तज्जातिविहितपदार्थानां स्वादुरसवइव्यत्वं यावत्पदार्थेषु भासते । तत्रायं नियमा- स्वादुरसवइव्यत्वस्य सर्वेयामपि सम्भावितत्वात् आदाननिदाना- देः सर्वजन्तूनां समानद्रव्यत्वात् स्वतुरसवद्व्यं तत्र भेपजमि- ति आयुर्वेदप्रतिपादितार्थः ॥ सर्वजन्तूनां धातुपोपकत्वं च स-</p>
+<p>) अश्वत्र तिदान. XII. 8-10. 158</p>
+<p>आयुर्वेदन्त्रे मानामिति घण्टाघोषेण नराणामुदरामयानां स्वादुरसद्रव्याणि चाविरसद्रव्याणि च आरोग्यकारकाणाति प्रतिपादितानीत्यर्थः॥</p>
+<p>मुलाधारो बलं पुंसां शहं यत्तदि जीवितम् ।</p>
+<p>इति वचनानुसारेणापि नियामको बायते । सर्वजन्तुनां इा- नैदशनेरेव रेचयदिाते सुत्रात्सम्यक्प्रतिपादितमित्वर्धः।</p>
+<p>नजु एकैकरसद्रव्येण विरेचनकार्यकरणं कर्तव्यं वा, उत अल्पमल्पं वा दातव्यं वा सर्वमेलनं वा आमानिवृत्तिकरणं कि- चित्किचित्करणं वा? नादाः-- पकैकद्रव्येण विरेचनं कार्यामेति चेत् उक्तविरेचनपदार्थानुहिश्य यावत्करणविधिरप्रयोजकं स्यात्। न द्वितीयः - अख्पाख्यकरणेन केवलमामनिवृत्तेरेवाभावात् । शु- द्धामनिवृत्तिकरणं । उद्दरामयनिवृत्तिकरणं, उद्दरामयनिवृत्तिकर्म- निवर्तकत्वस्य चरितार्थत्वात् । न तृतीयः-सर्वपदार्थानां समी- इत्य योगकरणमिति चेत् अतिविरेचनं स्यात्—धातवःस्त्रावय- न्ति । तत्स्रावणेन अतिरिकतया दोषप्रकोपस्स्यात् । तस्मादे- तावन्मात्रं व्यर्थं स्यात् इत्यस्वरसादाइ-पयनोति।</p>
+<p>पवनाद्यप्रकोपादमेर्वलं पोपयन्क्रियाक्रमः॥२०</p>
+<p>पचनार्यप्रकोपादिति । आदिशब्देन वातपित्तकफदोपाः मति- पादिताः । तेपामप्रकोपकरणं फलीभूतार्थस्स्यात् । तस्य अग्नि- बलद्पकत्यात् येन केन प्रकारेण जठराग्निप्रवर्धकलामग्री- कार्यस्य फलीभूतार्थत्वात् सवांदरामयानां जठराग्निप्रवृद्धिकरणं कियाकमः ॥</p>
+<p>पवनादीनां प्रकोपरूपामावकार्यस्य प्रायोगिकत्वेन दाद- दोपादिविद्यानं शुद्धरसादनजन्यमिति तयोर्व्याप्ति गृहीत्वा भूयो-</p>
+<p>चतुर्चे प्रथः</p>
+<p>150 द्भीनेन कार्यकारणभावः गृहीतुं शक्यते । तद्विरलद्रव्यादनं उद्रामयहेतुकामिति कार्यकारणभावो झाहाः । तस्मात्यवनाध- प्रकोषकार्यसम्पादनार्थं तत्रैव कियाकमझानं विवक्षितम् । तथा हि-उदरामयहेतुकामनिवृत्तिकरणद्रव्यं न केवलं प्रयोजकं भवति । वाताप्रकोपकामययोगः कार्यः । स एव क्रियाक्रमः। तस्मात्सेयमाविपत्तिरिति दोपत्रयेण अविपत्कार्यं डाप्यते । पत- ब्रिरेचनकरणं जठराग्निवर्धकं मन्दानलहेतुकदृध्यजातामयनिवर्त- कत्वे सति अनलप्रवर्धकद्रव्यत्यात् । दोपनिवर्तकव्यापत्प्रकृते उदरामयचिकित्सायां तदेव प्रतिपादितम्- व्यात्राश्वगन्धा च पुननेवा स्यात् पिण्याकदिाष्ट्रणि रसोनपित्सु?। सवजवळीकरिकणेकुण्डलं रुजायहं सुरणतिकपत्रम् ॥ अस्मिन्योगं केवलविरेचनद्रव्याणि स्वातुरसवाहिरेचनद्रव्याणि प्रतिपादितानि । पवनाद्यप्रकोपकारकविरचनगुणाभावकायदृब्या- णि प्रतिपादितानि। न केवछाविरेचनकरणस्य पवनप्रकापकारक- त्वमिति पूर्वसूत्रे प्रतिपाद्तिम् । तचिन्त्यम् : तेन पित्तप्रकोपो भवाति । तश्चिदानभूतछिद्वानि भ्रमम् च्छांविदाहारत्यच्च्यादीनि हातव्यानि । पित्तोद्रेकजातोदरामयस्य लक्षणानीत्यर्थः । कपाय- तिकस्वादुरसद्रव्यादनात् प्रकोपहेतुकपवनः सिरामार्गस्थितपध- नविगत्या रसास्ग्धातुसारं स्नावयति। तत्सार एव पित्तमिति विवेयम्। अर्थ पिनोद्रामयद्वापक इति वक्तव्यम् । सरन्ध्रका- भ्यन्तरघरेस्तु अन्तराळमागेषु विवद्यपित्तं पूर्यते । अगिलवि- गत्या रसास्ग्धातुसारेण उद्राध्यन्तरपूरणात् घातुपचनवत्। जठरानलस्य अजीर्णद्रव्यत्वात् कुझी विपक्षाइउंते स एव पि- चोवरामय रत्याह-विरसोति।</p>
+<p>आयुर्वेदसुत्रे 160</p>
+<p>विरसद्रव्यादनाजीर्णजन्यसिरामार्गस्थितपवन- विगत्या सिरारसातिप्रस्रवणादजीर्णादामाम्बुवृद्धे- रुद्रं जायते ॥ २९ ॥</p>
+<p>विरसडच्यादनजन्यपित्तादरस्य हेतवो वक्तव्याः । कपा- यरसविरसद्रव्यादनेन या तिकरसविरसद्रव्यादनेन वा पित्त- प्रकोपो भवति । अनलाजीर्णद्रव्यत्वात् । तन्निवर्तनं लङ्घनादेव भाव्यम् । यत्र कपायतिकत्त्वादुरअविरसद्रव्यादनमुपलभ्यते तत्र पिचोद्रामयोत्पत्ति। तत्र स्त्रवचनं-</p>
+<p>कपायतिक्तमधुराः पित्तमन्येषु कुप्यते । इति ॥</p>
+<p>अन्योध्वति कपायतिकस्वादुरसवत् पित्तप्रकोपानवतकम् । तविरसाः पित्तप्रकोपकारकाः । एतत्त्रयाणां मध्ये एकरसद्रव्या- दनजन्यपित्तप्रकोपस्य निवर्तकं तद्विरसाम्यरसादनम् । न तद्वचति- रिक्तयुद्धरसाः उदरामयहेतुकाः पित्तप्रकोपनिवर्तकरसाविरसा इति "पित्तमन्येषु कृत्यते " इत्येतद्वचनस्य तात्पर्यम् ।</p>
+<p>कपायतिकव्यतिरिकस्वादरसवद्वचतिरिकरसविरसट्टच्या- दने उद्रामयहेतुकं जठरानठाजीणेंद्रव्याद्नत्वात् यज्ञैवं तन्ने- वं यथा घटः। एकरसाविरसद्रव्यावनं नोट्रामयहेतुकं जठरा- नछजीर्णद्रव्यादनत्वात् इत्यनुमानप्रमाणेन कषायतिकस्वादुरस- विरसद्वव्यादनमेळनस्य उद्रामयहेत्कत्वं सुप्रसिद्धमिति भावः।</p>
+<p>नज अष्टविधोदरानयानां कारणीभृतद्रव्याणि पट्सविरस- इच्याणि। खोके पतहचतिरिकानामभावेन इतररोगाणां कारणी- भतद्रव्याभावात् सर्वेषामप्युद्ररामयप्रसङ्घ एव स्यादित्यस्वरसा- बाह-ताबदिति।</p>
+<p>161</p>
+<p>चत्रांत्रज्ञ:</p>
+<p>तावलिसागतप्रदेशभेदात् श्वयथुवोधकम् ॥२२॥</p>
+<p>वातप्रदेशावलम्बकसिराविकारे सति उक्तरीत्या वातोदरा- मयो जायते । तथा पित्तप्रदंशावलम्बकसिराविकारे सति पित्ता- दरं जायते। कफप्रदेशावलम्बकसिराविकारे सति कफोद्रं जायते। तत्तद्दांपहंतुकसिराणां कार्य एव इन्द्रदोप इति दोषद्वयजन्या- स्त्रयः - पवनपित्तद्वीपजन्योदरामय एकः । कफपवनदोषजन्यो- दरामय एकः । पित्तकफजन्योदरामय एकः । त्रिदोषजन्योद- रामय एकः। सर्वं मिळित्वाऽप्रविधरोगा जाताः।</p>
+<p>ताबस्सिरागतेति तत्तद्विरुद्धरसविरसजातसिरामार्गगत- पवनगतितिरोधानादनले मन्दे सति तेनाजीर्णत्वं तद्वच्छे- दकम् । तत्तत्वदेशभेददोषत्रयाश्रयादुदररोगस्य हेतुवोधकत्व- मेव तत्तदवच्छेदकं भवतीत्वर्थः । पित्तप्रदेशमेदास्थितसिरा- विकारः कथं ज्ञातुं शक्यते पित्तोद्ररामयज्ञाने सति तस्य निवर्तकेन ानवर्तयितुं शक्यत्वादित्याशयं मनसि निधायाह- पचनेति ।</p>
+<p>पवनप्रकोपहेतुकरूक्षातिशीतऌरुघ्वतिवेदनारु- चिविवर्णविरसास्यतन्द्रामछोदाहस्रमतृष्णाञ्वरा- तिसाराङ्गपीतत्वं पित्तप्रकोपोदरामयहेतुकम्॥२३॥</p>
+<p>कक्षगुणत्वं-सिरामागरन्धेषु पवनातिगत्या तत्तदक्षेषु उ- ण्णोपलाध्यितरपदाते । तत्र तस्य पचनविकारस्य कक्षत्वमवच्छे- दकम् । यत्र पवनस्य अल्पगत्या सिरामार्गरन्धेषु पवनगति- रोधनं हइयते तत्रातिवेद्ना आयते । तह्रदेव विरसास्यत्वं 162</p>
+<p>आग्वेदसभे विवर्णत्वं च लक्षणं भवतीत्वर्थः । सर्वदारीरव्य.प्यपत्रनस्य वि- कारप्रस्तत्वात् । सर्वे शरोराङ्गवेदना भावात् कथमेकदेशवेदना रत्याकांक्षायां यावदिरसादनजन्यसारः यावल्तिराप्रदेशेषूवल- भ्यते तत्रायं नियमः । राङ्गासमाधानं च इतं - सर्वशरीरसञ्चा- रितपवनस्य विकारस्य सर्वशरीरवेदनाभावज्ञानमेव सिराप्रदे- शसञ्चारात् तत्तदङ्गे नीरोगत्वं प्रतीयते । चिकित्साकार्यं तत्त- दङ्गेष्वेव तत्प्रतीकारद्व्यादनेन ताईरुद्धरसादनजम्यदोषनिवृत्तेः न दौषप्रकोपं निराइत्य सुबं भूयादित्वर्थः।</p>
+<p>केचिद्रिव्हरसजन्याहिः सिराम्यन्तररन्ध्रमागेषु पूर्णप्र- देशत्वात् चिवणित्वं विरसास्थत्वं च झाष्यते । तेन प्वनप- कोपनिवर्तकरसविर आदनजन्यमुदरामयभिति ज्ञातुं वाक्यत एवे- स्वर्थः । पित्तोदरामयहेर्तुकानिदानद्रव्यजन्यलक्षणानि निरूप्य-ते-</p>
+<p>मूर्छादाहस्रमतृष्णायविज्वराङ्गपीतत्वं पित्तप्रकोपोद्राम-</p>
+<p>मकोपनिवर्तंककपायातिकस्वादुरसविरसद्रव्यादनं यहतेकम् । पित्तप्रदेशव्याप्यसिरारन्ध्रमागैगतपवनगतिविकारकमांसधातुद्दे।प कं, पवनदोषप्रकोपजनकरलवि सातिरिक्तमांसधानुशोपकविरस- इव्याद्नजन्यत्वात् । यत्नैवं तत्नेवं यथा घटः । इत्यनुमानविधया मांखधातुशोगकजम्यमांससारः वित्तोद्ररामयहेतुकः जडरानला- जोर्णधानुसारइव्यत्वात् । तेन मुच्छां प्रपे जायते । तदातुशोय- बशान् दाहो अवति । धातुसारस्य इतरपदार्थस्पर्शनाद्भमो भवति । तेन जडरानछस्थलनिरसनात् बहिःप्रज्वलनात् ज्वरो भवति । तत्सारातिप्रदर्शनात् तेन रागे। भवति । मांसधाताश्च निगंतरसत्वात् पैस्वं प्रतीयते । एताहशलक्षणलक्षितः पित्तो- ब्रामयोऽयमिति व्याख्यातम् ।</p>
+<p>चत्र्येवध्दः</p>
+<p>163</p>
+<p>इतःपरं अष्टविधोद्रामयस्य सङ्ख्या-</p>
+<p>श्वासखासश्चमविदाहतिमिरत्वक्पछिततनुरेतो- धातुसिराजातरसः कफः कफं करोति ॥२४॥</p>
+<p>मांसवाताश्च मेदोबातुजनकत्यात् तद्विकारे सति भ्यास- बासभ्रमविदाइत्वकनुतसिराजातसारककः कर्फ करोति । कफ- दोपप्रकीणनिवर्तकं तिक्तोवणकणयरसविरसद्रव्यादनम् । कफो- दरामयहेतुकं कफन्नदेशस्यानध्याध्यासिरारम्ध्रमार्गगतपचनगति- विकारमेदीधातुशीपकं, पवनपित्तप्रकोपजनकरसविरसातिरिक्त मेदोधातुजनकशोपकरसविरसद्रव्यादनजन्यत्वात् । यन्नैवं तन्नैवं यथा घटः।</p>
+<p>ननु कपायतिक्तमधुररसाः पित्तप्रकोपनिवर्तकाः । तदि- रसाः पित्तप्रकोपकारकाः । स्वाउम्छलवणरसाः पवनप्रकोपनिव- र्तकाः । तद्विरसाः पचनप्रको कारकाः । वातपित्तयोः स्वाद- रसविरलद्रव्यं वातपित्तप्रकोपकारकम् । रसावरसजन्यपवन- प्रकोपे सति तडिपयरोगे इन्द्रप्रकापो भवति। स्वाहरसविर- सस्य यातपित्तप्रकापहेतुकत्वात् । द्वित्रिविधरसजन्यरोगप्रसक्ति- येत्र इइयते तत्र स्वादुरसविरसद्रध्यादनं झन्द्ररूपकोत्पादक- मित्याह-पचनेति।</p>
+<p>पवनपित्तप्रकोपजनकहित्रिरसजातानुसरित उक्तोभयलक्षणयस्तवातपिनोद्रामयो ज्ञेयः ॥२५</p>
+<p>जस्यार्थः--</p>
+<p>पवनपित्तप्रकोधकारकदृब्वं तद्रमविरसादनजम्यं तद्न्य रसाजम्पत्वे सति तद्रसजन्यत्वात् यत्वे तत्रैवं यथा घटः।</p>
+<p>नायवेंदम्त्रे पवनरोगस्तु स्वाहम्छाविरसजन्यः तदन्यरोगकार्याहेतुकत्वे सति तद्रोगकार्यजनकद्रव्यत्वात् इति व्यतिरेकाचुमानेन निर्णेतु शक्यत्वात् । पवनप्रकोपनिवर्तकः स्वाद्यम्ललवणरसः । ताद्व- रसजन्य उदरामयः । पित्तप्रकोपानिवर्तकः कपायतिकस्वादु- रसः । तद्विरसः पित्तप्रकोपकारकः । तस्मादुभयदोषप्रकोप- जनकस्य स्वादुरसविरसद्रव्याद्नत्वात् स एव बिदापप्रकाेपको भवति । द्वित्रिविधरसजातरोगौ पवनपिंचप्रकोगजातोद्ररामयौ। तजिदानं तत्तलक्षणलक्षिताद्वातव्यमित्यर्थः।</p>
+<p>नतु स्वाहम्लखवणरसादीनां विरसत्वं सूत्रे प्रतीयते । स विरसः पवनपित्तप्रकोपकारक इत्युक्तम् । पवं सति कपाय- तिकस्यादुरसानां विरसत्वं अस्मिन्स्त्रे प्रतीयते । स विरसः पित्तप्रकोपकारको भवतीत्युक्तम् । इदं नोपपद्यते । विरसत्वं नाम दोषप्रकोपकविरुद्धरसवहूब्यं भवति । तद्रसद्रव्यादनं कर्थ दोषत्रयोपकारकं काळवशाज्ञाततद्वयतिरिक्तरसस्य गुणा- तिरिक्तगुणवत्पारिपूर्णद्रव्येष्वेव तथा प्रतीतत्वात्। तत्र सूत्रवचनं-</p>
+<p>मधुरं रहेष्मलं प्रायः जीणीच्छालियवाडते ।</p>
+<p>मुद्राद्रोधूमतः क्षौद्रात्सिताया जाङ्गलामिपात् ॥</p>
+<p>भायोऽम्ळं पित्तजननं दाडिमामलकाइते ।</p>
+<p>अपथ्ये लवणं प्रायः चलुपोऽन्यत्र सैन्धवात् ॥</p>
+<p>तिक्तं कटु च भृयिष्ठमब्ध्यं वातकोपनम् ।</p>
+<p>ऋतेऽसृतापटालीझ्यां शुण्ठीकृष्णारसीनतः।</p>
+<p>कपायं प्रायशहशीतं स्तम्भनं चाभयामृते ॥ "1</p>
+<p>I MEIR. HR. X. 33-35.</p>
+<p>चतुर्यप्रसः</p>
+<p>165</p>
+<p>पवं प्रकारेण पडसानां रोगप्रकोपहेतुकत्वं प्रतिपादितम्। न ते रोगहारकाः । तथा साति तद्विरसद्रव्यादीनां रोगप्रतिपाद- कत्वं वक्तं शक्यत्वादिति न वाच्यं, मधुररसस्य बहुगुणबहूव्य. त्वेन तच्छलेष्मलमिति वर्तुं शक्यत्वात् "मधुरं श्रेष्मलं प्रायः" इति वचनं नाशङ्कनीयम्। तद्विग्सद्व्यं सकळदोषकारकं पड्साना- मपि तथा बकुं शक्यत्वादित्यर्थः । पवं पवनकफोदरामयस्य सूत्र- प्रतिपादितार्थः पूर्वोक्तप्रकारेण योजनीयः। एवं पित्तकफोद्रा- मयस्यापि पतावदर्थों योजनीयः । पवमाकारेण सप्तसङ्घयोद्रा- मया जाताः । तदुपरि स्त्रत्रयं व्याचष्टे-कफेति ।</p>
+<p>कफापित्तप्रकोपजनकदित्रिरसजातानुसरिततत्त- लक्षणलक्षितकफपित्तोदरामयो ज्ञेयः । कफपित्तो- दरामयं दित्रिरसजातानुसरितोभयलक्षणज्ञानज- न्यकफापित्तामयं विद्यात् । रसासृङ्खांसमेदोविका- रजनकदित्रिरसानुसारिततत्तछक्षणज्ञानगोचरपवन- पित्तकफोदरामयो दुस्लाध्यः ॥ २६ ॥</p>
+<p>नजु दोपत्रयजनकरसविरसादनहेतुकोदरामयसद्रावे कि मानं ? तज्जनकहेतोरेवामावात् । तत्रैकदोषजन्यास्वयः । इन्द्रजाता- स्रयः । जिद्विजन्ध एकः । एवं सप्तविध उदरामयः । इतःपरम- ष्टसङ्ख्यापूरणार्थे उद्रामयं तद्विश्वभूतदोपस्यैवाभाषात् वाता- दीनां प्रयोजकत्वस्य तङ्गेदोपाधिवशात् सप्तविधप्रकारस्य पूर्वमेव प्रतिपादितत्वात् तद्तिरोदरामयस्य हेत्वभावेन झातुमशक्य- त्वात् कारणाभावे कार्यानुदयादित्याशङ्कच समाधत्ते हिमीति।</p>
+<p>आवर्वेदस ? 166</p>
+<p>क्विमिजनकई/होदरामयस्तथा' ॥ २७ ॥</p>
+<p>अस्यार्थः - क्लिमयस्त विरसजातामयजन्याः । तेष्ट्रपो जात- हीहोदरामयास्तम्भवन्ति, क्रिमेस्सारजन्यमांसप्रन्थिरूपत्वात् । तस्य जठरानलकार्यस्य प्रयोजकत्वात् तहदेव दोपप्रयुक्तो भ- वति । तसादद्विधोदरामयस्तङ्ब्छत इत्यर्थः ।</p>
+<p>पाण्डुशोफविसपरींगाणां प्रतिपादनस्यावसरत्वात् उद्रामय- जनकासिरामार्गगतपवनगत्या उद्रामयकार्यधातुत्रयदोपैकजन्यत्व- स्य पतेषामपि समानत्वात् उदरामयनिरूपणानन्तरमेताझरूप- णस्य प्रस्तुतत्वादाइ-कट्विति।</p>
+<p>कट्वम्ळलवणरसवद्व्यादनजातमल "मार्गाव- रोधनात् तत्तिरारन्ध्रमार्गगतोर्ध्वहत्पारिपूरणपवन- प्रकोपनात् पाण्डुशोफविसर्परुक्प्रदो भवति ॥ २०</p>
+<p>IA, B: कोशमोरतेल हस्यते.</p>
+<p>'कर्फ करोति ' इतान्त , त्र.दन-तां कट्वम्टलवणादिस्त्रात् एक अधो लिखित. अभिक्रमाठ: A. B. कोझेनु इड्यते-</p>
+<p>· विदे प्रवेषजनकमन्दानलसम्बद्धणकारकपदनयोगजन्यजठरानलपदर्थक- सिरामागेप्रितानिलानल रोष जन्यरोगहार कः । वज्र रवदिपरा विश्वा बधुवरा वर्णोज्ञा वर्षां मुवर्धमान । तलहित्रयोणकारकताच कल्की खग्र हेल्यादयो निवर्तकाः । धवनग्र- कोषकार्योदरामवानिवतंकाः । निवल्यों रागः । पवनवूरणकार्थेवुस्साध्योद ामयांवनाझ- काः । पर्जम्या पांधापणी तारा नेता वीता धावनी सुपृता । मृतिका तुदि ।। कामुकः किरातकः । कटुकः । करेहकः । अरेष्ट्रक । दिकण्टरुः । बर्ब्र इः । कुरण्टकः । कशेरकाः । सरसामदासिसारित्रभवति "। А.</p>
+<p>वजीदचित्रहेनरा विश्ववयूघरवणी वर्षभूवर्थमानः ...... घृ।पद्दादयः ज्ञते पाठमेदः-B.</p>
+<p>. 167</p>
+<p>चत्रचेत्रश्चः</p>
+<p>कट्वम्लल्वणरसाः तद्विरसाद्य पित्तप्रकोपकारकाः । तद्वि- रसाः तज्ञन्यपाण्डुशोफविसर्पंकारकाः । तद्विरसादनजन्यामदोषः षाण्डुशोभविसपैरागकारकः । तद्विकारः आमाशयं प्राप्य सिरा- रम्धादृष्वमार्गमवगम्य हहतः पचनगतिविकारकारकत्वात् तद्वचा- व्यसिराविकारकारकत्वात् तद्रतरकप्रदूषणात् तद्वयाप्य स्थित स्सन् पाण्डुरूप .. भते । रक्तविकारे सति शोभो भवति । मांस- विकारकारकत्यात् विसर्पां भवति । त्द्रताममेव पित्तं भवति । तद्रोगस्थानस्थितत्वात् विक रप्रदो भवति । तस्य विषरूपत्वात् धातवः प्रदूष्यन्ते । तज्जन्यलक्षणानि तत्रतत्र प्रकाइयन्ते । तदा- मरूपत्वात्पित्तं हृदयस्थितामपित्तसारं सिरत्रन्ध्रभागमापूर्वं पका- शये स्नावितत्वात् तत्पकसारस्येव मुत्रत्वात् इत्कमळं प्रविइय तत्रैव स्थितं हादि स्पन्दनं करोति । हिसिरावृतपद्माधापनिहा- प्रवेशनात्पित्तस्य तत्सिरारन्ध्रप्रवेशनात् जिह्नायाम् वचिर्दृश्यते । इदयस्थितामापत्तिवारं सिरारन्ध्रमागमापूर्यं पकाशये सावित- त्वात् तत्पकसारस्यव मुत्रत्वात् पाचकपिताभावो भासते । तदा- तुमचेदानमापि तदारमत्वेन तत्पूर्ववणं विद्याय पीतवर्णं भासते। तरप- आशास्तरारन्व्रधमनी सम्पूर्यं अक्षिपदां प्रविशति। तत्र पातत्वं प्रती- यते। इतसिरारन्ध्रधमनीषु पित्तसारप्रवेशनात् तच्छा बाङ्गलीषु इ- ण्णारणकनकपीतदत्वेन तत्पूर्ववर्ण विद्याय पीतवर्ण भासते । तत्र- स्वरक्तं बहुवर्णं भासते । नाभ्यावृत्तचकाधारकुण्डल्याधारभू- तानीलात्मकनाक्ष्यावृत्तपद्महद्रतामपित्तसारः नाभ्या हत्तचकाश्चा- रविंशात्सराभ्यन्तरमागेषु प्रविशन् तावद्विकारान् जनयती- त्याह- भूमेति ।</p>
+<p>भ्रमवमिषिपासाछदितृष्णामूर्छान्तविदाहाङ्ग-</p>
+<p>आयुवैदस्वे 168 * स्पन्दनारुचिपाण्डुता पित्तपाण्डुशोभलक्षणम्। पा- दजानुजङ्घोरुकटिपृष्ठवीजपार्श्वीतिव्यथातिसारह- क्षतातिशीतसर्वाङ्गस्पन्दनं पवनशोभपाण्डुलक्ष- णम् ॥ २९ ॥</p>
+<p>वातपाण्डुलक्षणान्युच्यन्ते-पादेति।</p>
+<p>अवर्णोदिभूतपादपद्मस्य चतुस्त्रिंशत्सिरा ।तालवालं तदाम- वित्तातिसारं दिरःकमलादागतामृतानरोधनादामपित्तातिसारप्र- द्र्शनात् शोभपाण्डुविसपामयचिह्नझापकं भवति । विरसादन- विकारवरपवनो रसाखग्धातुगतखेत् पाण्डुरूपविकारं भजते। स एव पवनो मांसधातुगतखेत् श्वयधुर्भवति । स एव धातु- गतश्चेत् विसर्पामयो जायते । यस्य पादे विकारो जायते तत्प्रदेशस्यावणींचारणं स्पष्टोचारणवद्श्राच्यम् । तत्प्रदेशे श्वय- धुद्रानं वा पाण्डुराभविसपामया वा झातव्याः।</p>
+<p>अवर्णस्थानभूतजानुपद्माधारकं चतुस्त्रिशात्सरावृतजानु- पद्मालवालं भ्वासोच्छासाभ्यां शिरःकमलस्धामृतोपहरणमार्ग रसविरसजन्यामपित्तसारसंस्कारं तत्सिरामागँगतपवनविवृत्या प्- वेवत्पाण्ड्योभविसपामयाः। रसाखग्धातुद्पणात्पाण्डुत्वम्।मां- सधातुद्वणाच्छ्यधुद्र्शनम् । मेदोधातुद्वणाहिसपरोगाः प्रादु- भेबन्तात्यर्थः ।</p>
+<p>ये तद्रणांधारतचहेशीयपद्मावृतसिरामार्गगतपवनप्रचारणा- भावकार्यजनकपाण्डुशोभविसपांमयाः पूर्ववद्धातून्दूपयस्ति अचा वणांनाम्बारणसकलसामप्रचां सत्यां अश्राध्यत्वं, ते प्वनप्र- कोपजाता इति जातुं शक्यत्यादेव पित्तप्रदेशकमळाधार-</p>
+<p>169</p>
+<p>चत्र्यंत्रश्न: शिरःकमलस्थामृतप्रवाहवशात तद्विरुद्धरसजन्यामपित्तसारसं- योगकार्य सिराणामेव, तद्रोगलक्षणज्ञानज्ञापकत्वात् । यावत्कालं यावस्तिरामंस्पर्शनं तत्तलक्षणलक्षितरोगाभावस्य तत्ताबिदान- कापकत्वात् । पृष्ठदेशमारभ्य वीजपार्श्वमेढाद्धःप्रदेशपत्रमारभ्य कचटतपवर्गाणां तत्तद्वीजजनकपवनादेव एतद्धिष्ठितपद्मानि पञ्च- द्शसङ्घ्याकानि पित्तप्रकोपविकारभावकार्यकारकपित्ताधारकप- मानि । पित्तप्रकोपसामग्रचां सत्यां तत्तद्वर्णविकारजापकलक्षणल- क्षितानि तसासिदानहापकानि । आष्ठप्रदेशपर्यन्तं पञ्चदशाधारम्त- पद्मस्यानाधिष्ठितपित्तं तत्तलुक्षणानि तत्रैवाविभूतानीत्यर्थः।</p>
+<p>इतःपरं कफपाण्डुशोभविसपामयचिन्हानि प्रकाइयन्ते - श्वासति ।</p>
+<p>श्वासखासनासाक्षि'पक्ष्मकर्णकपोलदन्ताति2</p>
+<p>पीनसजिरस्तोदनं पाण्डु झोभ विसपीमयलक्ष-</p>
+<p>णम् ॥ ३० ॥</p>
+<p>कफप्रदेशे हादे अमपितातिसारस्य विंशत्मिरावृतहत्क- महास्थितत्वात् तत्सिरागतपवनावगत्या भ्वासवासौ भवेताम्। अक्षिपश्मकर्णकपोखद्ग्तानां मलाधिक्यं वेदनातिप्रतीतत्वात् । पत ञ्चक्षणाणि कफप्रकोपजन्यामयरूपपाण्डुशोमाविसपौमयलक्षणानि तत्तांब्रदानेन जाप्यन्ते ।</p>
+<p>नजु पवनपित्तकफप्रकॉपेन पवनपित्तकफरोगा इति प्रति- पाद्यते । तथिन्तचम् । रसविरसान्नादनं वा शुद्ररसवहूब्याधि-</p>
+<p>दम्तातिभर - А &amp; В</p>
+<p>Alteration -A &amp; B<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">6</a></sup> 170</p>
+<p>आस्वेदस्त्रे क्यान्नादनं वा तदाशयस्यपवनवेगनिरोधनं वा रोगहेतुकामिति वकव्यम् । तथा सति सर्वशरीरसंचरितपवनप्रकोषाः विरस- विषसंपर्कदोपजाः तत्पवनस्य शरी-व्याप्वसंचारकमंगुणवद्भव्य- स्वात् । तद्विरसविषसंपर्कवद्यात् पवनप्रकीषो भवतु । कफ- पित्तयो पङ्गल्यादेव तयोविंरसविपसंसर्गस्य वतुमशक्यत्वात्। तबत् अयं कफरोगः, अयं पित्तरोगः इति कथं ज्ञायत इत्य- स्वरसादाह - बाह्यति।</p>
+<p>बाह्यविषयस्तवद्धातुदूषकाः' ॥ ३३ ॥</p>
+<p>सपीदिना दएस्य विषय्रस्तस्य दएस्वात् । तयोः पङ्गत्वा- देव तद्विपसंसगांमावाप सर्वशरीरव्याप्यपवनवच्छरीरस्य पि- त्तकफयोः शरीरान्तःपातित्वेन विषसंस्पृष्टपवनसंसमवशात् दो- पत्रयप्रकोपो भविष्यति । तहद्वापि पवनव्याप्यविषरसदृष्टपवन- संयोगस्य तयोविद्यमानत्वात् अयं पित्तहोषः अयं कफदोष इति वक्तं शक्यते । तर्हि रोगमात्रस्य पवनप्रकोपजन्यत्वात् सर्व- रोगाणां पवनप्रकोपाधीनत्वात् सर्वे रोगाः पवनजन्या एव स्युः । तस्मात्कफान्तियोः पृथक्तयाध्वच्छिद्कतासंभवात् तथा सृत्रस्थाने प्रतिपादित—</p>
+<p>विभुत्वादाशुकारित्वाद्वलित्वादन्यकोपनात् ।</p>
+<p>सातन्त्रचपारतन्त्रचाभ्यां व्याचेः प्राधान्यमादिशेत् ॥</p>
+<p>पतद्वचतानुसारेण पवनस्यैव सर्वरोगप्राधान्यं प्रतातमिति चेत् न । तत्सर्वदारीरव्याष्यत्वेऽपि धातुपोषकं न भवति । मन्दा- निळसन्धुक्षणकर्मगुणवहूव्यत्वात् । अनलमन्दत्वनिवर्तकसन्धुक्ष- णगुणवद्रव्यस्य आनुपोपकत्वाभावात् । पित्तकलाया एव जठरा- नलत्वात् पित्तप्रकांपे सति अनलो मन्दो भवति । तेन कफप्रकोप</p>
+<p>171</p>
+<p>चत्रचंप्रज्ञ: पव स्यात्। पित्तकफप्रकोपो यावच्छरीरनाशकः सिरामागैगत- धानुपोपकपचनवागैनिरोधनद्रव्यत्वात् । व्याध्यवच्छेद्कं शरीरवि- नादाकत्वं, पित्तकफव्यतिरंकेण शरारनाशकत्वामावात् । वायोस्त तत्संसर्गद्वारा रोगहेतुकत्वप्रतिपादनम् । तस्मान्मुख्यत्वेन प्रा- धान्यं पित्तस्यापि अंभवतीत्वर्थः । पवनस्य व्याघेः प्राधान्यप्रति- पादनं सर्वदारीरव्याप्यपवनमन्तरण रोगकार्यहेतुकत्वं वक्तुं न शक्यत प्रवेति तात्पर्यम ।</p>
+<p>ननु पाण्डुशोफविसपरोगाः तत्तज्ञिवज्ञानविषयकसामग्रीज- न्याः । नत्वेकपदार्थज्ञानमाहकसामग्री बहुपदार्थमाहिका भवति । बहुपदार्थविषयकज्ञानं नैकपदार्थविषयकज्ञानआहंकसामग्रीजन्यं, पकपदार्थविषयकज्ञानझाहकसामझीजन्यत्वात् । तथाहि घटेन्द्रि- यविषयकसामग्रधां सत्यां घटविषयकज्ञानं आयते पटपदार्थ- विषयकज्ञानं नोदेति । तद्वदेवात्रापि । एकरोगजनकसामग्री कथं रोगकथप्रतिपादककार्यजनकलामग्री, बहुकार्यज्ञानप्राहिकाया अदृष्टस्यात् । अन्यथा एकपदार्थप्राहकसामप्रचां सत्यां सर्वपदा- धैविषयकज्ञानोप्तात्तिरेव स्यादित्यस्वरसादाह-वातेति ।</p>
+<p>वातपित्तरसविरसद्रव्यसंसर्ग'जातवातगतिरोध- नाद्रसासृग्धातुविदूषणात्त्वक्पालित्यं पाण्डुरोगहे- तुकम्॥ ३२ ॥</p>
+<p>अस्यार्थः-वातवित्तप्रकोयरोगाः रसविरसद्रव्यसंस्कारजा- ताः, तेन पचनगतिरोधनद्वारा रसासम्धातुं विदृष्य त्वक्पालित्यं यत्र बद्यते तत्र पाण्डुरोगोऽस्तीति निदानं ज्ञातव्यम् । स एव पा- ण्डुरोग इत्यर्थः । ननु वातापेत्तप्रकोषसामत्रचा वातप्रकोषो जा- 172</p>
+<p>आयुर्वेदसुत्रे यते। पित्तप्रकोपसामग्रचा पित्तरोगो जायते। पण्डुरागझापकत्व- क्पालित्यं कथं स्यादित्यस्वरसादाह-हदिति।</p>
+<p>हदि स्थितामपित्तविषसारं पादपद्मशोषकं अ- वर्णबोधकचतुस्निंशत्सिरासंसर्गवशादमृतप्रवाहरो- धनात्पवनजन्यामयाः प्रवर्धन्ते ॥ ३३ ॥</p>
+<p>रसविरसट्टव्यादनजातामाशयव्यापकपचनविगत्या आमपि- त्तविषसारः अवणोंद्वोधकतत्पादपद्मपोधकसिरारन्ध्रमार्गगतामृत- प्रवाई निरुध्य वातविकारजन्यपाण्डुरोगः इदिस्थितामपित्तसारः परंपराहेतुभैवतीत्यर्थः । स एव बातोद्रस्यापि हेतुभवति । बात- पिचपण्डुरोगस्यापि परंपरया हेतुर्भवति। अनिलजन्यवातामयस्या पि हेतुर्भवति । अत एव उदरामयनिरूपणानन्तरं पण्डुशोफ- विसर्णमयानामवसर इति प्रतिपादितम् । एतत्प्रतिपादितामया- नां जनकीभूतामापत्तरसाविषद्रव्यस्यैकत्वान् । एककारणजम्य- स्य नानाकार्यप्रतातिः उपाधिभेदाङ्गचति । सुवर्णस्यैकत्वेऽपि तज्जन्यकार्यं तत्तद्रपमदेन बहुविधं प्रतीयते. तत्र कारणवाहु- ज्यस्य इष्टरवात।</p>
+<p>ननु अयं वातनाण्डुरोगः, अयं पित्तपाण्डुरोगः, अयं कफपा- ण्डुरोगः इति ताहशप्रतीतेर्विचमानत्वात् तत्कार्यहेतुभूतार्थाः दोषा, पत्र भवेगुः । विरसजन्यामपित्तविषरूपद्रव्यस्य विरसजनकत्वात् तत्पाण्ड्रशोफविसपामयानां तत्तजनकी भूता दोषा एव हेतवो भव- न्तीत्यस्परसादाह - अमृतोति।</p>
+<p>अमृतप्रवाहालवालोपजीव्यावणोंद्वोधक सरन्ध- काभ्यन्तरधरषट्सिरामपित्तविपलारग्रसनं पवनप्र- कोपहेतुकम् ॥ ३४ ॥</p>
+<p>178</p>
+<p>चत्र्भप्रश्नः</p>
+<p>शिरःकमलस्थामृताहरणयोग्यश्वासोच्छ्यासानिलाभ्यामाहत तद्वणयोधकारिकायाँत्पाद्कतत्पद्मान्येव आलवालानि तेष्यमृत- पूरणं कर्तुं सरन्ध्रकाभ्यन्तरधरपट्सिरा एव हेतुभूता भव- न्तीत्पर्थः ।</p>
+<p>नजु सिरामार्गगतासृतप्रवाहप्रतिबन्धकजन्यामयकारणं आ- मपित्तविपसारं भवितुमहेति तत्सिरासंसगसंस्कारजातरोग- हेतुकत्वात्, यत्नैवं तत्नैवं यथा घटः। इत्यनुमानप्रमाणेन आम- पिचरसस्यैव हेतुंत्वप्रसंगाादत्यस्वरसादाह-सिरं इति ।</p>
+<p>सिरामार्गगतपवनमांसधात्वनुसृतजानुजङ्घो- रुवीजपार्श्वपद्मगत इ, उ, ऋ, ए, ओ, ऐ वणोंद्वो- धकसरन्ध्रकाभ्यन्तरधरसिरामार्गगतपवनगतिनि - रोघानादनिलप्रकोपो भवति ॥ ३५ ॥</p>
+<p>आमपित्तरससारं जानुजङ्घोच्वीजपार्श्वंखितपद्माधारकसि- रामार्गसंस्पर्शनान्मांसधातुद्यणात् इवर्णवोधकसिरास्पर्शनं पव- नगातिरोधनं जानुपद्म उयहेतुकं उवर्णबोधकसिरासंस्पर्धनं पवन- गतिरोधकारकं जङ्घोरुपग्रदयदेतुकं अवर्णवोधकसिरासंस्पर्धानं पेवनगतिनिरोधनवात्सिराध्य उत्पन्नं डानं सिरामार्गगतपवन- गतिजन्यविस्वरोद्वोधकदेतुको भवति । यावद्रोगजनकसामग्री तत्तद्रोगनिदानहेतुमूतविस्वरोद्वोधककार्यकारिणा भवति । उदर- पाण्डुशो तविसर्पकुष्ठरक्तवातपवनकार्याणां एकसामग्रोजन्यत्वात् तत्सिरागतपवनकार्यमेदादेव तड्रोगमेदं जनयतीत्यर्थः। तत्तद्रो- गनिदानं तत्तत्वस्वरविशेषावर्णात्मकपदोबारणं तत्तत्वयाधिवि- जानहेतुकं भवतीत्यर्थः। 174</p>
+<p>आय्वेंदस्त्रे</p>
+<p>नजु पवनविकारा बहबस्सान्ति । तथाहि नेत्रवायुः, कर्ण- बायुः, शिरोवायुः, पक्षाधातवायुः, घनुर्वायुः, अर्दितवायुः, गुल्म- वायुः, झीहवायुः, करिवायुः, इति । तत्तल्लक्षणलक्षितानि तत्तद्- ज्ञापकान्यपि बहूनि सन्ति । सिरासंचरितपवनगतिविकारमेदात् तत्तदङ्गस्थितानि तत्तविकारभूतानि । एक एव पवनस्सन् तत्तं दङगतोपाधिनेदात् तत्तज्ञायानिधेयाः तत्तदङ्गोपद्रवकारकाः म- णवातुकाव भवन्तीत्यखरसादाह-तदिति।</p>
+<p>तत्तिरामार्गगतपवनप्रकोपभेदाधिष्ठानोपाधि- भेदात्पवनविकारभेदाः । 'आमपित्तविपरसविरोधि द्रव्यं भेषजम् ॥ ३६ ॥</p>
+<p>आमपित्तरसविरसजातरोगास्तच्छव्दार्थः । तत्सिरारन्व्रमा- मेंषु अनिलविकारो भूत्वा तत्सिरासंसगेप्रदेशेषु यावत्कारणा- नुगतपवनगतिनेचिञ्यात् उवर्णवाधकसिंगसंस्पर्धनं पवनगतिरा- धकारकम् । कार्टप्रदेशपद्मश्वयथुहेतुकम् । एवर्णवीधकसिरामार्ग- संस्पर्शनं पत्रनगतिरोधकारकम् । बीजपद्मश्वयधुहेतुकम् । ऐवर्णो- द्वोधकसिरामार्गगतपवनगतिरोधनं तत्पार्श्वश्वयथुहेतुकम् । आ- मपिचरससारं वीजपार्श्वश्ववधुद्देतुकम्, तद्वणेवाधकासरामार्ग- गतपवनगीतकारकत्वात् । यत्नैवं तत्नैवं यथा घटः । इत्यनुमाः नेन अच्स्वराधिष्ठानहेतुभूततत्तत्वयाधारकसिरारन्ध्रभागगतप- वनगांतः सुस्वरविशिष्टवर्णात्मकपदज्ञानप्रतिपादिका, ज्ञानच्छा-</p>
+<p>ताच्वीष्ठपुरव्यापारात्मकवाद्यपवनाहतसंस्कारोहो. प्रयत्नादिना<sup id="fnref:p211-1"><a class="footnote-ref" href="#fn:p211-1">7</a></sup></p>
+<p>चत्रांत्रशः</p>
+<p>175 धकदेतुभूतत्वास्, यन्नैवं तन्नैवं यथा घटः । तत्तव्रचाधिनिदानज्ञानं तत्तात्सराधीनवर्णात्मकपद्वानहेतुकं, अविकारहेतुकसामग्राजन्य- त्वात्, यज्ञैवं तज्जवं यथा घटः । वाह्यपवनाकर्पणजातताव्वोष्ठ- पुटब्यापारसंस्कारोद्वोधकवर्णाधारान्त्रं विरसद्रव्यादनजन्यपवन- प्रकापहेतकस्वरवोधकारकं, पचनप्रकोपठक्षणज्ञानवोधकट्रव्यत्वात् आमपित्तसिरासारं याददासिरासंस्परांनात् तत्तदङ्गजन्यरोगा इति । सकळपवनरांगजनकसामग्री अमपित्तसारः, तत्तदद्वावलग्न- सिरासंस्पर्शनसामग्रोस्वरूपत्वात् । नानारूपघटानां एकमृत्वि- ण्डमेव कारणम् । तथा आकाशादिवद्इजन्योपाधिमेदात् कर्ण- पवनरोंगः नेत्रपवनरोगः शिरःपवनरोगः इति व्यपदिस्यते ।</p>
+<p>नज आवधित्तसारः उद्दरपाण्ड्शोफविसर्यकुष्ठपवनरो गाणां एकमेच कारणमिति वक्तुं न शक्यते, तत्तन्नामभेदेन कार्यभेदस्य इष्टत्वात् । तत्र कारणभेदोऽस्तीति अवद्यं ज्ञात- व्यम्। घटः कलश इव मेदा भवतोति न वक्तव्यम् । तदि सर्वे प्रथवधीदराकारत्वेन अयं घट इति घटत्ववति घटत्व- प्रकारकत्वं जातुं शक्यत्वात् । न तद्वदेवात्रापि भविष्यति. अयं पाण्डरोगः अयं शोफरोग इति रोगत्ववति रोगत्वविशिः ष्ठप्रकारकत्वेन जातुं शक्यत्वादिति वाच्यम्, तेयां सृद्विकार- ध्यक्तीनां जलानयनकार्योपकारकत्वं पृथुवुझोद्रराकारच्यक्तीनां व्य- क्तिभेइज्ञाने सत्यापे पृथुबुझोदराकारस्य एकप्रकारकत्वस्य इष्ट- त्वात् । इष्टान्तेनापि अभेद्जानमात्रामति नानुभूयते । तह्रद्रत्रापि फलमेदरूपभेदचिकित्साभेदज्ञानानुमवस्य दृष्टत्वात्, इति चेत् छ । तद्वदवापि कार्यभेदाभाषोऽस्ति । तथाहि-आमपित्रसारः उकरागेषु एक एव हेत्मवति। तत्तचिकित्साभेदेन तत्तज्ञाम भेवाचुमवः कथमपछापयितुं शक्यते ! अत्र झमः-आमपित्त- 176</p>
+<p>आयुर्वेदस्त्रे रससारस्तु उदरपाण्डुशोफविसर्पकुष्ठवातरक्तवातविकाराणामेक पव हेतुर्भवति । स एक एव कार्यजनकः । सिरामार्गगत- पवनगतिनिरोधनरूपकार्यकारकद्रव्यत्वात् । तत्पवनगतिनिरोधनं पतदामयहेतुकम् । तत्तु कचिदङ्गभेदेषु रसासम्दूषणद्वारा त्व- क्पालित्वं करोति । स पाण्डुरोग इति व्यवहारमात्रभेद उप- लभ्यते । तदेव यदा तांत्सरासंसर्गभेदवशात तत्पवनगतिनिरो- धनं मांसधातुशोपकं भवति रतरमांसधातुः पृथुर्भवति । तच्छो- भरोग इति व्यवह्रियते । तद्रतिनिरोधनं यदा मेदोधातुद्रपकं भवति स मेदस्सारः बहिःस्फोटरूपेण स्फुरणात् पवनविसर्प- रोग इति ज्ञानं जायते । स आमसारः मेदोधातून् सन्दृष्य तद्वहिभूतमांसधातमाबृत्य त्वग्धातं प्रविदय बहिस्सपति चेत तकष्ठं भवति । यावत्पवनाधारकसिरा आमपित्तरससारग्र- स्तास्सन्तः यावत्पद्मविकारकार्यकारितत्तासिरावर्णविकारं कुर्व- न्ताति कुष्ठाः, कुल्सिताङ्गविकरं कुवन्तीति कुष्ठाः । पादपन्नाधार- कसिराइइतामार्पत्तरससारसंस्कारयुक्तसिरा तद्विपसारं स्रवति । तत्पद्ममापूर्य पादाङ्गलिभ्यः स्रवति । तच्छासानि शीर्णानि भव- स्तीत्यर्थः ।</p>
+<p>नतु रसविरसजन्याजीर्णजन्यामयहेतुकत्वे सति मेदोस्थि- मजाधातगतसिराधारकपद्माश्वितामपित्तरलविषसारजन्यामयहेत- कत्यादिति व्यतिरेक्यनुमानप्रमाणेन प्रतिपादितामयानां अजीर्ण- जन्यामानिवर्तकसामग्रचातीरिकसामग्रीनिवर्तकद्रव्यत्वात् इति । तस्माछङ्घनतदुपयोगद्रव्याणि निवर्तकानीति आयुर्वेदसूत्रचयं ब्याचष्टे । पवनप्रकोपहेतुकविरसाजातं रसाखङ्भांसचयप्रदेशगतं भवति । स्वाहम्ललवणरसाधिक्यादनेन अजीणे जाते सति पवन- मकोपो भवति । अचां वर्णानां आधारभूतपद्माधारकसिरासंस-</p>
+<p>चत्रपंप्रथः गेवशात् पवनामयाः प्रवर्धन्ते । तज्जनकामशोष सति तन्निवतेते । तावद्विरसाइनादजीणांदामप्रवृद्धौ सत्यां रसाख्खांसगतसिरा- संस्पर्शनाधत्र पवनविकारो जायते स आमपित्तसारः आमाधयं प्रविदय हरकमलप्रवेशनात् विपसंसगेवत् यावद्रोगहेतुकं ताव- बात्यन्तगंतासिरासंस्पर्शनात् तदातून्तन्दूच्य रसाखचांसमेदो- धातवः दूषितास्सन्तः ऋमात्पाण्डुशोफविसपांमयाः प्रबर्धन्ते। सुतरां मेदोधातुविकारे सति कुष्ठं भवति। स आमापिसकारः रसाख्झांसधातून्सन्दूष्य मेदोधातुस्थितत्वात् तावद्धातुसारस बहिःप्रदर्शनमेव कुछरोगकारणं भवतीत्यर्थः।</p>
+<p>ननु विसाराधिक्यादनजातरोगास्तु अजीर्णरोगजन्यामया बहवस्सन्ति । तत्कार्यभेदस्य इष्टत्वात् कारणभेदी वक्तव्यः। आमपित्तसारस्य एकरूपत्वात् शोफपाण्डुविसपीमयानां घातु- दूषककार्यस्य एकत्वात् तत्र वक्तं शक्यते । तत्कार्यव्यतिरिक्तकुष्ठ- रोगकार्यस्य भिन्नत्वादित्याशयं मनासि निधाय कुष्ठरोगागमहेतुं वर्णयति - पूर्वस्मादिति ।</p>
+<p>'पूर्वस्माद्दिगुणं पृथुतया भाति" ॥ ३७॥</p>
+<p>पूर्वधातुभ्यः स्थूलत्वं द्विगुणंप्रतीयते । न च तन्तुवद्धातुसा- रस्रावितरोगस्वरूपत्वात् सिराशीण्डिल्यतया पृथुत्वं भासते । आमपित्तसारस्य यावत्सिरासं त्पर्शनं तत्तद्रोगाणां तत्तत्सिरासं- स्पर्शनं कारणं भवति । तथा सति कारणवैचित्रधात् कार्यवीच- त्रयं प्रतीयते । तन्तुगतरूपाजुगतरूपानुविधिवरूपवस्वं यावचन्तु-<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">8</a></sup></p>
+<p>आयर्वेदसत्रे गतरूपानुसारिवैचित्रचं तज्जन्यपटवैचित्रचं करोति। कारणगुणा हि कःर्थगुणानारभन्ते । यावस्तिरासस्वर्शनं तावस्तिराधारकपद्मगत- विकारकारक, तदन्यरोगकार्यहेतुकत्वे सति तदोतुकत्वात् यन्ने- वं तन्नैवमिति । पाण्डुशोभविसर्पकुष्ठरक्तवातामयानां आमापित्तरूप- विषसंसगीविशिष्टसिराणां नानारुपकार्यजनकत्वं स्टयते।</p>
+<p>आमणित्तसारस्य एकत्वेऽपि तज्जनकद्रव्याधिक्यं कारणता- वच्छेदकं भवतीत्यर्थः ।</p>
+<p>नजु सर्वदारीरव्याप्यपवनप्रकोपे सति तत्संचारयोग्यधातु- शायो जायते । शोपणेककार्यकारकस्क्षमुणद्रव्यत्वात् अनन्ताव- च्छेदकं रूक्षगुणवत्त्वधातुशायककार्यकारकत्वं प्रथमत एव प्रति प्रतिपादितम् ।</p>
+<p>तत्र. रूक्षो लघुइशीतः खरस्सूक्ष्मश्चलोऽनिलः ॥ इति.</p>
+<p>तस्मात्पचनविकारमात्रेण आमापेत्तरससारस्य एकदेशस्थि- तत्वाः ( सर्वधातुराोषणं कर्तुं न राक्यत इत्याहायं मनसि निधाय पवनविकारं प्रतिपादयति-त्रिसहस्रेति। त्रिसहस्रसिराहेतुकं मधुरीभूतं ज्वलयति'॥३८॥</p>
+<p>धात्मदेशवात्वपद्माधिष्ठितावणाँचारणसामग्री विस्वरप्रति- पादिका यदि भवेत्तदा पवनप्रकोपकारकमधुरीभूतद्रव्यादनजात- पवनविकारकायँहेतुत्वात् स्वाहम्छछवणरसवद्वस्यधातुप्रदेशवात- पद्माधिष्ठितावणाँचारणसामधा विस्वरप्रतिपादिका याद भवेत्त- दा पयनप्रकोषकारकमधुरीम्तद्रव्यादनं पवनरोगप्रागनावपरि- पाळनकारकास्तास्सिराखिसहस्रसंख्याकाः पाद्यग्राधारकाः ता-<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">9</a></sup></p>
+<p>170</p>
+<p>चतचेत्रकः वीरसरायच्छररिंभवति पवनविगत्याधारकसिराणां तत्तइतितिरो- धानकारकट्रध्यं किं वक्तव्यम् ! तत्पवनप्रकोपकारकं भवति । व तावद्धानुशोषकं, किंतु वेदना रोगकार्थं भवातीत्यर्थः ।</p>
+<p>ननु सर्वद्रव्येषु मधुररसः पवनप्रकोपनिवर्तको भवति। स्था- वरजातिस्थितमधुररसः पवनप्रकोपकारकः । जन्नमादिस्थितमधु- ररसबद्ध्यं पवनप्रकोपहारकम् । तथाऽपि उभयमपि परमधातु- पोषकम्। स्थावराणां स्वादुरसः रसासम्धातुविकारकः । जङ्ग- मानां स्वादुरसः सर्वधातुपोपको भवतीत्याशयं मनासि निधाय प्रजाजननहेतुं प्रतिपाद्यति-प्रजेति ।</p>
+<p>प्रजोत्पोदकहतुभूतं भवति ॥ ३९ ॥</p>
+<p>0.01</p>
+<p>जङ्गमानां मांससारः पयोधिकारी भवति । तत्सजातीयान्य- सारोऽपि सर्वशरीराणां धातुरसस्स्वातुरेव भवति । तत्स्वातु- रसः प्रजाजननकारकः रेतोधातुविकारहारकद्रव्यत्वात् । खेचरा- णामण्डजस्वावुरसः पवनप्रकोपहारकः। भूचरदारीरजातकोरःवे- कारजाताः पवनहरञ्जूक्रघातुपोपका इत्यर्थः । स्थावरद्रव्यानिष्ठमधु- ररसानामिश्चकाण्डादिजन्यानां सर्वधातुपोपकत्वं वक्तुमशक्य- त्वात, स्थावररसात्मकत्वात् तन्निग्रस्व। दुरसो गुरुभवतीत्यस्व- रसादाह मधुरेति।</p>
+<p>'मधुररसादनादसृग्धातुर्भवति ॥ ४० ॥</p>
+<p>स्थावरनिष्ठमधुररसादनं जङ्गमधरीराणां रसाखग्धानुप्रव-</p>
+<p>मजुरेति सूत्रात्याक् ' सरीपर अमारस्तवंमावदति'' इत्योधकः पाठः</p>
+<p>180</p>
+<p>आय्येदस्वे र्थकं रक्षकाण्डादिइब्यजन्यरसवदुब्यत्वात् । रसाखग्धात्वामेवर्ध- कस्स्थावरनिष्ठस्वादुरसो भवतीत्वर्थः।</p>
+<p>स्थावरनिष्ठाम्लरसस्य प्रयोजनमाइ-आम्लेति ।</p>
+<p>आम्लरसादनं मांसधातुपदं भवति ॥ ४१ ॥</p>
+<p>स्थावराणां खवणरसस्यप्रयोजनमाह- छवणेति ।</p>
+<p>लवणरसो मे'दोधातुप्रदः ॥ ४२ ॥</p>
+<p>स्थावराणां लवणरसः जङ्गमंदरिाराणां मेदोश्रातुप्रवर्धको भवतीत्यर्थः।</p>
+<p>नजु स्थावराणां स्वादुरसः पवनप्रकोपकारकः । जङ्गमदा- रीराणां स्वादुरसः पवनप्रकोपहारक इति भेदकथनं कथं वक्तुं राक्यते । तहदेव पड्सानां गुणप्रदानं भेदद्रव्यस्यैव वक्तं शक्य- त्वात् स्थावराणां गुणप्रदानं पड्सानां तत्तज्ञात्यवच्छेदेन भेद पव स्यादित्यस्वरसादाइ - आद्योति ।</p>
+<p>आद्यदिघातुसारं जङ्घापद्महेतुकम ॥ ४३ ॥</p>
+<p>तिकरसाभिवाधितं मेदोधात्वन्तस्थितददादळपद्यं कण्ठव- देशगतम्। सहस्रसिरादागतामृतं तस्य पोषकम्। आच इति- स्वादुरसवइब्यम् । वे इति स्माम्मसोरेकीभूताधिकजातद्रव्य- गुणसारं स्वादुरसवइब्यं तदेव निवर्तकं भवतीग्रियत् तत्कयं कातुं शक्यते ! शुक्रधातुपोषकस्वादुरसं आद्यदिधातुरसाख्ग्धा- तुदूच्यं भवति ! जङ्गमद्रव्यनिष्ठस्वादुरसं सर्वधातुपोषकम् । त । गब्वं पयः गब्वं घृतं रसाखग्धातुविकारानिवर्त्यतदातु- पोध्यं भवति । तत्स्वादुरसस्य संवैदारीरपुष्टिकरत्वात् अभिल-<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">10</a></sup></p>
+<p>चतुर्थेप्रश्नः</p>
+<p>181 निवर्तकस्वादुरसवद्वव्यत्वात् पाद्पद्याधारकजङ्घापद्याधिष्ठिताज्व- र्णानां आधारो भूत्वा स एव सुगतिकारकस्सन् तत्त- त्पद्मानि तत्तद्धिविवर्णानि च सहस्रारपद्मगतामृतं सहस्र- सिराभ्य आहत्य तत्तद्वणांधारकपद्ममाष्ठाव्य तत्तद्वणांनुभव- ज्ञानद्वारा पैकारजापकपवनः तस्य पोपको भवति। तिकर- सामिवर्धितपित्तदोषः नामेरधस्स्थतदशदळपद्मं स्वाधारं कृत्वा पवनहतामृतं स्वाधिष्ठानभूतं द्शदळपद्माप्लाब्य हलादिव. र्णानां ओत्रप्रदेशं प्रापयन् तिकरसः मांसमेदोधातुपोषको भ- वतात्यर्थः ।</p>
+<p>ननु अनस्सन स्वराः सन्तः सरन्ध्रकाभ्यन्तरधरसिरामार्गे- भ्यः श्रोत्रप्रदेशं प्रसरन्तः स्वराइश्रुयन्ते । पादपग्रमारभ्य बीजपार्श्व- पद्मपर्यन्ते पवनस्थानमिति । अत एव चलनात्मकं कर्म कुरुते । जङ्खाभ्यां पद्धचां धमांऽसीति शरीरापनमानमौ भवतः। तदेवं चलनात्मकगतागतभेदं पवन एव कुरुते। तेनैव स प्रचरति। बीजपार्श्वपद्ममारभ्य हस्तपद्मपर्यन्तं कचटतपवर्गपञ्चकस्य तत्त- त्वद्याधिष्ठितत्वात् । सरन्ध्रकाभ्यन्तरगतपवनस्त स्वाभिमानप- बेषु खित्वा अन्तां वर्णानां तत्तद्वणैसन्ध्युचारणार्थं सुपदप्रयोगो- भारणार्थं तत्वदसमूहवाक्योबारणार्थं स्वाभिप्रेतार्थयोधनार्थं पद- वाक्यप्रयोगव्यतिरेकेण स्वस्यापरस्य बोधयितमशक्यत्वात् । तसादाईभः साकं हलादयः स्वाभिप्रेतार्थं परेषां विवोधयितं राक्तवन्ति। अत एव शब्दशास्त्रे वैयाकरणैः प्रथमत एव प्रतिपादितं-</p>
+<p>"वृद्धिरादैच, अदेङ् गुणः, इको गुणवृद्धी " पतत्सूवत्रय- स्यार्थे महामाध्य सबै प्रपश्चितम । अत्र यत्प्रतिपादितार्थं अञ्मिः 152</p>
+<p>आयवेदम्त्रे साकं इलादयः कार्यकारका भवन्ति । पित्तदोपामिमान हुझिसित- तत्तत्पद्मस्थितवर्गपञ्चकवर्णानां तत्तत्सिरागतपवनः स्वाभिमानभू- ताज्वणीन् यथाविधि शास्त्रप्रतिपादितार्थान् बोधयितुं स्वरसहित- इलादीन् सिरास्यदोषगतिज्ञातइाब्दः कर्णयाः प्रपद्यत इति । पित्त- प्रदेशपद्मस्थितवर्णान् पवन पव प्रापयतीत्याह-तिक्तेति ।</p>
+<p>तिकरताभिवर्धितं मेदोधातुस्थितदशदळपद्मं कटिप्रदेशगतम् । सहस्रसिरादागतामृतं तस्य त- त्पोषकम् । तिक्तरसाधिककफप्रदेशामृतं तत्र दो- षजन्यम् । पिङ्गलामार्गादागतपवननिरोधनं सुभे- पजं सुपोषकम् ॥ 88 ॥</p>
+<p>तिकरसट्रव्यादनसंस्कारजन्यगुणाः तत्तद्विध्दादनरमजन्य' रेगगवद्यात स्वस्तीचारणाधीनवर्णात्मकपद्समूहवाक्यअवणं तत्त- त्पद्माधिष्ठितरोगविद्यानहेतुकं भवति । ताल्वोष्ठव्यापाराधीनवणां- बारणहेतुभूततत्तत्वयास्थितरोगजनकसामग्रधा यावद्धानवणाँचा- रणजन्यवर्णाकारं विश्वाय कफविकारहेतुकस्वाद्वम्लरसंबद्धव्या- धिक्पाद्नजन्यकफरोगस्य तन्निवर्तकासृतं पिङ्गळामार्गाद्रागत. पवननिरोधनजन्यामृतं सुमेषजं भवतीत्यर्धः ।</p>
+<p>हीनवर्णोधारणहेतुकतद्रोगस्य सन्निवर्तकद्रव्याभावेऽपि बहिः पवनरेचन तत्पूरणं च निवर्तकं अवतीखाह-वहिरिति।</p>
+<p>वहिः पवनं रेचयेत् तमेव पूरयेत' ॥ ४५॥</p>
+<p>अस्य फलमाह । तस्मादिति-<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">11</a></sup></p>
+<p>चत्र्यं प्रश्नः</p>
+<p>183</p>
+<p>तस्माचिरायुर्भवति'॥ ४६ ॥</p>
+<p>नजु पतत्सर्वं न संसुज्य घटते। तल्वोष्ठपुटव्यापारसाम- प्रचां सत्यां वाडिछतार्थः आत्रप्रदेशगतशब्दजनितवाक्यअवणेन तत्पदार्थः वाक्यविषयो भवति । न तत्पद्माधिष्ठितवर्णसिराभिरेव बाष्यते. गौरवात्। "यदि मनसा ध्यायति तदाचा वदति, तत्कम- णा करोति" इति श्रुतिरेवात्र प्रमाज्ञापिका। किंच "अकुहविस- र्जनीयानां कण्ठः । इचुयशानां तालु । उप्पध्मानीयानामाष्ठौ । ऋटु- रपाणां मूर्था। ऌतुलसानां दन्ताः " इत्यादिवातिंकवचनानां विद्यमानत्वात् तत्तत्पद्माधिष्ठितवर्णान् ओवप्रदेशं प्रापयितुं त- चत्सिराणां तत्सामाग्रचभाषादित्यस्वरसादाह-चन्द्रेति।</p>
+<p>चन्द्रकलायतमरुत्प्रचोदितपद्मं मुकुलीभवति । सूर्यकलागतपवनाहिकसति ॥ ४७॥</p>
+<p>चन्द्रकला ताल्वोष्ठपुटच्यापारसामध्रपां सत्यां चन्द्रस्वरादा- गतपवनेन मुकुलीभवाने । एतद्वर्णोत्पादकताल्वोष्ठपुटञ्यापारसा- मग्रीजन्यपवनात्सरन्ध्रकाभ्यन्तरधरसिरामार्गं प्रविदय तत्तत्पद्मा- धिष्ठितवर्णान्ग्रहीतुं तत्पद्ममुकुलीभाव एव कारणं भवताति तत्सर्वं मनसि निघाय तत्तद्ववाधिनिदानं पूर्वस्वराद्विइतस्वराः, तत्पन्माधिष्ठितरोगाधिज्ञानहेतुत्वात् इत्यत्र प्रमाणं वर्णोचारणश्र- वणज्ञानानुभव एव। तद्वानं कीहरामित्युक्ते अनुभवं पृच्छेत् न तद्वोधयितुं शक्यम् । क्रिष्ट्रोबारणं यदा क्रियते तस्य बीज- पार्श्वस्थानत्वात् तद्वचापारजनकपवनस्तत्सिरामार्गे सञ्चरन् कव-<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">12</a></sup> 184</p>
+<p>आयर्वेदसवे णे गृहीत्वा श्रोत्रप्रदेशं गमयति । तदाऽत्र 'कः' शब्दो जायते । तत्कणीविवरं गत्वा आविर्भवन्ति । तेषां वर्णानां कण्ठ एव स्थानं भवति । इच्चयशादिवर्णा अपि तालप्रदेशं गत्वा आविर्भवन्ति । खतुलसा अपि दन्तदेशं गत्वा आविभवन्तीति परंपरया तत्त- रसजातांया अप्याविर्भुता इत्यर्थः । एवं सूर्यकला सहायं कृत्वा तत्तरपद्मं विकासयन्ता वर्णान् जनयति ' एवं चन्द्रकला च सर्थ- कला च तत्तत्पद्मानां निमोलनोन्मीलन च करोति । यावदर्थ जानाति तद्र्धमिच्छति तावदर्थवद्यारितदाब्दा विषयो भवतीत्येवं मनसि निधाय ताख्वेष्ठपुद्रव्यापारं करोति । तेन वायु- रुत्पन्नस्सन् तजातीयसिरागतपवनं सम्प्राप्य तज्ञाव्छितार्थप्रति- पादकवर्णसमूहं पदमुद्दिस्य ताल्वेष्ठपुटव्यापारसामप्रधा च राज्द उत्पद्यत प्रवेत्यर्थः ।</p>
+<p>नन् भेरीदण्डसंयोगेन यावत्पवनानुगतशब्द्रध्यते । तत्र वायोस्सिरादेव्यापारं विना स वायुदशब्दबोधको भवति। तद्र- देवात्रापि स्यादिति चंत् न। तस्यापि शरारमस्ति चर्मपुटमावृत्य आकाशाइयन्तरस्तन भेरीशरीरामीति व्यपदिइयते। तत्र सिग- गतपवनब्यावारं विना शब्दोत्पत्तिः कथं स्यात् । तद्वदेव वर्णातम- कपदं भ्रयते। तत्र भेरीशब्दो जात इति कथमनुभूयत इति ताहरार्थंध्वन्यात्मकराब्दमात्रमेव ध्यते । स वर्णात्मकः चैतन्या- धिष्ठितसिरादिव्यापारं विना तस्य असंभावितत्वात् । ध्वन्यात्मक- राब्दत्वात् अस्यास्सामग्रचा न तत्र तात्वर्यम्।</p>
+<p>नजु वर्णानां चैतन्याधिष्ठितश्चतिरवत्वात् ताट्वोष्ठपुटव्या- पारस्य समानत्वात् वर्णात्मकशब्दः कथं स स्पादिति चेत् मनुष्याणामिव पश्चादीनां अविरळकण्ठामावत्वेन वर्णात्मकशब्दो 2 m. 11</p>
+<p>चत्रधंप्रथः</p>
+<p>185 न अयंत नार्थवोधोऽप्यास्त, ाइतार्थमियं प्रवृत्तिरस्यास्ताति। अविरळकण्ठत्वमवात्र प्रयोजनस् । तस्मात्तणादनमाहागे भवति।</p>
+<p>नतु अविरळकण्ठत्वमेव वर्णाताकशब्द्निष्पत्ती प्रयोज- कम्, तर्हि अविरळकण्ठत्वं खेचराणामप्यस्ति तत्र वर्णात्मक- राज्द्रानम्पत्तिः कथं न स्यात्? मर्नुष्याणामिव अविरळकण्ठ- त्यस्य खेचरणामपि समानधर्मत्वात् । वर्णात्मकदाब्दः कथं नो- पलभ्यते तेषां? यरिकचिच्छब्दाः अयस्ते । मनुष्याणां तत्निष- यकक्षानामावेऽपि तत्तज्ञानीयानां तदुचारितदाव्दविषयकज्ञान- मस्ति । अन्यथा तेषां प्रवृत्तिरेव न स्यात् । तदन्यथानुपपत्त्या शब्दविषयकज्ञानं कल्प्यते । अविरळकण्ठवज्ञातिमजन्त्वारित- राष्ट्रा वर्णात्मकाः, तत्तज्ञातिविषयकजन्त्वारितशब्दशानप्रयू- चेरुपलभ्यमानत्वात् मदुद्यारितशब्दविषयकज्ञानानुसरितप्रवृत्ति- विषयवत् । तस्माद्विरळकण्ठवजातिविशिष्ठजन्तूनां तत्तजाति- विधिविहितविषयकज्ञानानुभवानुसरितप्रवृत्तईष्टत्वात् इत्याशयं मनसि निधायाह-इडेति।</p>
+<p>इडापिङ्गलाभ्यां प्रवहति ॥ १९ ॥</p>
+<p>इडापिङ्गलापधनवज्ञातिविशिष्टजन्त्चारितशब्दाः वर्णात्म. काः, चन्द्रस्यैकलाप्रस्ततत्तत्पद्माधिष्ठितवर्णांनां निमीलनोन्मी- लनसंस्कारजातशब्दात्मकत्वात् । पश्वादीनां न तया, एकदा उमयस्वरात्मकत्वात् । अत एव तृणादिइव्यमपाचितमध्रमात्ति पशुः, उनयानिळानळात्मकत्वात् । सेचराणामापे तथैव । जलच- राणामपि अपाचितान्नादनं इडापिङ्गठागतानिलाभ्यां पाचकपित्तं<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">13</a></sup></p>
+<p>आयर्वेवस्त्रे 186 त्मकाः, पुराणादी तथा प्रतिपादितत्वात् । अन्ययुगादौ प्राणा दिपञ्चवायूनः अस्थिगतत्वात् तत्काळे राष्ट्रा वर्णात्मका भव- न्ति । सर्वशरीराणां सात्मकत्वादेव तथा वक्तुं शक्यते । जीव- चछरीरं सात्मकं प्राणादिमत्त्वात् इत्यनुमानेन प्रमाणेन यानि यानि शरीराणि सात्मकानि तानि सर्वाणि प्राणात्मकान्येव। कलियुगकालप्रस्तरारीरादिगतप्राणादियायवः रसासग्धातुगताः। तदन्ययुगकालग्रस्तशरीराधिष्ठितप्राणादिवायवः अस्यिगता भव- क्ति । यत्वय्यकालग्रस्तानि शरीराणि अधर्मात्मकानीत्वत्र अधर्म- त्वम्पाधिः ।</p>
+<p>नजु शरीरत्वावच्छेदेन सर्वशरीराणां प्राणादिमस्वादेव शरीरत्वावच्छे (कस्य स्थावराणामपि सन्वात् तेवामपि शब्दो- चारणत्वधसंग इत्यस्वरसादाह-पडिति।</p>
+<p>पड्मलानामादिभूतं म्लाधारकम्' ॥ ४९ ॥</p>
+<p>पट्कमलाधिष्ठितदारीरत्वं येपामस्ति तेषां दाव्दीबारणेऽपि सामर्थ्यमस्ति । तथा न स्थावराणां पःद्पणावच्छेदकं भवति । जहमदारीराणां शिरःकमलस्यामृतसारवत्योषकत्वस्य तेषामव- च्छेद्कत्वात् । तत्सहस्रारपद्माधिष्ठितद्यीर्थवस्वात् द्रिारःकमल- स्थामृतवत्त्वं दारीरपोषकम् । तत्स्यावरदारीराः पादपा इति । तस्मात्तेयां मूलाधारपदां पट्कमलात्मकं न भवति । सर्वेयां श- रीरत्वावच्छेदकत्वस्य साधारणत्वेऽपि येपां शरीराणां मुलाधा- रपद्मं पटकमलात्मकं तेषां दारीराणां दाव्दीखारणत्वस्य योग्य- त्वादित्यर्थः ।</p>
+<p>नजु स्थावराणामपि मुलाधारपदां द्वादळात्मकं तिकोष- णरसात्मकं तदेव । तदेव शिरःकमलस्थं सन्मांसमेदोधात्वात्मकम् । तत्र मनुष्याणां सहस्रारपद्मं तत्तविछरलि प्रतिभाति। स्थावरा-<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">14</a></sup></p>
+<p>चत्र्यं प्रश्न:</p>
+<p>187 णामपि अप्रशासं तदेव। शिरदिशस्त्रामुढात्मकत्वात् शालामा- णि प्रवर्तन्ते । पट्कमलानामादिभूतम्लाधारकत्वलक्षणस्य स्थाव- राणामपि सत्त्वादित्यस्वरसादाह-तिकोति।</p>
+<p>तिक्तोषणरसप्रदानजन्यमदोमजाधारकदहाद- लपदां सहस्रसिरादागतामृतं तत्र सिश्चति' ॥ ५०॥</p>
+<p>शाखाङ्करादयः तिकोषणरसप्राधान्येन जायन्ते । अङ्करप्रा- दुर्भावसमये तिकरसो वा ऊपणरसो वा यावदुचितसारः प्रतिभाति, तत्तदङ्गरस्य मेदोमजाधारकत्वात् अङ्गुरादिकमेव वदादळपदां, मूलाधारकं च तदेव भवति, उभयोरपि कदाचि- द्वीजावायकत्वस्य इदयत्वादित्वर्थः ।</p>
+<p>नतु मनुष्याणामिव कुण्डलिनीशकरेमावात् इडापिङ्गलानु- सरितत्वात् श्वासोच्छ्वासाभावेन तद्वशादेव अमृतावसेचन झा- खिशरीरस्य अयोग्यामित्यस्वरसादाह-इडोते।</p>
+<p>इडापिङ्गलागतामृतं सिश्चति ॥ ५१ ॥</p>
+<p>तस्पत्रचलनमेव शासिनां भ्वासोच्छ्वासौ भवतः । शा- साम्रं दशदळपद्यात्मकं सुरूपत्वात् । सुलावण्यात्मकत्वात् । चम्नुरिग्द्रियाविषयसुखज्ञानानुभवरूपविषयकत्वात् । तच्छासाम्रव- तिंदशदळपदां चक्षुरिन्द्रियविषयकं सुखानुभवविषयस्वरूपत्वात् । बाखिनां तत्पद्यमेव पोषकं भवतीत्यर्थः।</p>
+<p>नजु शाबाआणि सुरूपाणि सुलावण्यानि सुकुमाराणि, चक्षुः- प्रतीतिविषयसुखानुमवविषयहेतुमूतत्वात् इति यदुक्तं ताभिन्यं,</p>
+<p>"नतन A. &amp; B कोमगोदेश्यते.<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">15</a></sup></p>
+<p>आयर्वेदसत्रे 188 सर्वपदार्थानां चाञ्चपत्रतीतिविषयत्वादेव सर्वपदार्थानामपि सुखा- नुसवविषयत्वस्य वक्तुमशक्यत्वादित्यस्वरसादाह-सर्वार्थांना- मिति।</p>
+<p>सर्वार्थानां हेतुभूतानां सर्वसुखसाधकम् ॥५२॥</p>
+<p>सर्वार्थानामिति</p>
+<p>"समिधो यजति । वसन्तमेवर्तुनामयरुम्धे । तनूनपातं यजति । “ इत्यजुबाकस्य स्वर्गसाधकयागानुष्टानहेतुभूतत्वात् धर्माविषयप्रतिपादकत्वामित्युक्तम् । फलितार्थस्य आदिरूपेण फल- विषयकार्थप्रतिपादकत्वात् पदार्थकपपुरुषार्थप्रापकद्रव्यत्वात् "पु रुषायाँ ऽयमिति फलितपुष्पफलानां हेतुभूतत्वात् कामनाविष- यकत्वादेव, तृतीयपुरुषार्थस्य हेतुभूतर्शात् सर्वशास्त्राभिश्रस्य धर्मज्ञस्य हस्तकौशल्यादिज्ञानवतः सर्वदा परोपकारशीलस्य पण्डितस्य विप्रवर्णभेपजस्य आयुर्वेदार्थद्वानद्वारा चिकित्सकस्य मोक्षप्राप्तिहेतुमूतत्वात् चिकित्तितं मोक्षहेतुमवति । तस्य धुति- रेव प्रमाणप्रतिपादिका। तथा हि-</p>
+<p>"अश्वत्ये वो निपदनं पर्णे वो बसतिष्कृता ।</p>
+<p>गोभाज इत्किलासय यत्सनवथ पुरुषम ॥</p>
+<p>यदिमा बाजयब्रहमोपधीहँस्त आद्धे।</p>
+<p>आत्मा यहमस्य नइयति पुरा जीवगुभो यथा॥</p>
+<p>यत्रीयधीस्समग्मत राजानस्समितामिव।</p>
+<p>विप्रस्स उच्यते भिषम्रक्षोहामीवचातनः "॥</p>
+<p>ज्ञग्वेद. १०, ९७, स.</p>
+<p>इति अतेविंद्यमानत्वात् चिकित्सितस्य विप्रस्यैव मोक्ष- प्राप्तिहेतुभूतार्थत्वात् तच्छाखात्राणां चतुर्विधपुरुषार्धप्रापकत्वस्य वक्तुं शक्यत्वादित्यर्थः।</p>
+<p>चत्र्येप्रसः</p>
+<p>189</p>
+<p>" यहस्य शिरोऽच्छिदात । ते देवावश्विनाषुवन् मिपजी- वे स्थ इम यज्ञस्य शिर प्रतिधत्तम् " इत्यनुवाकस्य तात्प- र्य शास्त्रश्वारणे ब्राह्मणानामयोग्यं, इयं शास्त्राचिकित्सा यावद्या- झणानामयोग्यति. चिकित्सामेदे निपेधितम् । तस्मात् शस्त्र- चिकित्सा न कार्या । इदिरेव कारयितब्या । तत्रापि तत्तच्छा- स्त्रप्रतिपादितसिरादिभेदं विज्ञाय बुद्दैरेव कारपितव्या इत्यस्य य उपदेष्टा स एव कता । अस्यापि सेव श्रुतिः प्रतिपादिका- "तयोस्रोधा भेषञ्यं विन्यदधुरसौ तृतीयं अप्मु तृतीयं बाह्यणे तृतीयम् । तस्मादुद्पात्रमुपनिधाय बाह्यणं दक्षिणतो निषाध भेषजं कुर्यात् रति तिघेः विद्यमानत्वात् । एवमागमशास्त्रे प्रतिपादितम्-</p>
+<p>“दीर्घ तीवामयानां भिषगिव कौशलं नो धातुमायातु शौरिः । "आपहस्तानां जातुं चिकित्सा कार्येत्यर्थः । अत एव सर्वस्वसाधकमित्युक्तम्।</p>
+<p>नतु यदुाईइय प्रवृत्तिः ईश्वरप्रीत्यर्थमुपकारिका भवति सा सर्वफलप्रदायिकेति वक्तुं शक्यते। अत्र तु चिकित्सा- कार्यप्रतिपादकोपकारकद्रव्यत्वादेव पतेषां शाखिनां चतुर्विध- पुरुषार्थफलप्रदानप्रतिपाद्कत्वं कथं स्यादित्यस्वरसादाह-प्र- छतीति ।</p>
+<p>प्रकृतिपुरुपयोरैक्यं भवति ॥ ५३ ॥</p>
+<p>सर्वदा प्रकृतिपुरुषौ फलोपकारकौ । सर्वेषां प्राणदी भवतः । तथा च अतिः- 'अन्न' ब्रह्मोति व्यजानात् । अन्नाद्येव चढिवमानि भूतानि जायन्ते। अन्नेन जातानि जीवन्ति । अन्न प्रयन्त्याभिसंविधान्तीति । तद्वित्राय । " इति अतिरेवात्र प्रमाणम् । 190</p>
+<p>आयर्थेदसचे तस्माद्यदुद्दिस्य प्रवृत्तिः ईश्वरत्रोत्पर्धे पुरुषार्योपकारिका जग- इक्षणार्थं तातुमा स्थावरशरीराण्यभूताम् । जङ्गमशरीराभिवृद्धि कुरुतः । तावुमौ अभिवर्धते । स्यावरमुळ सारमुलत्वक्तारकन्द्- सारसारत्वक्सारसीरसारपुष्पनारफडसारानिय ससारक्षारसार - काः अस्थिसारमजासारकाः । काण्डसारकाः । सर्वे ते पञ्चद- शसाराः स्थावरशरीराः । ततद्वयाधीनां तत्तरसारमेदा निवर्तका भवेयरित्यर्थः ।</p>
+<p>नतु सर्वशरीराणि पाञ्चमौतिकानि । शब्दस्पर्शक्षपरसग- न्धानां आकारादिगुणत्वात् तद्रणब्यतिरेकेण तेषामवस्थानस्य वक्तुमशक्यत्वात् तहाणिनमन्तरेण तहणाभावस्य सत्त्वात् पत- स्साराणां व्याधिनिवर्तकत्वं कथं भवेदित्यस्वरसादाह—पार्थिवेति।</p>
+<p>पार्थिवावयवाधिक्योपलब्धिर्यत्र तत्सारकं पा- थिवगणम्' ॥ ५४ ॥</p>
+<p>आम्लरसस्युगन्धश्चोभयमापि पृथिवीगुणो भवति । गन्ध- वस्वं पृथिव्या अवडछेदकत्वम् । आम्छरसवस्वं गम्धवस्वं च युगपदेवांपलभ्यते । तत्तदक्रमेव तत्तद्ववाधिनिवर्तकं भवति। तथा हि-पुष्पेषु अधिकगम्धोपलब्धिः । तत्पुष्पसारहव्यमिति विशेषम् । नतु अर्कवृक्षस्य झीरसाग्द्रव्यत्वात् तावन्मात्रमेव प्रयोजनं न भवति । तत्पत्रस्थापवनानेवर्तकत्वम् । तन्मूछत्वचोऽ- पि पवनदोषप्रकोपानिवर्तकत्वम् । तत्पुष्पाणि किमिरोगनिवर्त- कानि । इत्यस्य बुक्षस्य सारत्रयमुपलभ्यते । तत्र मुलसार- पत्रसारयोस्सारवत्त्वेनोपलभ्यमानत्वात् तत्सारी अनुभवैकवेची भवतः । तत्क्षीरं यावद्क्वेनोपन्डभ्यते तत्ययोजनकार्यस्य क्षीर-</p>
+<p>· 1'नेत .1&amp;B कोशयोरस्ति.</p>
+<p>चत्र्यंपञ्च:</p>
+<p>191 इब्यत्वादेव तत्पवसारी मूळसार इति व्यपदेशमावम् । तत्वा- धाम्येन वक्तुमशक्यत्वात् इत्यस्वरसादाह - एकति।</p>
+<p>एकदोपनिवर्तकं यावत्तदेकसारकम् ॥ ५५ ॥</p>
+<p>तत्तक्रेषु भिन्नगन्वाभावत्वात् भिन्नरसाभावत्वाच अय- मर्कवृक्षः पवनप्रकोपनिवर्तकः तिकरसवद्रव्यत्वात् । इत्यनुमा- नप्रमाणं वक्तव्यम् । तह्रदेव व्याप्तिर्वकव्या । तथा हि--यावत्ति- करसबहुब्धं तत्पवनप्रकोपानिवर्तकम्. पित्तनिवतकस्वादुरसबहू- व्यस्य पवनप्रकोपानिवर्तकद्रव्यत्वात् । पचमाकारा व्याप्तिः । तयोच्यांसी गृहीतायां सत्यां विषमव्यासिरेव स्यादिति नाश- इनीयम । यावन्पित्तानिवर्तकस्य पचनप्रकोपनिवर्तकत्वन याव- त्पित्तनिवर्तकद्रव्यं तावत्पवनप्रकोपनिवर्तकम् । पित्तनिवर्तकस्वा- दुरसयद्व्यस्य पवनप्रकोपनिवतेकद्रव्यावात् । एवमाकारेण व्याप्तिः यहीतुं शक्यते। न तु तिक्तरसबद्दव्यमात्रं पित्तनिब- तैकम् । तद्यथा-विपतरुफल्सारं पित्तप्रकोपकारकं सत् पवन. प्रकोपनिवर्तकद्रव्यं तिक्तरसवद्दव्यत्वात् इत्येवमःकारेण व्याप्ति- ब्रहस्य वक्तुं सुकरत्वात् । न तत्र भोगयोग्यादनद्रव्यत्वमु- पाधिः । भोगयोग्यादनयोग्यातिकरअबद्दब्यं पिनप्रकोपनिवर्तकं, न तिकरलमाइम् । विषतठकलसारबद्दव्यं तिकरसबद्दव्यमपि भोगयोग्यादनद्रव्यं न भवतीति तत्र नाज्याप्तिः । मोगयोग्याद- नद्रव्यं यच्च भवति तत्पत्तप्रकोपनिवर्तकमपि न भवति, यथा ं घटः । तिक्तरसबहूब्धं पचनप्रकोपनिवर्तकं न भवति । एक- रसबहुब्यत्वं यत्र भासते तत्र अनेकसारसत्वेऽपि एतत्सारमेक- दोववकोवानवर्तकं भवति । इति नाशह्वनीयं, भोगयोग्यातिरिक्त- रसबद्दव्यातिरिकातिकरसबद्ध्यत्वात् । तस्मात् यस्मिन्द्रव्ये एक-</p>
+<p>आएवेंदस्ते 192 गन्धवत्वं पकरसवत्वं च भासते तत्र अनेकसारसत्वेऽगि तत्स बैमेकदोगप्रकोपनिवर्तकं भवति । तत्तदङ्गपु प्रतिभातस्यैकसा- रत्वात् तत्सार एव सर्वाङ्ख्यापक इति तदेकसारवद्द्व्यमिति जातव्यमित्यर्थः ॥</p>
+<p>नजु अब्द्रव्याधिकद्रव्योपलव्धिर्यंत्र तत्रेव मधुररसप्रति- स्वाद्यावयवप्रदेशेषु स्वादुरसः प्रतायते । तत्राव्द्रव्यावयवाधिक्य मपि प्रतीयते । एकसारस्य अवयवविशेपस्यानसत्वाभावादि- खादायं मनसि निधायाह-अच्द्रव्येति।</p>
+<p>अब्द्रव्यावयवाधिक्यजन्यस्वादुरसोपलब्धिर्य- दाननत्सारकम् ॥ ५६ ॥</p>
+<p>अब्द्रव्यावयवाधिक्यं यत्र यत्र प्रतीयते तत्रैव स्वाइरसाधि- कोपलाव्धिरिति स्वातुरसवत्त्वे जलद्रव्यावच्छेदकमित्युक्तं, तांब- न्त्यम् । पञ्चभूतात्मकं शरीरमिति तन्मध्ये अब्द्रव्याधिक्यश- रीरभूवहकुमार्यादि । तत्र जलाधिक्यद्रव्यमुपलभ्यते । तस्या- वच्छेद्कत्वं तिक्तरसवत्त्वम् । तस्मात्तत्पवनप्रकोपकारि भवति । विकरसबद्रिषतरुफलसारं पवनप्रकोपनिवर्तकम् । यत्र जल- वद्वव्याधिक्यं तत्पवनप्रकोपनिवर्तकं स्वातुरसम् । तस्याव- च्छेदकं तिकरसम, जलवइव्यस्यायच्छेदकत्वाभावात् । जलइ- ब्याबच्छेदकस्वादुरसः पवनप्रकोषकारको भवति । जलबहुब्या- धिकरूपेक्षकाण्डस्वातुरसोऽपि पवनप्रकोपनिवर्तको भवति। रति तात्पर्य गुणाभावात्. कि तु पिचप्रकापनिवर्तकः । तस्मा जल- इब्यनिष्टस्वादुरसः पवनप्रकोपनिवर्तको भवति इत्याशयवान् समाधत्रे-य रति।</p>
+<p>चत्र्यं प्रसः</p>
+<p>ये ये इारीरास्तमद्रव्यात्मकाः तत्र तत्र किं- चिदुचितस्वादुरसः ॥ ५७॥</p>
+<p>प्वनप्रकोपनिवर्तको अवतीति तात्पर्यम् । जलद्रव्यस्य अति- शीतलगुणवस्वेन पवननिवर्तकहव्यत्वं न भवति । तर्हि स्वाह- म्ललवणरसाः पचनानिवर्तका इति प्रतिपादितशाखस्य का गति- रिति नाशङ्कर्नीयम् । अतनिष्ठस्वादुरसः पवनप्रकोपनियर्तकः । क्षीराणि च तथा । तैलगुणख । परण्डतैलगुणख । जलद्रव्या- वयवाधिक्याभावजन्यशरीरजातस्वादुरसः पवनश्रकोपनिवर्तको भवतीति न तात्पर्यम् । इञ्चकाण्डनिष्ठस्वादुरसस्य अधिकज्ञला- वयवाबृतशरीरत्वेन अतिशीतलद्रव्यत्वेन ताबिष्ठस्वादुरसस्य म- धुरत्वात् तत्पवनप्रकोपनिवतेकं न मवतीति ताढदास्वादुरसः पित्तप्रकोपनिवर्तक इति तात्पर्यम्॥</p>
+<p>नजु यत्राब्द्रव्याचयवाधिक्यं तच्छरीरनिष्ठस्वादुरसस्य अति- माधुयांत् तत्राधिकस्वादुरसवद्ध्यस्य जलत्वस्य अवच्छेदक- त्यात् तद्वच्छीतस्पर्शवत्त्वमपि तस्यावच्छेदकं भवति। यत्र शी- तस्पर्शवस्यं तत्र जलत्वे, इति व्यासेग्रेहीतुं शक्यत्वात् । तच्छी- तस्पर्धविशिष्टज्ञछीनष्ठस्वादुरसः कथं गवनप्रकोपनिवर्तको भ- वेत् ! अनुभवविरोधात् । तथाहि - शीतस्पर्शविशिष्टस्वादुरस- बहूव्यं पचनप्रकोपकारकम् । तान्नेष्ठपचनप्रकोपनिवृत्त्यर्थं अनल- संयोगजन्यकार्थसंस्कारीवीशएजलं पवनप्रकोपनिवर्तकमिति त- जलानलसंपर्कवशात् पवनजनकशीतलगुणं विहाय तस्य अनलसंयोगवद्यात् तज्जलं पवननिवर्तकं कथं भवेत् ! तस्मा- धन्नयत्राब्द्रव्यावयवाधिक्यं नवतत्र तथा आंतशीतलस्पर्शवत्त्व-</p>
+<p>आय्येंबस्त्रे 194 मपि संभवति। तस्मात्तविष्ठस्वादुरसस्य पवनप्रकोपनिवर्तकत्वं कथं भवदित्यस्वरसादाह-तादति।</p>
+<p>तत्पवननिवर्तकं सुभेषजम् ॥ ५८ ॥</p>
+<p>जङ्गमशरीरजन्यस्वादुरस एव तच्छव्दार्थः । तज्जन्यस्वादु- रसः पवनप्रकोपानवर्तकः । सर्वदारीराणि पाञ्चभौतिकानि । यत्र पाधिवडव्याधिक्यगन्धोपलच्धिईइर्यते तत्रैव तज्जन्यस्वादुरस- स्य पवनप्रकोपनिवर्तकत्वात् । जलमात्रानिष्ठस्वादुरसस्य न झूमः, जलस्य जडरूपद्रव्यत्वात् तस्य शरीराभावात्। नजु उषःपान- विधौ युद्धजलसेवनं सकलदोपनिवर्तकमिति शास्त्र प्रतिपादि- तम्, अन्यया तत्प्रतिपादकशाखविरोधः स्यात्। सर्वं जगत् ज- लंन विना जीवितुं न भवति समर्थम् । तस्य स्वभावेन "जीव- नम्" इति नैघण्टुकैः नाम प्रतिपादितम् . तस्माजलनिष्ठस्वादु- रसः पचनप्रकोपानिवर्तको भवतीति यदुक्तं तन्न रोचत इति चेत् न, स्थावराणां च जीवनोपकारकत्वस्य जलद्रव्यस्योचि- तत्वात् जलद्रव्यं जीवनं भवेत् । जङ्गमानां तु न तथा । तेपा- मपि अनलसंयोगजन्यसंस्कारात् जातजलनिष्ठस्वादुरसस्य पव- नप्रकोपनिवतकत्वमित्युकत्वात् । तत्र उपःपानविधावपि इंसोन द्ककर्मकरणविशिष्टजलं उपःपानविजी प्रशस्तमित्युकत्वात् । इतरवापि अनलसंयोगजसंस्कारविद्याप्टस्य जलस्य पचननिवर्त कत्वे अनलसंयोगत्वमुपाधिः । यत्रयत्र अनलसंयोगसंस्कार- बिशिष्टजलत्वं भासते, तवतव पवननिवर्तकत्वमपि संभवति। धुद्धशीतलगुणविशिष्ट अलस्य प्रवनप्रकोपकारकत्वनियमात् । शै- त्यगुणविशिष्ठजलनिष्ठस्वादुरसः न पवनप्रकोपनिवर्तकः । तत्र अतिवचनं प्रमार्थ-" आग्निहिंमस्य भेषजम् " इति । तजिवर्तक- षिधौ अनलसंयोग पर्वापाधिरित्यर्थः</p>
+<p>नतु खवणरसः अव्द्रव्यजन्यः अव्विकारद्रव्यत्वात्, छव- णसमुद्रस्थेव सागरत्वात् । छवणं तज्ञन्यं तत्पाकजन्यं सुम- नोहरं सुगन्धविदिश्यम्लरसवहव्यं पवनप्रकोषनिवतेक, अपके तु न तथा । सुगन्धविशिष्टगुणाभावद्रय्यस्वात् खवणरसस्य शोषक- इव्यस्य कथं पचननिवतंकत्वं कफानिवतंकद्रव्यत्वात् कटुरखवत्, लवणरसस्य कटुरसान्तःपातित्वात् । तत्कालावेशिएलवणरसः पवनविकारो न भवति कटुरसस्य अनलहब्यगुणवत्त्वात् । स्वा- द्रम्ललवणीवशिष्टद्रव्याणि पवनप्रकोपनिवर्तकानि अब्द्रव्यनिष्ठ- गुणवहूव्यत्वात् जम्बीरफलवत् । लवणरसः पवनप्रकोपनिवर्तकः अब्द्रव्यगुणवत्त्वात् । न सर्वजले स्वादुरसवत्त्वादेव, स्वादु- रसबद्द्येझ्यः खवणद्रव्योत्पत्तेरभावात् । खवणसमुद्रस्य पार्थि- वशरीरस्य सप्तधात्वात्मकत्वात् मच्छरीरवत् ॥</p>
+<p>नजु केचित्तरवोऽनेकसारवन्तो भवन्ति । एकजातीयतरुषु अनेकभूतावयवाधिक्यस्य वक्तव्पत्वात् । तद्यथा-शिम्रुजाती- यतरुषु बोजसारवत्वं पत्रसारवत्त्वं पुष्पसारवत्त्वं मूळत्वक्सार- वस्वं मूळसारवस्वं, पताडशसारवन्तः पते शिश्रुतरवः । यह् व्याधि- क्यापेक्षया एकस्य अनेकसारवत्त्वं भासत इत्याह-अनलेति।</p>
+<p>अनलद्रव्यावयवाधिक्यजाताधिकरूपोपलम्भ- कयावद्रसवद्रव्यं तत्सारकम् ॥ ५९ ॥</p>
+<p>अनलभूतावयबाधिक्यद्रव्यत्वात् तहस्वं यत्र प्रतीयते तहस्तु अनलाधिक्यद्रव्यामिति । यत्रयत्राधिकरूपोपलम्भकयावद्योगद्रव्य यावद्र्पवंस्वेन नवनानन्दहेतुकं भवति तादराचाक्षुपद्रव्यं तत्सार- कम् । केचिन्मनुष्याणामयोग्यत्वेऽपि तद्योग्यादनवस्वात् जाता</p>
+<p>आपवेदसवे 196 ये बहबस्सन्ति तेषामध्युपकाराय भवन्ति, अनलभूतावयवाधिक्य- इदशाधिकपवन्त इति तत्रानेकसारवत्त्वस्य चकतुं शक्यत्वात् तत्सर्वसारं पवनप्रकोपनिवर्तकं भवति । अनलद्रव्यभूतार्थस्य सर्वेभ्यो भूतेभ्यः आधिक्यात् ताइशमारतरवः सर्वभूतानामुप- काराय भवन्तीत्यर्थः॥</p>
+<p>मनु यावझ्रहः तत्तदामयनिवर्तकाः भूरुहद्रव्यत्वात् स- म्प्रतिपचवत् देशसारीड्ल ? द्रव्यभेदेन तत्तजन्त्नां तत्तद्वोपावना- शकाः । कोचित्तरवः जगजीवनोपकारकाः । तस्य एकदा सर्व- पदार्थज्ञानेन भवितब्यम् । तत्सर्वपदार्थज्ञानाभावेन निर्णेतुम- शक्यत्वादित्यत आह-गगनेति।</p>
+<p>गगनद्रव्याधिकशब्दगुणोपलम्भकत्वं प्रमाणम्॥</p>
+<p>अत्र गगनद्रव्याधिकदाब्दत्वं नाम देशदेहकालद्रव्यकमेणां यथायथं द्रव्ययोगकरणस्य शास्त्रज्ञानाभावेऽपि आप्तादीरितश- ब्दस्सर्वत्रापि प्रमाणम् । यस्मिन्देदो यत्र यत्र यत्प्रवर्तकं तच्छा- स्तमिति विज्ञाय यहचाधिनिवर्तकं यहव्यं तदेव तझेपजमिति तत्र गगगादिकशब्दजातकार्यज्ञानं प्रमाणामिति । यद्यपि यस्य कस्यचित्पदार्थस्य कस्यचिदामयस्य प्रतीकारत्वं बहुवादि- सम्मताझोदीरितराब्द् एव यत्र भासते तत्र गगनादिगुणांपल- विधरेव प्रमाणमित्यर्थः । यदं पञ्चभूतोद्भवसारवहूव्यं तत्तदेशा- वच्छेद्कभेद्वशात् तत्तद्देहावच्छेद्कभेद्वशात् तत्तरकाळावच्छे- इकमेदवर ात् इदं सर्वमाळोच्य तत्सर्वमवळोक्य तत्सारहब्यं विद्वाय भेषजे कार्यभिति । आयुर्वेदप्रतिपादितार्थतस्वज्ञानमेव निर्णातमिति फछितार्थः ॥</p>
+<p>चत्रयं प्रक्षः</p>
+<p>नजु स्थावरस्थस्वादुरसः पवनप्रकोपनिवर्तकोपयोग्यभेष- जद्रव्यं न भवति. सप्तधात्वात्मकशरीरजम्यत्वाभावात् रक्षुका- ण्डवारीरवत् । यस्सनधातुमयवारीरजन्यस्वादुरसो न भवति स पवनप्रकोपनिवतैकोपयोग्यमेषजड्रयं न भवति, सप्तधात्वात्मक- शरीरजन्यत्वाभावात् इञ्चकाण्डशरीरवत् । यस्सप्तधातुमयशरीर- जन्यस्वादुरसो न भवति स पवनप्रकोपनिवर्तकस्वादुरसोऽपि न भवति, यथा तालफलजन्यस्वादुरसः । इश्चकाण्डांस्थतस्वादु- रसः पचनप्रकोपकारकः कालपाकजन्यस्वादुरसवस्वादेव अन- लपाकजन्यत्वाभावात्, यक्षेवं तक्षेवं यथा घट इति । एवं आम्खरसः पचनप्राकेपनिवर्तको न भवति । सप्तधातुमयशरीर- जन्यस्वादुरसद्रव्यत्वाभावात् । एवं उवणरसवद्व्यं पवनप्र- कोपनिवर्तकं न भवति, सप्तधात्वात्मकधरीरजन्यत्वाभावात् कालपाकजन्यस्वादुरसवद्य्यत्वाच स पवनप्रकोपकारको म- वतीत्यर्थः । लवणरसबङ्ग्रहद्रव्यं नानिलनिधर्तकं ऊपरभूजम्य- भूरुहद्रव्यत्वात् संप्रतिपञ्चवत् । इत्यनुमानप्रमाणेनापि यावत्ससधा- त्वात्मकानि दारीराणि तदीयस्वादुरसबद्दव्यं पचननिवर्तकं भव- तीत्यस्वरसादाह-तिकेति।</p>
+<p>तिक्तोषणकषायरसाः रसासृङ्गांसमेदोवलप्रदाः'</p>
+<p>सर्वे च भूरुहः रसादिचतुर्धात्वात्मकाः तिकोपणकषाय- रसगुणप्रधानवलाधिकद्रव्यत्वात् । शुक्लमज्जास्थिधात्वनाषद्रव्य- रवेन तत्पोपकस्वाह्रम्ळळवणरसगुणप्रधानद्रव्यत्वादित्यर्थः ।</p>
+<p>ननु स्वाद्रम्ललवणरसाः स्थावरस्थाः । तन्निष्ठस्वादुरसानां का गतिः ! रसमधानत्वेन द्रव्यगुणान् धक्तुं योग्यत्वादित्यर्थः।<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">16</a></sup></p>
+<p>आयर्वेदम्बे 198</p>
+<p>ननु स्थावरजङ्गमदारीराः प्रकृतिपुरुपात्मकाः। अतं एव सप्तधात्वावृतं शरीरामिति शरीरावच्छेदकं सप्तधात्वावृतत्वामि- ति । तद्वदेव पड्सात्मकं शरीरमिति वक्तुं सुकरत्वात् स्थावर- शरोराश्चतुर्धात्वात्मका इत्यस्य विनिगमकाभावात् शरीरत्वाव- च्छेदकावाच्छन्नस्य सर्वत्रापि समानत्वात् इत्याशयं मनसि निधायाह-रेचकेति।</p>
+<p>रेचकप्रकधारकेम्यो विकसति ॥ ६२॥</p>
+<p>रेचकपूरकपवनधारणात् तत्तद्वणाधिष्ठितपद्मानां निर्मालनो- मलिनेन तत्तद्वर्णवोधो जायते । तस्मादिदं शरीरं सप्तधात्वावृतं वणोंचारणहेतुभूतद्रव्यत्वात् । ते तुन तथा । तावदयोग्यत्वात् चतुर्धात्यात्मकेन अर्धशरीररवत्त्वाच तत्कोरकपुष्पवत्रलताद्यः नि- मीलनोन्मीलनं च कुर्वन्ति बहिः पवनसंपर्कवशात्। रेचकधार- कात्यमात्रं व्यपदिशन्ति । तस्माचलनात्मकं कर्म कुर्वते ।</p>
+<p>नतु जङ्गमझरीरं झरीरान्तरजनकं स्थावरोत्पादकहेतुभूतद्र- व्यत्वात् । एवं वृक्षः वृक्षान्तरजनकः स्थावरोत्पादकहेतुभूतात्मक- त्यस्य च उभयोगपि समानत्वात् । अत एव स्थावरशरीराणामपि सप्तधात्वात्मकत्वं कयं निविध्यत इत्यस्वरसादाइ-छिङ्गेति ।</p>
+<p>लिङ्गयोनिसंयोगाच प्रजया पशुभिः प्रजननं प्रजायते ॥ ६३ ॥</p>
+<p>लिङ्गस्य प्रजाजननहेतुभूतत्वा ( स्थावराणां च प्रजाजनन- काले वृक्षान्तरसंयोगकार्यस्य अइष्टत्वात्, स्थावरशरोरत्वात् जङ्गमधारीरवत् स्थावराणां बकुमयोग्यत्वात् । अन प्रवोक्तं रसा- दिचतुर्धात्वावृतं शरीरमिति।</p>
+<p>199</p>
+<p>चत्र्यंप्रश्नः</p>
+<p>नजु "इदं स्तीवचनं, इदं पुरुषचवनं" इति तयोभेंदप्र- तीतिः । ताल्वोष्ठपुटव्यापाराघटनात् जातपवनः स्मेरास्यदोष- गतिजातशब्दः खीणां योनिविचरं प्रविश्य खीजातिहापकवचनं च । जङ्घामेड्वदेशपद्मगतसरन्ध्रमागस्य अल्पद्वारत्वात् पुरुष- लिङ्गस्थितपद्मविवरमभ्युपेत्य वर्णात्मकदाव्दः ताल्वे।ष्ठपुरव्यापा- राघटनाजातपवनभेदस्य संवेषामपि समानत्वात् तत्सामग्रीवि- शिष्टस्त्रीजनोबारितशब्दानां अजाधिक्यस्वरात्मकत्वात् शब्दा उ- पलझ्यन्ते । तह्नदेव पुरुषजन्यताल्वोष्ठपुरव्यापारदिकस्य समा- नत्वेऽपि स्त्रीजनोधारितशब्दः पुरुषजनाधारितशब्दाद्विभ्न इति कथमुपलभ्यते? शब्द्जानसामप्रयाः समानत्वादित्याशयं मनसि निधायाइ-पृष्ठति।</p>
+<p>पृष्ठजङ्घाशिश्रोषस्थदेशभेदात्स्वरादयः प्रभवन्ति</p>
+<p>जहाशिस्रपद्मप्रदेशं सम्प्राप्य शब्दः प्रभवति । इत्येततु वि- विच्य ज्ञाप्यते जङ्गाशिश्रवदेशगातसरन्ध्रभागमभ्युपेत्य बहिनि- स्सरन् सन् हलादिवणाधिक्यवोधकतया वर्णात्मकशब्दृश्यूयते। अयं पुरुषशच्द इति झातुं शक्यते । एवं स्त्रीजनानां ताल्वा- ष्ठपुरब्यापारसामग्रयां स्मेरास्यदोषगतिजातराब्दः कर्णप्रदेशविवर- भागमञ्जूपेख पृष्ठोपस्थपद्मगतसिर रन्ध्रमागमुपेख तस्या योनि- विवराधारात् बहिनिर्गतस्तन् अडस्वरादिवणाधिकतया शब्द- इश्र्यते । स दाव्द्स्लीजनाबारितराव्द् इति भेदः प्रतीयते। तत्त- जातिविशिष्टशरीरा बहुबस्सन्ति । तत्तच्छरीरावच्छेदकभेदात् वर्णभेदः । तत्तत्पृष्ठयोनिपद्मप्रदेशगतसरन्घदेशा एव तत्तद्वर्ण- भेद्शा रका इति वक्तव्यम् । एवं पुरुष जनानामपि भेदो झातव्यः। 200</p>
+<p>आय्वेदस्वे</p>
+<p>ननु भ्वासोच्छासानिलात्मककुण्डल्याधारभूतकटिप्रदेश- गतपद्मं सर्वप्राणाधारकं शिरस्थितास्तप्रवाहालवाळोपजीव्यक्रप- त्वात् असृतप्रवाहाल्यालपरिपूर्णकार्यहेतुभूतत्वात् । तस्माद्योग- धारणवशात् धातुपोषणं भवेदित्यस्वरसादाह-कटाति।</p>
+<p>कटिप्रदेशगतं कायाधारकम् ॥ ६५ ॥</p>
+<p>कटिप्रदेशगतं पद्मं चतुस्सिरावृतं ओवणांत्पादकभूतपाणि- पादाध्वां चलनात्मककार्यहेतुभूतत्वेन गतागतोपायकार्यकारक- याधात्म्यकत्वात् तदेव इरिरधारकं भवतीत्वर्थः । न त प्राणाः धारहेतुकपवनमात्राधारकत्वात् सर्ववर्णाधारकपद्मवत् ।</p>
+<p>नतु आयुर्वेदार्थज्ञानं चतुर्विधपुरुषार्थसाधकयोगधारण- कार्यहेतुकं ईश्वरसाक्षात्कारानुभवस्य हेतुभूतत्वात् । ईश्वरस्सु. पीतो भूत्वा तस्य मनोवाञ्छादिकं फलमेव ददाति । तस्माद्योग- साधनं विद्याय नत्तविरसद्रव्यादनेन तदेतुभूतामयान्सम्पाद्य त- न्निवर्तककार्यकारणेन किमधिकफलं लभ्यत इत्याह-नाभोरिति।</p>
+<p>नाभेरघस्स्थितं कुण्डस्यादिभूतं पञ्चलहस्रलिरा- वृतं शतदळपद्मं प्रजायते ॥ ६६ ॥</p>
+<p>नामेरधास्थितं जठरानलपद्यं तयोमेध्यगतं भवति । तत्पञ्च- सहस्रासिरावृतम् । सर्ववर्णाधारकपद्मानामादिभूतम् । सप्तधात्वा- धारात्मकम्। पञ्चभूतात्मकं च । तच्छतदळपद्यं अविरुद्धरस- द्रव्यादनेन अविकारं भूत्वा तत्तत्सारद्रव्यैः शिरःकमलस्थासतं मुहुर्मुहुः प्रजनयत् वर्तते । विकाराभाषवत्पवनगत्वा तच्छतद- ळपग्रसन्वर्षणेन सप्तधातवः पुष्णन्ति । रसायनाद्नेन वा. रोगधारणाद्वा, पथ्यान्नावनेन वा, शरीरमविकारं कुर्वत् बहुकाल- जीवनं लम्यत इत्यर्थः । अतदशरीरसंरक्षणमेव सर्वपुरुषार्थसाध-</p>
+<p>चत्र्यप्रसः</p>
+<p>201 कम् । नीरीगशरीरं सर्वानन्दहेतुकम् । आनन्दहानहेतुकम् । शब्द- स्पर्शं रुपरसगन्धाः आत्मधिपयंशपकाः इन्द्रियाधारभृतत्वात् । य- मेवं तस्तेवं यथा घट इति । इदं नीरोगवारीरं योगधारणसाधनम्, तत्त्वज्ञानमनोविषयकात्माचिष्ठितशरोरत्वात् चैतन्याचिष्ठितशरो- रवत् । सर्वपदार्थतत्त्वज्ञानं मोक्षहेतुकं, हेयायापायव्यतिरिक्तो- पादेयज्ञानहेतुकत्वात् । इदं नीरोगदारीरं सर्वपदार्धज्ञानानुभव- पूर्वकं रोगनिवर्तकद्रव्यादनसाध्यज्ञानपूर्वकत्वात् । आयुर्वेदचतुः- प्रश्नप्रतिपादितार्थः एतद्नुमानचतुष्टयाधीनः उक्तशास्त्रप्रतिपादि- तार्थज्ञानपूर्वकत्वात् ॥</p>
+<p>इत्यायुर्वेदस्य चतुर्धप्रश्नस्य भाष्यं योगानन्दनाय-</p>
+<p>कतं सुप्रसिद्धं महाजनसम्मतं लोकोपकारकं</p>
+<p>प्रतिस्त्रव्याख्यानपूर्वकं आयुर्वेदमाप्यं.</p>
+<p>सम्पूर्णम्-</p>
+<p><em>Scan pages 182–238 of the <a href="https://archive.org/details/in.gov.ignca.8087">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p186-1">
+<p>A &amp; B कोहेषु हस्तादिमूवं नहावते. ईश्वरोति । वेष्टास्वरूपं हिताहितप्राप्तिपरिहारार्थस्पन्दनम् । न तु स्प- म्दनमात्रम् । तत्सर्वे ईश्वरप्रेरितचेषाश्रयम्, तया सति नातिम- सङ्गः । यस्य यावक्तमांतुगुणभाग्यं यदाधिष्ठानाधीनं तत्सर्वे अनु- भवयोग्यं कर्तुं प्रतिभूभवतत्विर्थः । प्रयोजकत्वात् चेष्टारूपेण ईश्वरसङ्घावस्य प्रेरितत्वादित्यर्थः।&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-1">
+<p>त. जा. अस्ट II. प्रपा 5, 5, 25.</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>रोगास्सवेंऽपि मन्देऽग्री सुतरामुदराणि तु। अजीणांत्महिनेखाचेर्जायन्ते महसञ्चयात्॥&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>A &amp; B. कोवेषु इरं दर्गते. न ध्याख्यातमत्र.&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>अष्टाज्ञ. निदान. XII 1-3.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>विसर्प्यामयलक्षणम - B.</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-1">
+<p>मेदाः । मांसघातुवीधकद्रः वं तत्र भेषजम् । जाग-इति A. B. कोश- योगचिक:पाठः,&#160;<a class="footnote-backref" href="#fnref:p211-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>एतत्सूत्रात्शव् “ प्वनप्रकोपेश्तुकत्रिर्धजातरसासुब्दांसं भगवयप्रदेश- गतं भवति " इति A.B. कोशंधेरपिक: पाठ:. " एतत्सूच B कोशे नास्ति.</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>· उचरति ' इति A. कोंशे.&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-1">
+<p>अस्मियातु-इति A कोंग्ने.&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-1">
+<p>तत्र सेचयेत्--A. तत्र संवयेत्--B.&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-1">
+<p>स्थितवभीवेत — B.&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>मबहाते । मनुष्यान्यजातीनां गुगभेदेन चन्द्रसूर्यकलाभ्यां तत्त- इणौत्मकाधिष्ठितानि लंप्राप्य खेचरपभ्वायुद्धारितशब्दा वर्णा-</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>नेतत B. कोरो दश्यते.&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>नेतत् B. कोश्वे दश्यते.&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>'तिक्तोपगासी मांस्प्रेदोबलप्रदी ' इति A. B. कोशयी:, । एतरस्वारमाक् "संवैकालदव्यगुणदे। क्षप्रपि संविकारनाशको " इल्यविक: पाठ: А. В. कोशबोर्ट्यते.&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. आयुर्वेदे तृतीयप्रश्नः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. आयुर्वेदे तृतीयप्रश्नः
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. आयुर्वदे पञ्चमप्रश्नः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. आयुर्वदे पञ्चमप्रश्नः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,961 @@
+
+<!doctype html>
+<html lang="ur" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-dli-ernet-438733-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e8ec730c0f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. فصل وبحرور ومعه - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. فصل وبحرور ومعه
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ikseer-e-azam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+تقدمة رسان مسالا اطباد
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+مقدمه وربان وصاكا الحباء
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. رمور اعطم حلداول
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. part 2
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. أشرفاد فالج الم
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. مقالة ووس وراهرا فترتج
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. فصل وبحرور ومعه
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. فصل وبحرور ومعه
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 فصل وبحرور ومعه
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. فضل ول دراسترخا رالجفن
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. فقعل بقركم ورقرم الجفن
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. فعمل نوزوج ورستفاك
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. مقالت مورامراص
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. فصل بحب واورام وثبوريني
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. فتحرور فر الانف
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. فصل مازدتهم درشقاق للسا
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. المتعالية وحمام ورجامتك الشماس
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. فسلول ومع الاستان
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. دوم درتحرک استان
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. رموز أعظم حليدا ول
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. لى تى درخاش مدان
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. وركر مراجى الابره وكشف
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. فش اخته در نيم آلد ونيم الوعوق ادرك
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. بهته سرصيح ومثمام مقدار فندق بخور ندوف
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. بالجاربزد المصل المسيفيق وباعن مستا دمرحوم مرك كهمد يختد متدها بن كب سدوك
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. ذات الحبتب
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. مقالة وم
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. بطلاور وينقد عنبرا شهب بهرك كم متقال وشت جومردار يناسفته
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. عد سر ازعلاج الا
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. في ورج لفاست احتواء را وسي رقار
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. مقالة إردم ورامراض مرى في المن ا
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. م در تدبیر از در تنن بیتان زعظم و آنه دیر ان انا ب
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="windord-with.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Windord with
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unit-s-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. unit's the
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. فصل جماتردج درقى وتهوع وغثيان
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. فصل شاشروام درجمود دم وكبن
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+تتمم
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-book-invest-of-visue.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BOOK INVEST OF VISUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 فصل وبحرور ومعه
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: فصل وبحرور ومعه<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 فصل وبحرور ومعه<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>A. R. A.S.</p>
+<p>فصل وبحرور ومعه سر به ندی د بلکه گوینید واین مرضی است که مینیه جنیم از اینک ترماند ب آنکه نامیج مریضے دُنیچر جون شرہ وجرب و درشتی پاک و شعر.................................... منقلب باستد بچون مجافرا طرسدگا سیسے امراض دیگر شل بیاض وسلاق و تاکل وانتشار ایدا ب بیرداکشا. بالحجلہ قانون علاج اس معال ا دو بیمعتدن انفیض است وگونید که سرگا وحببته دمعه د وااسته حال نایند بلک را بیومشدند و سرجای ایستا ده کبسندجند ومعهمولودي علاج ينبير نبو د وانجداز صرارت بإ سرود متاحيتهم و دماغ باستارا زاله سسبب كفا بستاك . و دَسه كه از ضعت با سكه والمس . تا استلاست ما د ه بنیترد را فت شو دخبا خبرگوین که اشک غلبنط السخن دموی و باردکنتیز ارمص مینمی وقیق حارصر غراویسیستا اشد واز سوداست باشد سببل و « بعد تنقیه بفسد وسهل حب ایا ی اطریفلات بخور ند دا دو یه کداز باسے این مرض موجد ما تا بیار و مشها ف علایی مفیداست و انچه براسی و معه حاوت از ضعف عضاله ختیم معنیداست شب نیا بی است که ۱ ندر نسل خته اسفنج بران ترکرده برخیم نهند دانحبا ب طبیخ نعلجم و داشتن حوز بوا در دین وحسك نشفا خوریون فاکمه میکند. دستا وماز واجم سرکفنه بالا وسرنهادت در مهدانواع مفید نود وسینه کمی عفص کحلا نیزمجرب است وگاه با شد که دم مدبسید، نقصان گرشت موقبین رقطع ظفره یا از استعلال دوا یا سیسر جا دعارض شو و در بن صورت اگرگوشت گونته چنجم المیکے نفصان یا فتہ با شار بذرور اصفر دنیابین ا زعفران علاج فرما ببند داکمتحال بسبروکند. وما مینا ودگیرمذینات کم وعفقات رطوبت نافع سننا سند و آنجا گدگوشت موق اِئط زاک نیڈ ایندیکنا منه و تر مربع بر مینانی ما فع مصر آید و سعه و مسیلات آب دارد به به حرا رت بود و می زنتا سسته در کلامیه کلان ته و سویا بی مین سم منروج ارده برماق گذارند بهین نفع دار و ورینجه که طبکه را مجرب است میبهین و برمانی آب سائیده در سوراخ بنجی مخالف ار الما براست در مصوصا متسب منراع سر دو ترسع دست و رفقه مل نزول الما دخوا برآمد مر و د مناهم مر من . «معدرا مفد بار ومنابع</p>
+<p>سخدم و ورافع این مرض در فصل نزول الما دوکراید سم و و دمست که در من مك لا جورى ماز و سريك ورم و نيم كوفنه تجرير ينبية استعمال نماين، سر و د استو و د مدراباز دارد و بما سر، برداز علا اينا ف سرستونتیاسی سنبول از سرکیهٔ دوازده درم مروار مینا مفته دو درم سان ج مندی کیه درم زعفران شیم درم مارفشیت ا تبست درم</p>
+<p>متک و کا فوراز سر کی استیک صلا پیکرده استعمال نمایند و تبه و تبه و جالیته و سی که قاطع دسعه است در فضل بنده نه</p>
+<p>ه نا فع وسعه و سرخی عیرت رخضب کی بر رو کچف ور با سه ما تنه گل ارمنی جهار ما شه مغز خسسته بایدایه کلان متغز</p>
+<p>الم شهر توفيته مجنية فأب كوكنا رسيل زند وقت مترورت ووصف جنب وكما</p>
+<p>ازمفتاح المجربات حتيصها كدوسعه وخارش عببن راياض ست ازمهموبي مغز</p>
+<p>فيولتا أب كوكنار وده نيم كرم كردت لفاحتي</p>
+<p>منه بدارند ودختیج کشدند ا و چنه کا متدونا فع دسته کمبایه زشتی ما زور</p>
+<p>بل الطبيب يوست طبارو با را</p>
+<p>منبع نیز خاریبار و جسمه و تشکر که و صررا مفریا سبت در شعل استفاد اجه زیوا بار آدر و حسب اسخن و و گیر حسب که آر</p>
+<p>ست ورفعهل بما یض فکر افیت و واست که جرمنه ومهنومها و مرول و تکه رومه مقدیم و دستی اکترا مرا س</p>
+<p>بقابی عجبین سفک تصبری یک تو لارت سیاد شندش عدد مردورا سائنده جزیر ینجتیه در توالی رومین اواخته از بستا کنور و بهوا</p>
+<p>ومنتز نوب بسامنة مامتل غبار شوديس نيكا ديرند فه فو المستعظم فالتشريب ومدهم ميا ومعهول ازشريعي و و كالي وقا درمي سينك بص بلیارز روبهریک ورورم صبر مقوطری فلفل گروسریک نیم دره کوفته بخیته در شنم کشند و و ا نیک دمید میتی ژبلکه را از بوده صاحت باتونزول و با ض ودیجه امراض را نیز مفید یجیز، فلفل گرد و پوست مسیاه آن خراست بده و ورکنند و سهوزن فلف وبهرد وراجدا سائيده باعس بنا مس بإميز، ينوره وبطور جون دارند وخوره حبوب سازند وقت حاجت باعس بأكلا سيص رطوبات راقط كند وبصبررا تيزكروا ندقكوشت موق بروما ندازمجرمات انطاكي است مازو برگ مورد فلنار يوست سبقية عبرغ بيعدد زر وتعموعه مساوى در ده دزن آننها سبركه سجو شانبذ نا ربع بإ نهصاف منود دمس سوخته سبرمه مبر دوسيا وك زعفه إن تكامه سوخته فيج سوخنته تب دار سريكيه رائي متتكسه خالص عنته مجموع مهدرا سائريد ولم سركه مدكور معنت توبهت تسقيد ومند آ تككا و د جماینون دا زجریر کندان داستنال کمن و واست که دسته را سوردا رور نصل ضعف بصر نوابه آمدودار و ب و تجرکه دستا تظيم كمنايه درفعهل بياض كذشت فرير وركمه ومعه وجبرب وضعف مصررانا فع يودو بيران لاسوافق باشدازعلاج الامراض توتيا بغسول ده درم میوست اساله زر دصه بر تفوطری دا رفلفل زر دجو ۱۰ زم کم میخدرم فلفل دو درم محوفته بخیته استعمال نایند و رو مدحبت دست يلان أوفكانى تويتا ستست درم عميا يدزر ويتجدرهم صنفن وودرمه زيجبل كبدرم مرتب سازند وطهيلة زرد وانزروت سرد ورز برباريك</p>
+<p>سائيده نيز نقع ميد به وفرروراصفرور فصل ر مدف لورتند و ورور اوى كدوسعه را ناخ با متد ورفصل حرب خوابد ، د. باسهروی وتری مزاج بودسو و دارد ورفصل صعف مصروكها بد سمر صد كددمد سرد را با ترى مزارى بو دمعنیداست از طب الاکبر لمبایه تمک لا بوری بر کمیه کمیک ورهم وارفلفل و و درم کف ور یا نیم درم سرمه سه حنید سمهه دا رویا کوفته تجریخ بنی متعلل نابيتد سمرمهم كداين تميد درين إب متوده دمد اللائ الودوبر وردر امنع كنا وصحت حتيم تكهدارد توتباس منابى</p>
+<p>حكاكه ببيله ببرد ومساوى بأب عنوره باآب ساق بساينا. وختك كرده اكتحال نايند ا المن حصمص بنا فع مسیلان رطومت مسکن حوا رت جنیم از معمولی پوست طبیل زر در نوببیل مسلک بصبری سرکی بنجد رخ شبإف ساخته ختك تناينار ودرشيم كشند وكمه لنخد شتباطن كهطلاس آن سيلان دمعدله فاضع ومجرب درفصل خفرة كنيظ</p>
+<p>وت ریخت ال مجیوز زعفران وسنبل الطیب سریک دو درم دارفلفل یک درم نونتا در نیم درم فلفل سوند د ازوسه ورم كافوريني دانك كوفنه عنبته بأكلاب منسبا ف سازند ستشعها فت المحصير كه ومعه لا ناض است ورفعلل سل كذشت وسنسبا في برامجرب است وتوجنين شياف علانى درفصل حرب خواسند آبد وستسياف ساق وغيره كه دمعه رانافع است درفصل رزاد</p>
+<p>ومصدامفيلاست درفصل نزول الما ينوابد آمتر مشتسما فسيسها ازيقاني ناخ بإ دجاع مزمنه و دمد بنتد وبراسط كهطادينا مبنو دورين وناصهورشو درعفران حها رمنتقال اخيون صغ عربي سرباب شتش بشقال رما دخا نهكه ده منيو دېست وجهارمنتقال نغليه بيا دغسول ښا نتاجيرق مغسول سرکي بست وسيت ستقال مرځني شقال فلغل غذ ی حبه مبترا ب خمیر کرده سنیاف سارند و نیف زعفران دواز ده منقال تم م افزایید در امراض توسید العهد ربغ به ی سونیه استعال نائیا عصما ردآ طرر كرباي وفتن أب از شبم مجرب ست در مفسل ضعف مصرخوا بدآ مد شخسول كدومعها رزماف است دريفسل رمد كذشت بشره كه دمه راسهاد جوب ورفصل ر دركنته شد و تحول جهت دمه كرمسبب ان ضعف عضلات استد مجرب است وطبيب الرائحه د</p>
+<p>بم افع عنا ارته ينى واكانى سافد بندى اميران عني يوست بليله زرد مبدسر واحدوب منك داشي ترستو مرتب سازند ، ل ومعهر کرامین مرض راقمع نا بدازد کا بی مبله راسخمبرگیرند و در تنور بنجنست گذامنسته مبیر ند که تم پرسرخ شود بی مبله را بر آرند و پو</p>
+<p>رموز أعلى حليا ول رقت عبرن فلاكا وخرجتم بعيرند واندسكى زعفدان أمبحته بإركيب سوده للكارمزنه ولبصف وزن زعفها ن كالانك سيكنه بمكل ساجمت ومصركر مسبب آن حوارت أست بجاراته ار ذكاني شا ريج عدي منسول تدنيا المغسول مار فشيشا برواحديك درم مردا ريد لمبد بهركيه نيم ورم ستسيات ما وشاصبه بهركيه كيه ودالك ونيحه وكيطم عل كه دمعه لا أم بود دينعهل مباعل كذشت مصل في صعيعه جميت ومعدليسيا رجريه است الرتماب تدكورتو نياسية كواني ده ابتدينيت يترير بتكلاب سروكر وه مب بديوست بليارزر ومسرا زيريك جهار بالتد الميابه سسياه وارقلفل مركب بني ورهم موفنته بنجتيه متل ستربه سا زند ماستعال نايند د ونسخه کمل که بدستان در قصل سعف بسرخوا برا مدین میسند، شخص داشا، ماری بود فرود دار عدم استساک غذا رحد فد شخص</p>
+<p>ما دسعه کد درآن البله کابلی سان در عضرون ست استعال مودند ،</p>
+<p>فتعمل فروع ورجرة عمر يسى وزش حيم علارج مستك بصرى بأب فوره برورده وجنم تشتدوكاستى سيتركوفت مردهن كل صادنا يندوكا فور ورحنيها فازند والر أتأر وجودما وكاحتار نيتر بيالا بنتدا ولصهبل بارذكه درفعسل معالية تح كذمستشته ويباندو وجده والعجير يعل آرزنه وأكرا حلابات بالشال تبدايقون يتأ تم راختک کشد وار سوزش باز داردا زعجالا نافع و زکانی وقادیدی شادینی منسول ده درم رونسی سوخته خباط مردار با نامقة نا شكد موسلا يركد وبكاربرند ووا مستح كم وست عين را فالد وسيكذرا زا وغريبها فالعلى در فلعلى مراية and 19899 فران حبار ورج صنعن شس ورم سنبل لطيب حبار ورحم كا فوريك فروك والك جوبنا. ولكار برند من في كمطرارت والتهاب ورد كذشت على وكر تجروابط بت تحك كروان ازمحمولى كالوركاب والك اسفيداج ستسديته كيد شقال بكلاب سوى كرده</p>
+<p>فرطلاكننا وعسارة مله كدوزش جتجررا فيرب است ورفعسل عسمته روسرخوا بدائد</p>
+<p>مصل دوازد جردرفاري لينى جنيرسه وحثبتم أفئا دن مركا حجنيسه سحتيم فتدانها ليدن عنبم منع نايند وبأسكره لنبوت وشيبرزنان حكا نرار وملك برداسته تدبر سبتيار رجنير يمحسوس تتوديبا رجيط نيبه مردارندو الأنشا سستد ابركب سائيده وحشيم تيركنند وزمان بارند سي ازينيه بيردن آرماد وكاهات جانور سيسخر ودجنيم آ وزوور ويوزش ورطنيم بيباد كايد درين صورت كل اتماني سرخ باركيه ما ختد مجينهم الدازار و ما يختاجني رزيته وارندر بعيره ازمغر فندليا بأسامات نانبار والنجا كدجنب ورشت جون ريزه منسبته ومانياران ورافته مردحينه سردارنه واكررنيرة أمهن لبردو تبايير وتعجر برنيا يدمقابل آن مقباطيس بالمدو بعد سرتا دردن رين استنيا سمنيدي سيند مرغ التمسير زنان حكا شارفا خده كاد باشدك بطريت بارك مانه نارعمكبوت ازسر طرودايد و درشتي نجله وحروم كما ن برندكه جنر به درخارج درشيم افتا ده است درين صورت كف دربانك</p>
+<p>رجسری تو تنا سے سنبر توبتا سے سعنید جاکسو تفل سر براب ہو اس وہ ور تی کمنت کہ این مرض را کہ بنہا ہی ۔ یو گورند سود دارد ؛ مركاه كوفت برحنيم رسد وسرنجا يا ورم بدوياً يداول بفصد ومسهل با روكه وريسداع كذشت شقيبه كذب وحجاست بس سرنا يند بع وه مينه مربع وروغن كل أميخته بنيسة بن تركرد وبرشيم تهته وحسب حاسبت وتيجرا صمده واللايدكةا ربرنا والرخديت باقى ما خدا غيرد برا م مور اعظم حل اول</p>
+<p>E1412</p>
+<p>مربوبيم بدكوريت بكاربر ند وبعدان داد در دوسرهي أكركيو دي دنطيتم باتي ماز تشنيز ويو درينه وزرينج وسبحك مليل كه ورخراط خنفل باقته ميشو و طلائا يندوآ بجاكران تغايا سك وفيره تغرق اتصال بطتحدا فناوه باشت تدبيرش نيرف وتلبن سبت ورسراندك من كالماوه جس نشود ایس اکر خون آمده با شدان را باک کنند و شاد سخ منعه ول با از کے کا توریزان ا فتا شد و محکوم بند با وجون خون بر نیا مده با سند تو تباریر وژ</p>
+<p>يركن وندروه تخرم عررت مرتب حثم تهند ويده باصلاح جراحت كوشن بنوعيكه ورقرصها يدد چوب الزمبورند وآبهكه ازآن ببرون آيدبر موضعيكه ازخرب فران درآخاج شنده بيف رو وردفوى بداكند بالند لبونه تعالي درحال الخ</p>
+<p>اللاشى كرودودد تسكين بابر فر تيجر قطور روفن زر وكرم كروه با م وج صر بالعيدا ست والا است الراسي متربع في از والد مستا دمر حرين لو و ، مبده كندم وو وما شر تتكرست بها دما نند وعن مودوما شها د ويركوفته بين سديد و تر دساز دوگره کرده سینک ناید بعده نیم کرم چنیم بندد صلح و سمبت کوف شیم معنیداز زکانی تی خلمی توخبازی در شیرخترور وزنگ غیند نبشینسنیم نها دکنند دستها مت ما بینا وگل ارینی کنید کرند نیر سنه نف است حصل و کمبت ضربه وحرارت جن روغن كل إسم مت كرده بنهه بآن ترمنوده برحيح كذارند صفط و تماض حنربه كه برخنج رسدا زمعمولي أردمونك، دوجزوز روج ب صنعف كل ريني ماميران زعفان مصطلح ببركيه كمه حزو نزرده تخدمرغ وروغن كالمشتتر ضا دكنسد المصر اختصرهمول عكيهما كمل خان تحبب صنرب كهجشي وسيده إشدوهم بته مذيد ورطتهمد باتى اندز عفران مصطلح بردوسا نيده مزر دى مين يُدمرغ مسرف تدكر دحلقه عيترضا وكند وصحا وجهت ورهبه جارملتهه بياكه ورجنيم ومفاصل لسبب عشريه وسفطه وغذيره مهم رسمه وعنه بالتي زندا ززكاني أروجو بإنشروه جوكزنا رافطي وه حز ونبغت سبتر و وجزوتخ خطمی مفت متولک کل سرخ اصل لسوس مندو و سرکی اینج عدس مقتسر سد حما و و رعضران نیم جزو کوفته بخیگر بر داغن کل وزرد و بينته مرغ أميخة يخادغا بند- طللا- بريديه ورد وسرخى حيتم كه ازخر برجم مدر مرجر به است از بياض عليم جل خان مها حب آرد مرتك ودما نته زوجوب رسوت الميران صبغي سركيها كمه ما شهرة سها كمانيا والرجنجه نجارهم علانا يتد وكاسبيها ا دوميذ كور وترخبسول با الميرو قرنفل مكا</p>
+<p>اصافد وه ميتو ديم رامسا وي كوفشطلا تا بهد م تتخص از ضرب في مند ورب في منده ولتن والشت مون وقت حامت دفا فرمو در در وجون فون خون خون خور مد مرا دار ورال رت بووسه ر دراندون زعدان مذكرى مروار سنك باب سوده د ورشيم ضاد منو دندا ليصم المنص را ريز ميد مورد من منهم داز برا مد ونش خون برا مرحليم كبير على انزموت مدير وموالاخرين حشيش كلى برك كما ما شه دريشير زنان سها شه وسفيد بري بتحريد دسا شيده درختيم جكانيدند وبالالتنيس ازبرك قرنب كه درّان زروجوب وماسيران سركي سها شدومند فأواح سفت عدد وأردجيبنه نداخه انعل كرده بود قرص نسبنه درردغن كا وبرباين منو ده تاسه روز سجني مستند خون سند يند سكين طرفه يديد آ مد وسمطني را ورگر فت نسبس المهايي منتقن عمى الميران مركيه مسط شدزعفران كيد ماشد أكلاب سائيده ساعت بساعت ازميل زراكتال فنرمد وزر وجوب مفات</p>
+<p>بنای زعضران در عرق عنب التعلب برنشیة جشم صلاد فرم و زم عیت کی حاصل شد ،</p>
+<p>لتسليم روم ورفرو رج ف</p>
+<p>ور اعظر حلد العرل 6. Cal مده محترضه انداعه بودعلا لمش شدسته ورود جنسر كجون وخلش وكشرت استياسه كإرش يسي أكرقو يصار يلتحسه مود سرمعتيه بق مراجى آن برسرى سائراجنرا خالب باست يديداً يدواين اسلم ترين قرصاست الرياندك ورد باشدوا كرور طبقه قرينيه افتد ورساني بسيطا بركرددواكرورطيقة صنيدحا دت شود وربدار يعدق نقطه سرت بركهاسه سرخ طهورتا بددايين برترين أغساه قرصه بودواكم ويحر التد مردر ويتد محضب الأكمار قرص عسوس تكرود كم يدر وتعشش مده وتتكافتن طبقات علاج فصديسريد روتنقيه مسبهل وحدب الإليح كنسد وفصلصافن ويحامهن ساخين وتلمين بمزا</p>
+<p>ارآن فدرسے خون گرفتہ یا دن ایتف ورسیدی تخ مرغ یا درشیرزمان جل کرده از از ند و بجد تسکین</p>
+<p>روشيرزنان درجتم مول تتها إباب محد در آن أكليل الملك جذابيده باست زامينة بجثيم تقطير فانبد مدخا ده ليتداذ</p>
+<p>يدويعاب تتحركتان</p>
+<p>ورمرارق المبند شود ومورسري كر درعلاج آن تا بندوالا مار العسل فنغط بالموا مب عليه بغسول وشيهر نبر ورسته يتكانيد</p>
+<p>رغد وكسيس از أتخذ فديه ازر كمريك شود سنها ف كماز متعالى نابنا وستكرية وخشر وشا ويج مغيا</p>
+<p>وستيما فتا لأدو درورا نزرد وست سرمعسائيده ومدوغا بيند وبعدائد مال أكرافر قرصاقي باشتك شخوان نوسيده لكلاب سائيتده برأين نهند والخديراسنه دوركرون آثار قروح وجدري ورباب آبنها ورآخركتاب خوابدآ مدعبل آرند وصاحب اين مرض راازآ واز ازاند ويقيه وعطه ويتركت قويه وبالبين سيت واستمن وازاغد يفلينط وبرجير كرم وشيرين باشدمن بايدكرو وبرقفاخوا بانمذ وعذا باسه لايم خورا مند وبعدد افتحا رقوصد يوزة حرائح داد ساسب است ، معتشر و است که حلاکه سندروس برسنگ من تطاب برای قروح عین مجرب سن مس سنگے سبت که الح روز سرک</p>
+<p>لد قرصه ومورسه من النا فع است از شفائ سفيدا مد ارز برز شت درهم اقليمها ونشره صمع عربي از مير</p>
+<p>الما يندلوها للتشرك تعبن عمل واروازو كالى شاويخ</p>
+<p>المركب وورم وملاير ده</p>
+<p>من عربي انترار ورف مرب مر ورحد وقوم معيدة بالفلحي شرسته دره</p>
+<p>جرسرك كب درم شاديج معسو</p>
+<p>نعهاني القشيشا زيرا</p>
+<p>C) eren 5 ~ اقليمياء وتبرى سروك دودرهم كوفنة بنجته تمبيل ورحتي معلول كشهندما ورورتا بند ومرفا ده بربند زوحها حب خلاصه تهبن نسخه در فصل مورستهم</p>
+<p>ز برالبحد سنطر نیا مره و توض ا تلبها و در می شیخ محرف منسول نگاشته به - از حبلای وزنه یعنی و زکانی که قروح عیمن وجرب را مذیبد ابد د صدف سوخته مروار بدنا سفته اقلیمها دفتنه می بهر کم کم طرق</p>
+<p>ورجرو فتجرثونها سرمد سردك تكرديم كوفنة جنيته عملا يدكروه اكتحال كابنيا والدهد مستعلك كدقه يستشجيها اخجرم سيست هر</p>
+<p>بادى طباش نديف كماجزد بارك سوده دلكار برند و مرور قرمدومور سرج را باخ با شداد</p>
+<p>لا بر ده در در بازند فی بر در انتر بروسته فر در ایاک سازدنیا</p>
+<p>بازندستها فحث تفاريح بنابيت تطبف وبنجاب وجبت خروج وعنران وغنتا م نها مذہ مضابہ اسمت از قا دری وشریقی اقلیمہ المحرق عطفی درشیبراً لاخ یا شیر دختیرا ن شانزد به ت درم زعفران هپار در هم ترابر و درم آب نظر سندمات ساز ند و اسه نده شخه مرغ استعمال نا بید.در شرا ه از قرور این را ناقع ست در نصل دیدگر: سنت سنته می وسه ایل مد بلبنی سرب هزارت بنهاند مل ورفروج ومورسها المار وقدمد توسيه في وكترماران وسنديا وخاليتها بينا بين الفيوني - الغيوان يكيها درهم الخليمها وطلا سونيدا عب ال Circi Patrico</p>
+<p>E1943 مس عربي كتيراسد ب سوختد سراب باست ورهها سد بالان مشاما عنا سازند وور نور العين ورين تسخد مرصا في ورم وكندرسددرهم واخل سبت الوعار تبجر جربت رفع آثار والتحاص قرحة تتم مجرب عليم ممرسين حان استرب سوشته سخاس تحرقه صفانى تر تياسط سندى كدمرا دار كهير يست صنى عربى كتيرا از سركيد دو مشقال الكيسا، اسى سفيدا ب قلعى از سركيه ايمشقار ا فینون مرکل سرکلیه سه و نیم سرخ کمنڈیک درم یا کوما لا آب سرشته سنسیا دن ساز برود کا رسرند دست کا کلیت ایار دیگر نافع دست کیش براجعفها في توقيات مفسول مس سوخته كتيرا سيبيازج</p>
+<p>فأنسبا راسو ودار وازعلاج الاحراص سرب سوحتد س يشت ورم مراجلون السركيه نيم ورم عد ودارية و مهت بسايند والخداب سوده كرودا ساموده المدكر ووبسا نيدونوات</p>
+<p>ته بهند مرغ بسير تشد وسناف سا زيروب بخطامه اندر ولكا رس د. فت كشارك بيراندال قرح بتم بكارآبدا زنداد غربيب انزروت نشامست عربى تندرسفيدا رزبر وزعند وتتخدم تخرم رغ سنسايات سازند ومتشيم كشمند أوعلم مكرناخ ليقرون فيتم واخات كمر وانضاب قرور وبتوريج كندازوكاني كندردد درم اشق المزروت برك فيج ورم وعفران ووردم بعاب حلبه شما وتاسا زند وورشيم وكالتر واكرد نعناج قرون فليور طلوب التدبر فاده شدند. منت الميني كمتاردي قروح ومده غليط دانا فح بودار عجاله نافح سفيداب ارزير شبت ورم افيون انزروت هربي كنيرا ازسركي</p>
+<p>· ورم من عربي بادورم كندر ني ورمراً سال را ن منسا من سازند</p>
+<p>الم و و م وراسه رائنداین تفظیر سیمزش اطلاق سے یا برئیجے آئنے جون آوڈی ازخواب میڈ ارشو دیلک گران شو د وجنان نیدارد که درجتیم اور کاف خاک ت وسبش بخارات غاينا است كه درطبغات جنهم خلب يتود وتجركت مبداري خليل إ بدردده آخد ريز برقبر سينه حجي شود</p>
+<p>بشكل فمضرونها بيرؤسه مبش وقوع قرجه است دمرقسر يندكه كمنفجر ننهو دياجد ورننه رمارتند بريا صدارع نعرى سوعيرا تنجد للتغميسه</p>
+<p>تصاعد بجارات سودا وى باصره صعيف كرد ووجيج استنيأ مغالت دخبارا لووه غابر ومريفني فيجرة وداازجا</p>
+<p>ر با بروخهم خارش کند و برگا ه با ب گرم مشوینه تخفیف وسکین حاصل گرد د علاج درا ول تنقیه برن ازموا و منوره ستسياف الحركين واحرط ووبإسليفون وتتنج كمشندوا كتحال بصرودشاره أبنهوس فافع است ويهرصباح يجاهر مقتن سوديهند مودر دويم مبررتني شرته بتمسيه تأب حلبه واكليل واستفحاط والختاب بيروا زندومعا مهاجلبه وكتان فقط يا ذر دراع أردرات بإ ديشه دفتر صل كرده ومجد وجبت تشف وتحليل دره مارقة ندشاست فنندوا افلهما ساخف واكميا خته وتشجم بركند وأكر تعليل كمردد وانع الجعار شو دور للارى رجويا ما يدر وور مرض سوم معالجه بدر سودا وى كذيد وغرغره نا يندو د روركمنه در يتيم اندازند وتطليخ ملطفات حول بالبند</p>
+<p>&#36; land liver all star how by يقى لى - در خسل زول المادخوا برآمار في مرجر مراحمة الفي است ازجهت كمنة المده ودروشي كرسبب آن رطوسته با</p>
+<p>ازشرینی انزروت مرسی بخ در مستنبات ما میتا د و در مصرز عفران تخریک از سر کمپه نمارهم افیوت جهار دانگ کوفتهمسیر</p>
+<p>ويستلجر سركره ركبه نه ديجارا بدا نزرعت مرسله مده درهم صهرز تتخذان خصنصن سريك ودوره مركمي يكمه ورضار فتته تجريمه يتحنب وغيران المتعال كنمند فرار وسر كرينه وارفلعل ماميران ازمركيه وددانك صرب تقوطري دالمطموني بلهايه فدوز برالتبر مركج الارتكار في الريد فيتد المستحال تا يندركا مديما كالماد مان متشيخ حجوب ساخته عندالا جبت بكا رسف برند بستنايات العركين</p>
+<p>بوز المطم صلا ول lig.</p>
+<p>يصل را مركد شنت واجتمرها و ورسل وكرا فت متنا من مخوره كم منه دا الى ورضل جرب خوا بد الد +</p>
+<p>فصل تنانز وتهم درعتا يسخى شب كورى كه بهبندى رتوندكو يذبسببش غلظ رورح باصره إ رطوست از رطوبا ت حتجم است سيبش ازم سباب على بخابات غليظ، داغ دمعده مرازخلط غليظ متولد ينود وقرق مبنها آنست كدور نجارات دماغي سركب حال قاعيم بود ودربخارات معدي وقت كرسكي خغت رونها يدو مبنكاح استلازا دبي مض يديدة يدوتقاييم اسباب وتأكر موجرده بريترسبب دلالت كمناغل ج زمره كا وقدرسه دستينه كرده ووروز مدآ فتاك كمنا رندمين بمستعال نايندونونتنا درشب يابن سوخته برابركر فيته اركيسا ئبياره ورجته كمشهد وتحون دارفلغل ورج درتطر بزمخال يأكار وزره برآن بياستند وبريان نايند وآبهكه ازآن برآ يدور تيركته ندنغ عجب غبفد وديند رانيز مجرب ست وتندش دمهر وجند ببيستر سجو ميذ وبرآبركي ورآن ادو يمحلك حوان بإديان وستبت وبالونه ونماه وسداب ومرز نجوش جوشا سبده باستسند انحاب نايد وأكرازين تمرسر فالمده نشود ماندر مليغمى تنقيبا ومركننا وغرغزه منقيهدماغ تعبل آرند وشربت زوفا وزوفا ساشيده استسهد آب خدرتنا معند بود ورود وست اطريقل بيستور وأكرا تأرغد بينحون نيرطا بهرا بشد فصد قيفال كمنا يند و إيدكه درطعا هم ترخير الطرتيت ويددينه وخرك</p>
+<p>وغيره اندا زندواز استسبا وغليظه ونجا سا الخيرا متدناب ورزند و</p>
+<p>فروا من اکتحال باب راز بانه دعسل یا آب بهازسفید نافع ترین است باست سجبت این مرعن وکذلک در شیرن آب که در آن بوست مرتز رشيه بندى را درآن سائيده إست زويتارا ببردا زيحاله ناض وكيجر كه عنا را بروطرو خد دا زار تش بابغ بند ودوالت بران بنودن دارفلفل بمجوفته برآن ريزندما با رطوست مكركوسفند بخيته ستو واجدازان دا يظفل كرفته سالميده بآب ما وبإن أسيخته أتتحال نايند ومختب فقع ميكندينت كمورى لاخمدون جكر فركورونيكا بداشترج ينبع بريخارة س وتنجير ازبياعس والدم يحوم ا درك كوفته وربارجداند اخته بفيت زند د در شبی ندفی الغور نفع یخت و سیچر دوسه قطره خون ما زه حرا خون خفاش گراگرم در شیم کن د طویب است دانمها ب خلی نیزمن فی س intis-</p>
+<p>التحال منغز كلنك نيزمع بدوست وسيحيرور وتقلق كشبون مزيل مرض بذكوداست وسيجرس برراليوم است كمنابش كميه</p>
+<p>بنفشه معوط كفند ومرارة كرك بردالسا عداست * ا نیکم سب کدار س فسب کوری بنایت سو درنداست جگربز اقدرس ا ویان د دارفلفل در دکید تهراه آب بنیزند و بر نخار دست مكون دارند حسب عشا ازبقائى وقادرى تربيسفيديك ورجم يوست بليك كالىغا يقون سبيدا زبركيه نيم درم صبرهيار دانك فلسرخ دودانك مقل دائمي محمد وه نيم دانك آب حتبازندا بن حليك شرست است محسب عربت شب كدرى ازعلام جالا مرا چرک کوش آ دمی جوان پوست مهم اسر در در برا براسها بینا. دمانته بیخورت کومهها برا سنخود نبدند و کمه گولی نا ده روز تعبیل مل کر ده دوشت ا زروز باقی مانده ورشیم کنند و در مقتاح عوض بوست بهشا بوست با با زرداست د نومشته که با بر سرو محسل گرفته سخ کرده سند با تن زم دياب سائيده ورجني كشتد كسبل وبباض وتسب كورى رانافع است وتشبا من وسنع الاتحان مسمى ساختد تكين شيرعور ستنبطر سامده ا ووطسيس مرداف شب كورى ونرول أب بت المتحالة الح مدم وكالد قدر ب در شيش كروه ووروز در آفتاب كذار ند كس مردز عفرا</p>
+<p>ما وی کوفت آن نیر ، مزوج کرد ، مدور دیجر درآ فنا می کمدا را اسی استعمال نا بند.</p>
+<p>هنا دجبر السب سالوری یک کمس با جند دانه فلفل در شیرزن در نظرف مسی علی کرده و قت ستام در شیم کمنه، و دست سی که شب کوری وخ را افع است از وکانی سونتخد مرج مبیل تنم کرینوه بلدی دار مادنک مستک بوست بنج از شرستکه دینی بوق کوفته بنجنه ما شیرکوس بسايند ودرجتهم كشند اليضها مرصباح ووداهم روعن كالونبوستهند وفلقل لإقرنقل درمعاب دسبن اسب سائريده اندسك تجتبهم كشهند ارجرابت البصكا ازميرات فتيهر حببت شب كورى صابون يك سرخ مرتج مسياه دوعدوا برك ساخته وقت خواب رحبتهم تند وتحلي يحرض فلفل جيرك قليان إصابون ورآب سوده كعبل سيئة يدميند يستما فتد البيثه أحجرب بإ ديان نيج درم فلفل كيب ورهم كوفته يدارز ويكريز بإكا ددادا كاردندده برتا ببرك لاست آتمنتس تمذاستند باستند نبهند ببركا ورطوسته ازآن سايل شود وولسيه خكور بإستند تدتمای رطوب سائد جذب ساز دمین د دلگرفته ارک سائید و نگام رند دقت حاجت در تشم شنایه د. و است که کرد سیمشکاد مدی</p>
+<p>مودمنداست از الاصرفلفان سرا وفلفل سعتر دور فلقل سرمدسا انوده وترفيم كشدد ست الحث حببت عنا وغيره العراض خيم سنك بصرى شب ياني بريان مرداعد ك توله منات دوتوله مشت باس دريفرق الكانفذي كهرل كنبند دمنشيامنا ساخته بكار بريدسقول ازبباحن أسستا دهرحوهم وشتشيا فنأمزارات كه درفصل ننرول المارخوا بدآ مرقرتيج الشيدن ازمجرما بياحكيم على اسمعته - تخطويم كترشه كموري لامفيدا مست آب مها ب7 بكشنية ترمساوي بحيرتنا منارتا مبنهيه آبد دوس ندست ويتشيح كانند كحل يتكث از مجربات است منتقول از ذكاني دار فلفل فلفل قنبل جله براسر بابريك ساخته المتحال تايندا الميش مشک یک دانگ سا ذج جزاری اسبران صبغی اید زر د سروان که در مرکون مترجنینه تعجل آرند محل فلصل - حربت شدب کوری ول د والد ورو که از محدود از محدود الى مرج سما ويك ماشد ورز سراد بز نقدر مسه كرتر شو ديد ور د وخشك كرد و آنيد الدى سوزن آب درآب لیمون بیرور د دختک کرده منز تخر کهرنی سنگ بصری که درآب لیمون دیار بار داغ کرده با سنت ندغنچ پیچنبلی کدخاص با شد.</p>
+<p>نیم درهم کوفته جزیته در سنال ساق بنل عبار دیا بند و کم منتخه محل کرشه با کور می دانا فع است در فصل جاض گذشت فا ليونى روزكورى واين عندي يسب كورى است وخلقى لاعلاج است سيبش قلت ورقت رور باصره است كد مشبط ع آفتا ستحليل نيرد وعلاج ان معاب بهاز زماب أسبر فول شيره تخرضخا ش نسرب نيكوفر وشرب عمام الدشا شدوشيه وختريا نر وروغن سفته وروغن كدمه ورمبنى يحكا نن ومرسد مسكه وروين بارام مالند والبيدأ تدطسب وتقويت وماع بإغذيه مطبه وتغلبط ون ما غذيه لزجيتنل سرريبه وكلها يخبر ب سردهوطه ز ره شیم سبشاین بدستندا مت دروی باشیرزنان دسر و در صهرم درشتی کم شدا دستنیا ت اسین که قدر سین کا خوروافین باشدور يجر كشيدن وافيون كاهكا وخورون مفيد برد وبهر شرب وتقويت داخ انجد درصداع حارومه ساح كرم كدشت بهه</p>
+<p>منتيد المعدينة وماستدرت فخشخاش نافع وتخافه كلاب وروغن كل وسركر سودمنده استنذناق بروفن كالوبا بدوفن نباو فرمضيداست وسيتجر رسوت لبكاب سمائميده ورشيتم كشندا زتعمله وسيجس تمقطير نون بال كبوتر</p>
+<p>معيدار ومرسد استهاد السختها معدجه منها جبر شفشه بابونه خطی سجو شاشمه و سربه محار آن دارند در و و شفهر علم که از براسته سرسها وربا حذب و سبعل سا ناخنه و دمعه نیز سمنید بودم سنگ رجهری مغسول وه درم پوست مدارز رز بخب از در دعوب از سر کمپ ینج درم دار فکفل ما میران عجوط العلين شوقرينة</p>
+<p>وز وعظم صليدا عدل راینا سردارم نماره میندی مک ورغ کوفت سجته است اروز درما مها شو ارویز در در اما میرخ تیک کند. و دستر بار سا ترکی داستخال کندار - ويحاكد ورجيم فسمل طها شيرستمك سرمد سفيد جريكيها كمده اغدسا نيدد ورردون كاجو يتنفاش وكدوسرك سط تندا بيختد وتتجرك ال الم يعتم الشن يرشك الماق المدير يكياسه ما شد سفوف كرده اشيرة كالمؤششة منه وشرمة منيلوفر وولد بربي وستقسيك فت وروكي</p>
+<p>رفسل ر، النشت لطول نافع روزكورى ازخلامد بابود واللبل المكام وخنخاش أز دجوشا نيده آب آن برسرريز، ب</p>
+<p>( بهترو محمر در محموظ العملون متى بيريون أندن ونبررك شدن شيم ب ورعه وزين كبيب و متلاسته ما د در مجى باخلطى باستدويا بسبب فقد خاط مقارم بواسط تبق وتصفيف وصداع قوى ونعره سخنا وطلق شديد وترشروا زهرج موجب حصارقس باشد ويآلب بياستها رعضلات بودعلات استلاني نتوسقا اسبت ظنكم تجرآن ودخلطي تعتل بيزميرس تنوو وقرتنان الضغاطي وجود سبهب سبته وسيلان انتكب المينط كه انفرك كزو الاشتها شد وأكادات عدم عظيمتها ست وتحرك مداد محركا منا مصطر معذرا ختباري ومسيحا قساهم وظراز ضعف دعه خالي نباش علاج اكرسب بمفيف بودو فيوطوانك باشداستن عصاب قوى وخوابيدن برسيت واستعال شلياف ساق وتلطيف غذا تفاجته كناروالا ورجوط امتلاني حسب ماده فصدر سررد وتجامعت تفنا وتشيئه وماغ مسبههلات وحبوب مناسب بمايندوا بتاالي رة صوف درسركه وآب سفرس وإ دركاب وبابا مي كدوران يوست المرجوشا نيده باستند تركر وه برشيم بتدند وبعده بريار ودر فلفل وسنساف ما يناباً ب بإديان استعل نحابن ووسيجر امضهاكه انتكسأ درو فابض وسنند دبا متريع ن سنها فن سلق وخيره ورجنيم كنسة وتغليل غذا صروراً تظارند وتدريخونطا نعدغاطي فطلع سسبيب تايند وخراسيلة سرصه بالقطعة المرسية وزرفاده نها وه برشيم منكي بربزارند وبريشيط سخوا بالنزار وروسيته يدلع براستن مدوران كلنار وبرك زشون ويرست فتحاش وماشدان استسمادها بصعويتما نيده باستند متويند والليه قابعذج ت يرست الماراقا وكلنا مرقضهص ويحصاره لجبته التبيس برجنيح طلانا بزمر وفصره وتليهن ورمين قسمه نيز سفيد كمنته اندو درطلهني ادر امرغمت سناسب ودرتيجة زاينها فيستوركم ورفصل متدخار وخالج كأرشته بتبنقيه ماوه وتستعال متزاغر ومشمؤت وجوا ميثات حامره بددا زند وبعذ متقيه تواريضا شاغركور دانتعا</p>
+<p>اليرد وخستة تمرمنبدى سوخته وكل سرخ وكالنار وكسدر وسنبل تطيسها برهيم كدارنده</p>
+<p>متسك وساقي كربوزرا ناخ ميت در تصل ريدومكة العين كانتف طط المستعمية كرفور شي المود وبرازعلام الله</p>
+<p>منتقريا قاقيا يحساره محية التيس بأب عن التحل إلا مياخا تعن علانا يند ومالاس اس طلابص مدمت معدر أوالاسوت سا لاستسته برخيم مبدند مربيضا بخاب محطى سر المرجب جوظ عين ربوبى مجد استعفراغات جربى بكاراتندا زديقابي تتجيرند سروشو فبرو برمان نايند وازعفرات مسايند ودرجز فدتنه بركنند واكر عطسه افراط كمايس وقدر سه روغن كل إتم منروت كرده أستغشاق فريد<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">1</a></sup> مور المطحط اول</p>
+<p>بورقرنيه ومورسر المحدد</p>
+<p>ملىنار كما يند يستوريه يدينى وبعده ورورا صفروستسها ت احركه ورفصل رودكرا يشتجني تندو بأبهلت كرمرر ولتوس درريجاران سريحون</p>
+<p>فعا بستمور شور قرشم علاننش ورود وعربان وحمرست سفيدى حيثم وكثرت اشك بودتيس أكرا ره اندك وشهرين لج شد وج كمته بود وأكراده مبتية ورقيق دحا فددد بشايت بود وخطر سنيتر وشره كدزير فتشرطا ببري زقشورا رديد فهزيد إختاجات مسياه مص نايدوين اسلمته است أكرمحا ذي تعبد مناستد وأتو ورقت ترانى أفنا سفيدم إشار وآنجه ورقعتراكت بود وترميديدي وسياسي متوسط بإستدواين مردور دى است فرامينها بشره كم مقابل قنبه ابشد در ببز وشریجه بودر دمی است بعداما ال شع معها رت ایمکند سخلات آبخه محا دمی نقیبه منا ستد کدا نز دسے مانع معیارت نے شو د المجله لمبيرين مرض سبب حاجت لفصد واسهال وفيره اتخه ورفصل رمد وقرور حيثم كذشت تعجل آرز وورا تبداروا دعات لكار بزير وذرا مت باعن البين كندرى ودرا عطاط مشيامت الحرلين تحبثهم كنسار واكرمورسرت عارض كرودعلاج آن تايند و محركها ت متسباق اسجني كندرى ومشعبات كمندر وسنسبآف تفاح كدنبور دامغ ببداست ورفصل قروح حتمه ذكرما فيصنيا فالهم يوبن فيسل فكتت</p>
+<p>19" 19 5 9 bon بدائنجه هرگاه قرنیه تسبب بتره یا قرصه یا جراحت بشگا فد وعبنیه ارتخت ا و بیرون آید بقدر پسرمور یازیاده از آن بدین نا منحوا ستروگا سیط بسب ا تفا ويته مقدارنام وسير تملف بنها ده يشود مثلًا راس الذباجي ديني د تفاحي ومساري وبإشكدكة شهطا بر تحريبيه سلامت كبر و وليعضه قشوط ي بفكافد وحزوست الأعنتي بصورت بثره بروزكند ومشابه به نبوركرد وفرق مبنها بهبن قدرتوان كردكه درحوالي مورسرج طراز سفيدي اطوق محسوس شودعلا بصح بنر وري تامه استنبأ دقا بعنه يغيروي خشونت جون شاد ند مغسول واقله باسے نقبرہ وشیخ سوطنتہ و ورغ ختو ختدد ما ندان نل دروراكسيرين كدافع ترين بشراد است دوختيم الدازند ورفاده مدور مقدارخا بميثم ساخته برحثيمه بتهند وبالاسط ان صفحا سرب كدبوزن بنجاره بإ ده ورم بودنها ده تعصا به تحكم بندند واكر يومن قطحه اسرب خريط سرمة سحوف بزيهندا ولي است وكم ازین تربیر سلاح نه ندیر دو بهای فرگا منه درشت وغلبط کرد د علاج سودند به وحببت سرفع قبح منظر گرخوا سلد آمن قطع نا بند مگریز.</p>
+<p>م از خوف خالی تا شد + ير الري أزرك خوت نتو وتفظ مورسري استعال كرده مينو دازعلاج الامراض مسير كمدرم افاقيا سه درم محل ونتا دينج عدي يترة بمستور مول يحق كرده ورشيم فرروركنندو بفاده لسته برتفابخوا بند وحركت نكنند وسمنتهم وتجرآن درخصل قروح عين كذبشت فرير وركر كرحهب مورسرج وقرصه ونبور بغايت آزموده است ازتنف مغبدا بخلعي اقليميات نفنى مقناطيس محرق مغبول صمن عربي سركية تسبت وجهار درم نشا سستدانيون تحاس محرق زعفران سركيه نيمه درم كافوينيم دانك حركي نسخته فنه ورمدرج رانا فع باشد در فصل قريق تحرکذشت سنسیاف آبار وسنای ن تفاح کدافع مررساج است د رفصل تروح خبیم دکرایف شیاف رخصرمو که سرج را مرمند سخص سالگ</p>
+<p>فصر بست ووكم ورحول ا «آنرستا که شجان مایل نود دازمرض طبعی زایل کر د دواین زوال اکر سوے نوبی داخل با شد صاحب سریت داحد یا دوچنر مبد و بشر في عضاها زينفه لأمتر محركه مقطه ليا ستشرخا سيسة أن بالشعد ايرُ وال طبقات ورطوبات لسب لحر تشبخ بإنسب بود واين اكثر عقد بامراض حاره وقو حل دانياع</p>
+<p>وتدميران تقويت وترطيب وماغ است سنطولات وروخواسي كدور تشيخ إكبر شيخ امتلان بستدواين فسمعقب صرع بتيته افتد وتدارك بين ازتنقيه بابإرجات وغرا غروتكطيف تته سرنا يتديدا تنهردر تنغبخ استلامي مدكور شدود وميقوى درجتيم كتند ودرحول استرخا في علامت وعلائ آن ازفصل استرخا بحوينيد وآتنجا كداز زوال طبقات ورايوبا متسبب متحرك باشد لجركت اختلاج وعلاجش تنقيدد ماغ اسنت ازرطوبت مولدرباح بامستعال الإرجاب وحيولات بمستوريخير يرضل فالج ولقوه مركرا فتذو بعادزان بهرتحليل رباح آبيكه درآن با ديان واصل السوسس وبابونه واكليل دما نبدآن هبشانيد مشند تحميا جينيهم تايند وماميران يا زروجو به آب باديان صاد كنند واكرما ده درمعد ويو تنقيه معده نمايند بقى ورسهال وحوار شات يع بافتسكن بثورا شرر ونتجو بدبسهم فمرما سيند فكأ كارن حول كرسجو دكان افترر امبدا زصرع حا وستأكر د د ومسبب شهيردا دن ونتحوا بابتدان وتكرشهم سکه جا ته با دیر نیز واقع میشو دو با شکر دو اسطه و از کمنا و من یو با نها آن که سو بارگی طفل را مخبستین آر و مرض خد کو معارض گرود وغلاجتس أنهجه بإرجيرسهرج ليركو شاحتهم كدهخا اعتاكو شدمايل بالتبارة ويزند إسرروسهما وسريق تعدكه وسربا يرحد فدسورانح كذاست المنته بيوشا تندوج الج مقابل آن سوراخ مرافروز ندياطفل بيوست بدنفريزين داردو وايدرا غذا لطيف وسندو ورصورت بودن فسيع سب</p>
+<p>حول اغذ سینار آشکتراز در به دور دارند وا زجاع من فرایند وحول مولودی و هزمن علاج غیر پر نبو د ، بحل یه که باست حول مجرب وستنعل دخان سندر وس با فلتری بشک دهنه بازعفران آمیخته در شبه کنند و دخان سند روس طريق كميرند كمستندروس بسايتمار ومرخرقه براكناره منو ده فنتيله بإ سازناه دجيراغ كذامنشة مروعن كل يأكنجها نداخته روسنسن نابينا وآ</p>
+<p>آن طاش بالنيره تحاسى وازگون دارندتا وخان درآن تنع شود بعدازان از برهم غ باكار دكرفته فكار برند د</p>
+<p>می سوی ورانساع ببهتى فراخ شدرن مرومك حيمهم خواه فمقبه عينيدكمنا دستودخوا وعصدبه هجوفه وخرق فيكامبن تبهمن قارر توان كردكه درا تشاع عصربه انتشارنونا وراجزا بي يشق بيدا جدما شدر نجلات اتساع ثقبه وحصوص وقذيكه كننا دكى آن "ااكليل رسيد كدد ربن صوريته براكناركى نودا سلا در اجزا مصحقیم طامبر نمیشود سجد کمداکر عکیم دانا مبو مصحقی مطرکند بندار دکه تا محتیم سسیاه کشته و درمن وقت بسارت بل بلردوعلاج بزیر نبود خباخیدا تساع حصبه که لاعلاج است و بصررا باطل مصا زد با مجد علامت کلی اتساع نقبه تشرق بدون احساس المی وعلاج آن حسب سبب جدا جدا ندکود میگرد. در اقتباع قصیه که سببتن از منابع بودجون سقطه وضرئیبر جشیم بیه علاجش مصديمه ربه وحجامهت ساقين ناينا ونكيين ظبع كنهه وستشده بزريف كربيه زا ده بإيتها وحيتهم حيكا ننارو آردبا قلا نبغت وتطمي بازردى سجنيه مرغ ضا دنايند ودرانعطا طابونه وثنيرونلى درمناكا داخراس وبعبد زروال ورم روست نابي واسليقون ورستج تستند واحترازاز شي ومواع و معامها من غليفا و برينيت خفش وجا نب روشن كالريش واحب شمار، السراح لقد كم سببش زداخل مون إستد وابين أكراز كثيرته راوست سبيته الفتاعلاقتش آنست كه جون مراحين سرخو وسجنبها ند درستيس ترقر خود حيان حيال كنها كه درآ المستقل رو بالت سیری تنکر و بدخواب صعف ور تصبارت فالم شرو وحشر است ابنیا، و تشریت ا مشا از و برمدخوات نرم این نوع يزنان وصدلان ونبية وارض شود واكراز رطومبته غلبيه بالمشاعلات شنس أتخه علام سيا وجنور مرئيات رآله حكمه تراز بيقدار العلى فببك وعلايات ندمة، مصرحا رض أرد وحالتي سترية بيرتجار و وترتجم بد مان الم وسرتون إذنه أون والي تنسبة مما فن وحجامت تضره نا يندوسه ول في Jelder 15, jer.</p>
+<p>تساع وثيني وخالات وحب ابارج ومندر بيستوركيه درره بمبنى كأيستسته تعبده أبكامه وعسل جوشا منده غرغزه خابنا د وبكر يخرار غر سقيه ومارغ كه در ضعل فالج تتفع بيان إفته بكاربرند وباسليقون وتريشه كشند واستعال محفقات نايند واغذيه واشر بدلطف بكاربرند مازاغذ بيغليظه مطبيد يون كوسنت كادمينس وعذره برسنيرند فحامكره النجاك مرض ندكور بعدا زصداع شديديا سرساه بالم شراحا دن كردد طي از اصلاح آن قطع بايركز الأكرعصبه سامم بشند وانشاع ثقبه آاكليل نبود بعدا زآلة مرض سابقه وتنقيه سبهل كرم رحب بابرج سنتربات مرارشاكه ورضل نزول لأ بايد ينابر حفظ بعمارت القى استعال تمايند والبينا الساع نصبكه از يوست طبقه عنب التالينبت باقسام وككر سمسالبر سهت بعلامات</p>
+<p>منتكى ولانغرى جنبهم وربا فتدبتر طنيب متوصة شوند وباقي علامت وعلاجش نضعف يصريايس اخذنا يبدد ساحب خلاصه بسکومی که حجامت ب مشرط وانتخال نعصار و با و بان و ننا دینج باد الآس برور د و راکشرا نواع ا متساع سو د دار د و کم</p>
+<p>برابسة تتعيل مابقى رطومت عنبية بعدته تعتية آب باديان وحسل وحلتبت وفلفل وتبكينيج ورنتق ومفرآن كدمحلل وحبا ذب رطوست باش م سلم يقور من له درين مرض لبكارة ، در يفصل نزول المادخوا بدآمد به ومنت منا لي - كه در ينجامستهل منتبود در يفسل صنعف بصرخوا بز6 مسعوط كدب تنقيه ورانشاع ا، از طويت عنبيه بالشار بكاراً بدا زخلاصه آب سداب يازم وحفروس سروغن با داهه درميتي حكانتُن.</p>
+<p>مسم المست كدوراكثرانواع نين مرض سو دسنداست ا زخلاصه عنهما ره با ويان زعفدان شياف سازندو بكار برند و grand g. all bog of بینی نزگ شدن تقدیم به و نشان عروض این مرض عنعف بعد است و مشاہرہ استدیاد مزرگتراز مقدار اصلی ونار بیرش سے مسب می قدم شكر وقطيبية من رية وسنة غبيه بإزرانتهاع خلط صلب غلينط المرر أة به باته، محاسبتش إزته بسريا تقديم وتركي رياد مت وريافت ابتنو دورة يفططي مرد كالمصوس تكريه علاحش ترخته است بمسهول وحسب بإيرج ووريناط خليقا باست ندابط مراعات تشطيب نيزهموظ وارتدوا فاوميه مناته را ۲۰۰۰ با بخته برسسرر دید . و با سلیقوت وروستهانی وستهماها زوز بان در شهرکشهد وستها در از در بار به است ۲ لتصحیر بخ به کار ار بیوست عبید! قلبته بینید فته علانمنش آنسه: کارشیم او نیک نز د دخور به معتماً دکه کرد. د در کرز آن ککی وتو بیرسا بق برآن کو دیک د ۴ علام شرط بیب بدت افخاند به در نشر به نما بزید و شین از سر دو سنت دولیه دلال می مرطبه جون روغن شفته و مفترسات کا د وشیرز تا ن در مینی بیجانه در اسام، اس بنول و آب هفر فد و آب به بهارد آب کا جو سرمه زیری و سا ه مهنو و ن و در آب نشیرین بنیم کرد کمشت و بر آر به خوش صافی چتر انا دن و دمند بود، صركها منه المعين ويفسل نزول المارونسخد روسته ما و منسل جذمه ، به زموا بد تد منها ف رحمه ال بحسز واننتى وزقطار مبرايه سنتي كالتهرز عندان يثيج بالمغهد وخوي سننهنا عتروا مدتنا مهرر فتر مستعد من عرق مبركيه درمانته كرفته سبغته سنتعل</p>
+<p>از زند و فرغه وكارباء شير به نيم اشه نيرا فرو د مشركا هما وما و شرييم كه به سبته عا قرورها بك جزو ز نكارها وسنيهر سر و دحد بها رحز و ه</p>
+<p>فعمل است وتقرير فرالا تینی دیدن النظل مشلونه که د. خارج موجود نما شدو بسها به این مرض مسل سبت میکانچه سرکه خدکورگر د داماگاه با شکه که مسبق مسبق باآن میهارند و ما کردود س نوی با شد نها خفیفه که و به داموج واست و خارغاراکه بدن از آن خالی نهید محبوس متود و رین فی المقیقت</p>
+<p>موز المتطويل إول</p>
+<p>\: 11 (is رض نيست وممتاج تعبلاج شركر نا برضرورت اغذيه غليظه مشل سرسيد وكله إسميه وخبره حورا نندود بكراستها، مغلط كدور مداع توري ی ند کورشد. نبکار بر نایت الاست کرازار تفاع نجارات د ماغ اِشارا کرمین خیال کنارکدستونها سے د و دستین شیم میندگر دیده درس صوريتة تنقيبه ضلط سو را وی نماين يتفانوسف که ور ماليخوليا سے سو دا وی غيبة دا يا فته د اطريفيلات وخميرہ کیا ت وگھي</p>
+<p>نح بسكار برند وحون سو ذخر بد فطع وداع متدائمين صدغين كنها. واگرعلايات غاريتون محسي ومريض كاهكاه فتن چون ننهاز آتش خیل کندرس ورین صالبت بزودی خصار کمنه که وخون واخرگیز، بعبد مسهل از دکه درصادع ذکر افتته ماییز دسطفه م خون بكار مبرند وتقليل غذائما يند وازكوشت ومنتيرينى سيرميزند وأكرما دله دكميرور دماخ حميج شود ومراحين خيال كمند كهجنرسيه از بالاميش من وفت وزاكهان مترس دربين وقت بحسب ماده تنفيه كذباز فصهار واسهال وسق بدايخه مناسب حال مرميس بود ويعطوسات مدا وست تما يتدخيها لا معينيها كاز نفهها عدا بفره معده باشار علا تششل بن است كرجنالات و الماست دستلاني معده كنفرت و ويفلونكت ندير و ورسرد وحيضه جنال مسادی با شد و برخیا. مدینا در از کرد د در رصا مت صعف و کدوست را سا بد غلاج آن سهمل وحب ایا سع متقبته شوريكيه ورر المغمى كذست واعهلاح معده وتقومة آت نماينا بما يزيد المياخدور إسيصعف معده مذكورهوا باينار واستقعال صدبة نبهبه دایا سے فیقیرا تہایا باطریف کیشن پر بنا بین متوا تر درمین باب عنت سود مندا ست وغذاگوشت ما کہان باشخود آب تیننہ ومریبا کو گرمذ کو شہر ساخته معنيا فاكر وحيالا منه كه شفيرمه نزول الماريا شديعلام ينه وعلاج آن ارضل نزول المار استنباط نايز الزكار الشينية المقرا سبه ومی حیال کند بجا شه با ست یا چیپ عبب تکدر کشخص بیتنا ده است و دند الا طریزو و سک حال ایند مركه نسبه به آن كلمد ربله بنه سینید بود و آنچه مررستما د نرول آب دکتار آید سجسب حال بکتار به نه مخیالات كه ازا خدمال قرص ب كالقديع والمتحديد أربيك علامانا بوتابا أتربوا أستقد عييرانا مجابه وتربب المقدين إدالي وكن خدابية والمستاخة تدخر الاوتتريك</p>
+<p>ر فع آياً به ظهر بعد تيشجه ورجع بسل آرم، لا كور شاريعهل آرار بع teres of</p>
+<p>المال محيقهم - وفعل عدارع كالشعدوك كمداطر يولا من تعجر بد بالم والانداندا جره در المرة برة تشاية 39.5 6 5 digit</p>
+<p>شابنده نبابته ددخل كرده بنوستنه جمنهم في سمعصوها دونسنه أن دفوسل طلا شدة ولي خدد فيل نزول لماروا برآ ماش 5 21123 18 41 يتيه المزيط بج تفاصها نهاره خامته واخل كرده خد شنهاد لا قدار شبك المست س بخارات وزي أدازل ونبالات ولتوسيته والرخ وعلاً به نرسینه، وخلاصار ساز مشرعی ایس سی دره عمّا سیال نیمنه نورک نوماج قد منه بی سیدنا ، کل سراه ا ماسبته، درختر بیک ر تد با به هذا الصل السوار با جرك الصم الي شروه در مه اخلبهمون السلوخود وس كشينة يرتك سرك الصروه ورحساكه خلاب سودا بود والاعوض مرتج فتلمى كذب ودليغمى مزرجوش ونصعت وزرن كشسنه مصطلح وتفهر كرض واخل كنباد نثال متهرم ختخا بتن حاملته يركونكم</p>
+<p>لآن أسامية محافي أربع ما ويع</p>
+<p>بمفستنا درهم ورق الأس سدد دهرم hand goal فوستا استنال نابنا بمعلمه وشختم بإسهر فبالاستارا فود معدها باشاجير بانتا</p>
+<p>و القرام أور ، "خداره مدو مطاعرين مترودد ده متراب</p>
+<p>عی مرکدام کی مجزو تھر کر فس تندر کا جی تخرینیخا مثل شام ہندہ مرکدا مرز ۔</p>
+<p>إقنا يتفيل ورقسم جلاسودا مراجمهل المفحرو بالترجية بغشه درها فهرااستناف لانارد سجع بهتا حنالات كه الديمة بن ورد ماغ بالذرك وبالمسطور بسنار على لهوز تختر أوض مالات كه وهورهم مزيغو غربا كل سراف سرك الله</p>
+<p>يرضى ورجه كويسة عليانه تدرجه بدوره وعيسته ويتا القرجو شكا شرايده المستعل كالمند و رمور اعطم حلدلول</p>
+<p>نزول للمار يخصير ورجيراغ مآدمى خيالات مصه منود فتح عف وكدورت تصربودا طرينيل كنسنيري خور وه عناب بعرق شامتهره جوشا منبده نبات . ده بنوست ندند. دسهل مبارک د ۱ دند ؛ ظامرا رطوبت وژنفه بنیا مده با بند والاسهل ممنوع است ا بیض شطصا وومهر برابرجتم جزيب آمده برطرف كشت كفتند جنالات است با ديجان خور وه بالشاك فنندختك آمد شقى تنات شب تركروه</p>
+<p>صبح تجور کد وعنا ساجوشا شید و دا د ند وسهل سارک کروند به</p>
+<p>بينا وشفت ورنزول لما وآن عبارت است از رطوست غريب كدينها يداريج بإوفعة ازسر فهود آبايد ومرتق يعتبهها ليستدوانع ايصار شوولس ككرغ ليط بودهة اختقبته درگه رویسارت را الکل اطل سا ز دوراگریشن تقه به خالی ! شایط نقار دیده منود و آنجا که رطومت خدکور رفتیت بو د در بین صورت اگر چیم را در بونن کسکین مانع رومت احسام وی نورشل ضور آفتاب وجیراغ وغیره آن نمیگرد د وسب بین مرض اسقطه وضربه بود که وانصفود إرطوست فضليه باصداع شديد مزمن إستحا مفرط باسرما شخت وسروى مزارج باشد وكاسب عنعف روح باصره العنت سي</p>
+<p>دواين يبردن كسايني راكربها بيهاي درا زكشيده باستندعارض كردد وعلامت ابتداد نزول الماءاكريتد ريج افتد آ مرتفين روخيالات انزريشه وكمس وسوسيه ورود وشعاع واستلل آن تجب اختلاف الشكال رطوبت اكثروريك حنجم بإ در سرد ومع كموميتي</p>
+<p>دس گرد د و چنه برا کد بسیار روشن با نند ما ناچراغ مرما ه مضاعف بنیا و کدور بی ختیم وخل با صره سرر وزیبفیز اید تاا تخد عيرفاحش وربصارت رونا يازينجاست كدكفته اندجون خيالات استسناه ببإب ونيره كجا ندو كدورت بصر صنعف آن نيفذايد آن خنج رنزول امین ماند ونشتان این مرض معبدنز ول تام از تغیر مرد کمه و مطلان مصر موشه بده نیست علارچ دما بتدا کد صبر بالکل باطل نش إشدبزودي نخاه بعبد نضيج ما دهمسههل وحسلهارج بيستورر يلبني تنقبه نمايند و وتكومبوب والم رجات بطريق منسبهارس رعاميته نضج</p>
+<p>ا ده وحاست مزاج عليل خوراننداکر قوت قوی استداسهال متواتر کنند والادر سفته بح بارد بارج فبقرا با دهجر حبها سه منقی د اغ حاجهت بمهراه مطبوخ فنطور بون ومبتد و درصورت خوف حرارت الطريفيل بايارجات باركروه وسند و معد تنبقه يخراغه وسعوطات تنقتيه ستعال غاينا وتختر نيل كدازمركه اوخصغاب ميسازند باريك سوده درمشهمد صاف آشيخنه ورحتي كشن ودخان كمندركه ما نرزدخان مسندرد يكيرند وطريق أن ورجول مدكور شدنير بداست ابتداست نزول آب وسيلان رطوبت از مجر بات ست ودكير كحلها مثل إسليفون وسخيان مرارات وجيره لجل أراد ومد ومست خورون اطر تفلات وخريره جات ودو أالمك مركنند وعصارة آلمد نيزا فع بود واتيقا كدرا متراط الوقف برنشرائين صدرع دارخ بجند وسن تارك را لبوز و ولعدد دانع سدروز عراص مغز برآن بالنار لعده مينه مردعن كنجد آغشته كذا رند ومرضد لداز داغ ريلوب شرا و دينته با شد داير عمل خاصه جراحان منها ومستان أست واكثر كم مراتهي معنيا بيصا فند يعكين دراننا دآن مشرقة برسر دروست دارند وعمين شي م منوده استن وازاغاريه درين مرض برطعا مها ي ختك مثل كماب كوستست طبور وقلبه ال مريان ت مصالحه گرم دنان خشکار وغیره اقتصار ورزنه وازاستها دغلینطه ویجا را تشیروگوشت ما یک ولبنیات و نواکه ریلیه ولموه غلینطه وخمروا رفیصا ومحا مست كترية على وديكي مينا مغابت دماغ ويندر إلا و وكير مرطبات ورزا ستلاسي طعام وشراب وخور دن شب عتما ب لازم است واكر جاست آب بر ادامعسل عادت نایند نبا بهتا سوز دو برگاه این مرض متحکه شود و بصرت کل طل گرد از مغیراز قدم یعنی نشگا فتن شیم م برآدردن سباعلاج بنود وط يفيش دستكاران تباريستان سفاداننا وجارته غبيديدل ودماغ بإ دينابان رجيع ناينا بياسيتراب فابل تفترينه ترول لاء ای سفید وصاف ورقیق باشدوا زمالیدن خلیم و آمدن عطسه متشهر وسفتر فی کردد و مرتبض میش جنیم خود روشنی در یابد والاغیر فابل را ظابل تعدح نايند بدين تدبير تنطيف غذا كنند وكمته خورند وازطعا مهاسيه غليط جون كرشت كاو وعدس وجنر باسيه سخا راغخيز متل يباز وكندنا وازمابهي برم نبرندوا زخوردن ننب وجاع وتشراب واستحاه اجتناب ورزند دسنها ف مرارات وتحلهات عطفه كه درابتات</p>
+<p>مزول مكايدا ير ويتضم كشنايه درا بتلاسي نزول المارسر سبزركتم وسرمه ورخت با ديان معول سبت ويطريق ساحتن سرمد إ ديان اين سبت كدد رضت باديان راكد ار أورده إشتدوم نوتتخ اونجنه نشده إختراز بنغ بركنده ومما متامنو ده درسا يختك سازند سركا ه خرب خشك خود بابنخ وبرك وخناخ وبإر ۵۰ ماق بسا بند سر موزا کتحال خایند و در انتاب استعال این د در گذاندا ز برگ سوته خشک ایتر ساخته بغد تیجل تناول ول مجرب وهمول است واکر منهال آلزه إدبان را کوفته شیره اش تجیرند و درطرف عینی زیریسا پذختک نابند و از سامیده ما زندیم بلاضی است و مهتهر در سیچر سمانزول زیاده شدن ندید و مجرب است از زکالی منیره سرگ نم جندی بوزن ده قلوس حررجاه تبجعول با دسته حيوب نيم كه نملوس ورثات وصل كرده بإستنه ندص كرده حيارا نكمه عليفاستو ديعبدا زتات ورشيرزن كه خزر ند داسته تباله حيل ياس كعرل نايند وبكار برند وتشجير ازكتاب فدكوركه بالتبدال زول نافح است وتحديد معركمند دماع خفاض إ مغز سرخلات باعسل آ مینجنه کمبند دو کذلک دماغ زغن باعسل میختد پیجر بهت و تشکیر که درمین با ب سخت سو دمن است ازخلاصه با رف شا نے سک جهما المتحه خوا بهند دركونره نوكذا ستهنه سرآبرا بيوشه وتكل ككمت تجبيرند ودركوز كالمستنبية بكرابن ناج ضبة بمستعها بنه روزيدا رند ويعدار آن تلزق سامنو وه اکتحال نمایند و تصحیر مزمنوش ویا سمبن ونشو نیز بوئیدن سو د دار دوکنه لک روعن مزر تخوش سرسرا میدن و تشکیر ا نغر ک رأب ليموكا غذى كبرل كرده باركيه منووه كمهدارندو وقت صبح قدرست ورشيج شيده باستندا زسفتاح وتتجر ازيربخ م علی زیره اضی و شنه کرنیدن آب دورکذند داکتمال برین اجزامی تحلیل ماد نا زل لاعدیل لدگفته اند 🗴 تحکیم آب بیاز تهنا و باعس ننه پان جلا دېر د مېچېر انگرد خوردن د باعسل اندرختي کرنه په سو ددا رد و مېچېر سردبا بيل سوخته نعسل انتخال مودن براسا بېدا</p>
+<p>نزول آب ازجر بات بوعلى سينا است ا بارج فيقرر واطريفل شبخه باين متعارده ويضل صداع ورافيت باسطير قدو في مبير معنى ويت تعل روشنانى است كونيد ناحه با د شاب مهست كه تحویز او ساخته شده وگونیا شبخ جنی جالس اسعا و بن است و داخت و بقدار طرست تاریخ تیم و ابتداسه آب و دمعه</p>
+<p>وجرب وسل وظفره ومنترنات وسطبری یک را ارض است کعتِ در پا اقلبهها، نقره اند سریک ده درم نمک اندرانی سا ذرج تهندی ا در دفعفل دار فلفل منبل لطیب سربیدا صفهای از سریک دو درمه تک بزندی قرنفل د وا دا ز سریک یک درم صبر تقداری عصا ره ا وتنا س سوخته از مبر یک نیچ درمها سیان نوشنا در زر و حوب وارحینبی از سرک شدم موست مبیله زر دعها مر درمه کوفته و تجریر یخبته استسلال نا یند واگر</p>
+<p>ما ف مند مرواكر عهداره ما مينا سم مرسد سجا مي آن شياف ما ميزا المارند » باسهای فور مرجم منابع ان نوسیه منافع کمبیر ست افلیه یا زختره ینجد دم روسی سوخته د در مرجم وزیم مذی سقیلا سقلهی نمک اندرانی نوشا قریزه</p>
+<p>للغل ازمبر كميانيم درم كوفتة وسجر سينجتيه أستعمال نايند مرير و د طب البيدان زول دونيا لات نافع ونشف رطوبا رته أ</p>
+<p>بياض را نيز دافع است سادج مبناری نيم درم بورق کميه درم نشاسته ده در موکل صفهانی سنتر در در نک عنارسا بُيده مل آ علاج الامراض لوعار سكير ارتثاكرد عليه على نزول لانافع وتقوسة ، بصرم كما أب إريان تربست شكال عسل صاف ده منتمال عليا ول shi der بله يك متقال ممبوعه رود وسفيتبه كرده درافتا ب نهنه " غلينا مو مصل بالم سي كمراس مرول الماسمول است بصطلى زغفران وا رون صبيقسول لينحه فلفل آمرد عاريقيون النبيون شمح منفل قنطوريون دقيق سرواحد كمه درغه خريد بموصوف</p>
+<p>بسدود مكوفته ينجته نكابدار، دىجدہ بیارز، نبغائج منتقی گل سرخ گل نبغت یوست بلیلہ زر دیوست ہلیلہ کابلی کم پلیلہ ورم دیچ آنام آم بچوشا مند وقتیک این تعدرا ب با ندکد در آن ا و ویتیم برکرد ه شود ا بیده سما ف منوده اود به کمکره کوفته بخیته . رتن ختیر مند و بقد به یکی جهها سا زند و بندین سوا دست مذکور سنسن ما شد کیمیاس شب باقی ما مد و با باگر م خورند و بخواب ر وند نعبده بوقت صبح صب مذکور یک توله بمرده وین طبیخ بنوستند تکل نبغشه مه ماشه کل سرح کا وزبان سرواحد مفت ما شهرونه منتق با نرده در نتسخه کاسنی نه ما شهه نیم کو فقة شب ورشحیر آبار آب ترکرده میچ جویش و میند یا خد، و وکلقُند آفتایی ووکوله مالیده صاحن موده بنوس تتسندر وقلت ووبهرا استغنى فورند وسه بهير كهجري ملايم منقول ازمفتاكم</p>
+<p>مکی عوض آب عرق کا وزیابت و عرق ع</p>
+<p>بف كبكاراً يد وتنقيه موا وحاره از سروحتيم نابدا زسدريدي وطه لاكبرصبروه ورم تريد موصوف بهم</p>
+<p>مصطلى تكل سرخ هربكيه دونيم درهم زعفران نيم درهم يوست المبلد زرد ليجدره سقهونيا سددرم وتيم شرست دوشقال حمله</p>
+<p>حال در تقديرا وزان واخراج وا دخال ا دو يعتارا</p>
+<p>سول وه ور سمار رع وعر ou بر المتشقيق والعنام تسما كمنا في وكو أوالي كه نيز ول با</p>
+<p>تهایخدا مخداز تصمیم دوسی بین سرش دیکار برند با به که کان و با زن تا در حده و سیتر با ند و اله وتفوسي وبأغ خصر عن ا، ونز ول شبحه بعد تنقيد باغ تبشيط ا وه و بعداط يغل اسطة تودو وبي انفع است اسخه سلسا، فيون تلطير ساف كرده يك، دره ج، داريك، فرم زعفران تني دريه تتم خشخاش تخم كا بوسقت ر</p>
+<p>منعز تنحركه ومغز إدام مقشر سريك دودره اسطوخو ووس كبب درم لوست المهايه زر دبني دره صمغ عرتى يكه دره كوفته سخيته آب بقهدر باجوا وفلفل بسبتداز حسب غور دشروع منووه مبتدريتهج سرحسب كلالن رساسي ازترشي وبادى وشييردي وتترو وسنبرى يرمينه خايرد ستنزله كلو وموخره سيبته كهازاختها س لبنم تو دركا ريزنا رينه موس بأيه درهم كتبيرا تحم درهم دا نه ترسل مصطلح يكدهم</p>
+<p>وسركا داين حسب مراس بيفزا يند ومليا يزر د تخشن ست واسطوخو ومس كه حاراست برد ومخصوص و ماغ انديو توت نا نيارو تعرب منافع وتكريو تقويت اعلنا</p>
+<p>ر سیگا ہے ایسا کا بلی نسب کہ برتی تو تعلب مصری شقا قل سرکی یک درمہ نیرے افترا بنا۔ محسب</p>
+<p>ت ودرد نتهاضا دمنو دن نقع سبساندا زحکير واسل خان مغرخت ليها منفرخ فنه تلب</p>
+<p>وسهرل ماسی یا س منعسل تماییند ور ون ون نفع شم بخت بنه تلول از به يتاد وك فسخد م المرقع نز ول درفصل سل كذيت و واست الف ترول دراستدا رمرض مغز منهكوت دوحزوا فيون ي جزوكو فته مغذيد شا ف ساخته درشيم كشدا العيدا عرك كوش</p>
+<p>آوی وانگوزه مساوی درسته به سوده نگهازند و درشتی کنشداز زملان الفرا ، و و اسه</p>
+<p>Pluste in standard in 1. 2 Com</p>
+<p>دوما منه درخرم بنظى بريان نايند سركا وكداخته ستود دو تونيفل درآن ينرس كذند جون تما هرآ ب خنك قاريسة ازبن كرفته ما ساصل كرد ومبل وجشيم كنه وكردشتيم نيزطلا كنهاد العصماً ازخلاصه سرفرستكمورا درميه مايي روموسريان كنها مبوز ووسباه شودير مرده باركيه بسايند و پازسرخ درخاسترم سر إن موده دول آسا آن ا در شم كنه نديكاه سوده سرخطاف را بطرت سرمه کتحال کذمد و سربه باد و سه مدور بنبین عل خابیند و بنیایی وزنی بداید ندایی متود با زن العد تعالی واین از عمال است ا و والمسمعة كذيرول دامفيدا سننا ورفعهل وسعه كذبتت ونسخه ويكركه داخ نزول أساب عا درفصل عنا مركور شاروا رينها والسها كه تزول كماد</p>
+<p>ول رائل ويضعف تصرعوا بدآيد سهويط - سيست نزول ومنفعة لمغ ازراد يخر یهند کاین نخدا ز آنتنا سے گرفتد شد مشجلت از وقت کاستعال این سکتم نزول زماد تی نگردہ است کمیں قد رکد مہت از</p>
+<p>· نفائهه بایک ننه زعفران د د ما شه الحیر یک ما شه کا نبهبل جهار ما شه کوفته بخته قدرس قلیل استعمال نما یزار و</p>
+<p>دارجرمته ۵ که جهبت نزول مجرب محد درکها وشیکو بدکه با وجو دخه وصیبت این علت بیاض وانتشا ررانیزفا مد ه نا هردار د مکتیبت ل ورم را بیا رجدب به در زم و کا و کم عدد بالندتا منحل شود براتش بغامیت مزم مجذار ندس کم در مرد وغن طببان ا مغافه کرده ایتر</p>
+<p>خلينعا كغنبك وستسياف ساخته استهعال نايذ كالمجيب الانتراست وستشياف رومتهنا الى كرا بتلادنز ول رانانع بودد مفص الم يوسفوا بدآمد: منسيك فت هجر سبب نزول ازعلاج الامراض وقادري مارقش يناسوختددا دفلفل قليبها .................................... جه منیو د جله برا برباب با دیان سنسیامن سا زندوط بتی سوختن اقت که قشینا آنست که و برا درستینه، ایکوزه کن، و سه ولیکل عکمت کرفته در نورتش ندارند كه خاكمته ينوو نشياف حلقتيت خيالات وابتلا وآب لانا فع است ملتيت خربق سفيد بربك يك درم يجينج لا نزره درط عبل شیاف سازد سخی ا محت کدترول المارا زیاده متدن ف دبه نیادتهو ته دو دا م کتهد معنی دیوست بلیادر د سرکی سدانک مینکری بران نتج ما که سمه را با ساشیده سنه با جناسا زند و درساین که منود و دستی کنند منتقول درمفتاح ا میشه که درشم اخیدن انع نزول آب است وا فنرو ن شارن یے دہطلتیت نزطی سنگ بصری توٹیا ہے سنر پیچکر پی بریان سرکہا چار در م سبهجرات سحق كغند ويشيرعورت ساينيده درختيم كشند مستشمسها فستاحبت ابتداب نزول وتاريحي خيرا زعلاج الامراض</p>
+<p>ا دوآ ارآ مرب سنساف ما ينتا سريك مهنت ورم مركى بوراه ارمنى فلغل سعنيدا زسرك حيار درم زرنيج زر درد و درم زغمفران بك يندرم ما منسازند ا محصل ابتدارندول آب رائد بنوز فرود نیا مده با شد از دا ردو در شریفی از نورانعین منقول تجیرند</p>
+<p>حربق سفنبار كاساء فيهفلضل نيما وفيداشن يك درم محموعه راجدا حد أكوفننه دراب ترب سنيات ساز ارم مت هرا را من که جبت نزول آب وقرور وغنا وه ورطوب مفيا است واز سويت نفوذ درطيفات نا شرميکند وقوتش اباقی سے مانداز کشب مذکور ہ اقلیمیا، معرق با نزدہ درھ صن عربی شت درجہ ملا دہندی فلفل سفیداز سرکی شبح درھ سفیدہ قلعی ہیاز اشق سبینج روغن لبسان جا وشیر به کب دو درهم تفتارافیون سرک یک دره، د میزه مایسی شبوط زمیره لبک مرک تهفت درم زمیره اشه و عقاب وكالووكرك وغراب وبازسريك تيمدرم وأنجاكه روغن ملسان يافنة نشود روغن آحربس اوكغنارو شيخ كلمنته كهضروري زسره شبوط و دگیرز بهر با زواید ندو اید که اب را زیانه اکتفال نمایند و از محبه بین تصریح یا فشه که زم ره حدادة اده و حجل در رفع نزول الما ا مصم أسبحة ويجدر بروكلك زبرة كرك زبر وكبك نسبره نزكوي زبره باغته زسره تلكور زبيره كعوش زبيرة تعلق</p>
+<p>بهره نوک زمره روباه زمبره خرگوش زمبره آمهوزمره ما می مریک خشک کرده میریک د و درم سکینج فرقنون بنجم شغلل س</p>
+<p>بيكينج رابم برمان مذحل كمنندوا دوية كوفته مخيته تجان تسبر شند وسنساف سازند ، فسن كه خاكيم تفاهم مرارات است حبب فطيح ا و منزول وانتشار تبجر به مجرمين نا مداررسديد ، وشجرب است ازد كا في وقاد بشريفي زهره بزكومبي دنطرف منى ختك كروه وه درمنه تتح حنظل نيم دره تجنيع و ودرم فردنيون نوت در بركيه كميه ورهم أب سداب يا آسبا ديان سنسيا ونه سازند وتتنسيا فناتبلا كهيبت نزول كرساسي نغليراست ويفعهل صاحت لعبيزة يودا ست ونسخذكه معمول صاحتفيكن ورآن د مندفرتك جيار التداست وقى برستور ؛ سست با فت وسرير فركم من الدين من ترول اويرب وب تغير است و میل و ساخن و طفیره و دمه را ناقع از ذکانی سورکوفی فلفل سیاه دا فلفال ناخن فیل سرکہ بنج ما ننه زعفران سها فسر بوست لبازیر موز اصلي مليداول</p>
+<p>Car huider</p>
+<p>سی در اینه ارقشه نیا ، دیکی میار استه</p>
+<p>بيرس بجامشه</p>
+<p>وماشد لبلدسها وسد ماشد دسند فركسا</p>
+<p>ورنكرت آبهني يمرا ويتله</p>
+<p>وقوى كمكن أ</p>
+<p>فدابست فل UTG</p>
+<p>طالق المتحاد السوما وابورا وستبير ممي أ</p>
+<p>نابتد كمستعل برامراص</p>
+<p>مانتو وبين أكرا لبند زكم 12:15 2 10/0</p>
+<p>۵ برآر د ترش بود دالاشهین و تحص بابت طبري ارتشينا</p>
+<p>بدائد ومحطى بمكراستهمال كرده ينو دورا بتمله ونزول ايش از وتحاسى اللبهميا: وسبب سرك جزوس فلفل نصره جزويم السحق كرد دنسق بخبر عنقن</p>
+<p>Agis</p>
+<p>ردار مومان روازا ندوم ارتجر المان</p>
+<p>داده فغك كرده إرديجروراب لأزاز تسقدداده فتكرك الفهروسلاق لم فسم أرجواله</p>
+<p>ول توبل مرموق مردار بدمبارسا زج سنایی اقلیمیاے فینسہ صیر شوطری سرطان نخری</p>
+<p>ق رعضران م</p>
+<p>توتبارك رسه بتيارنا بياروك فنحنه كمل كدحياتا</p>
+<p>مدرد فلاتل برمك تيم وره منك والن شل سه</p>
+<p>متها روم نوشا ورفنفل</p>
+<p>ببركيب دوديص</p>
+<p>تا ريخ وابتدا زندول را افع است در فعسل براحن بأكروند وكول التيجري نزول لا مفيدي د فيسل ضعف بعير خوا بدائد تحمل نافع نزول لماء</p>
+<p>يونى كمندر الورد بدياري بي مريوغن كفيد عيدار بالفروز، وودودن تجريد ودرستي كمشيدها</p>
+<p>المراجع فالمراجع المراجع والأواجع محما حرم</p>
+<p>ارتتاح كمل</p>
+<p>S. S. Jeres and</p>
+<p>10,00</p>
+<p>En Inpit Signa</p>
+<p>1.5. 2. 63</p>
+<p>باه دونهم وروز فرنغل دونيم عدد ما م</p>
+<p>بدر معین مردود و مفرقته که برقی از برای از برای از برای از داختان باز ده کل میدند. آثارا ول کیموکه تخ مرا و روه ا</p>
+<p>معرفي مسرس</p>
+<p>الا- والمدان أوزان كابتدك دود ادرسد درجار فحروز</p>
+<p>Ser Signer Brief ور الداقا مر المرجوب في فارس جماع مدوما</p>
+<p>&#36; 114 3303</p>
+<p>11202 11,00 بالاجران وكل تبلى و و كمر د واكه ملا براست ا ار د وال bud fill lain at I and a star in it</p>
+<p>المراجع ومراجع وروال prin diand By</p>
+<p>) فرقع شود لتحالمه )</p>
+<p>بته از علاج الاهرانض زمیره مزکدی وه در در</p>
+<p>Jefel In Oler</p>
+<p>فرفيون 121</p>
+<p>الامتيام ويواللار دريا وعمالات وتزول اميا زامتيه وا</p>
+<p>1:11,0</p>
+<p>با دردد م توننا در یک درم محموع را کومیل ۵ با and IS Cipe</p>
+<p>الم يحتذول از سرتسحر كها خدر در امتدار استعال كنها از برا ض آس متراد مطلقة يرود weilin</p>
+<p>Sugar Oslor O. المان وكيب سواد ول صابون راريزه ريز مكروه وركزه</p>
+<p>موز العطم جلداول يزول ألماء ان نسبد، كه كداخته شود مبدازآن نبله تهوته خوب محق بنو وه وران انداز مددارسيخ آمين فج دانندتا ربك سرمهر بداكند فه وداً دندقت جت مقدار كنجداندان كرفته كم بسائيده در حتيم كشند ويك روز درميان واده ميل أرندواز ترشى وبادى دغذا لاس حارا حتراز نايند ورديا خطار موا وآب احتياط وارند فسخم وتكير كرشج يبطي وكلاا الدخان مسيده درا بتداست تزول عجب لا تراست مكين بوادست مجد مدنت مديدا ترميك في دا مدسوخته كمخبار خاكم شرط خدر مجرى وديوند كونى ساخته و وسال درخيم كمشن فو عد مكر كه خاصيت عجيب درس يقليل اردارد ويهتيه معول عكيم فركا، العدخان ووالدا وشان مرداريد مدر ارقشيتا دليج كلس يوست لميازر دفلفل منك</p>
+<p>ورق نقره ببستور تبارساخته المحال نابند كالب ورق طلا وشك بصرى والسران عيني امنا فركرده مشود مجرب است و محسل از اختراعات حکیم علی جهت نزدل ب بامنافع است، دعور با تعاقیا اکریانی مازو سنبر تو ال س بهریک سه در مهسر به اقاقیا تلقطار محرق اسفيداج دوده شقف مس كران بركب كيدي درم سمبر دا شل خدا به اختر برروزد و اردجتي كشند مجرب است البيض از وكان ايرن واريد ووجزد مرجان سمجزو سرمساصفها الناجو العبزو فرانفل ينج حجز وكافور فيصدوري فديسة زعفران باريك بسا يزيد وكحل وزور في كمنه محص هراره الور بشخة شيخ الربين ورقانون براسي بزارزوا، الما مستوده تجيز بدر مروكا د جوالبان ورطرفناس المازيد وقربتي دة اجلمده مده بكرين معيده مردف تقران سريرد معده وزميرة لمحفات ترى وروغن كبا</p>
+<p>سر کمیا دو درم گرفته مهررا خوب ساختر ندو انتظال مدان تا بنا. مطبوع فتطور اور من يمن ترول المراوالي المري وتناور اون والمراوي والمراوي والمراج ومرم ومالج مرضوع منوب</p>
+<p>مدم موني شق ورم جلرا ورك عمد عمد و يكا و دع الما الما الما الما الما الما الما الم الم منون با كمناشقال الماج فيقدا سريفته مديمون وج وكران المان المان المانية المراجة والمراجي والمراجا المراجا مع وتمرده من تركى رتعبل بيدكر المتقال جربا والانتخور فالولعجش اياسي فيقراك</p>
+<p>حلنيعة بإدبان مبرجها رمساوي كدفته بتخشه باعسل فشقط مبته شهر ولازر فألاان جزونيز اعناف شائد مجورى كد مجارت يد الخ استعال آلديد من الدارية من الدين من الدين من المربي فيقرا با ديان صعقرفاته محابط ببطلتيب متاريع كمايية يتجزؤ توفيته سيتنبه لعبهاي سيتري والأوال أراريان أرادين والادافي العرمنو دوما متشنه وسبتيتها</p>
+<p>ومرر وزيقدر مرارق وقت مع تجور فد وريفتان المحد مراد الايان مستجول كه ورفقوميد، وماغ وورض تاران وترتي وزار والد و الد والد والد والد والد والد وال قانون گفته که این عبور مسمی بذلا مفرسدی استان افلا مدان در به از در بال د ماندان از این مدیر کال بلیا کال بلیا کر وارضلغل ترمدسفها بهوصيرف سرواس جهار منتقال ستسبله برع تناكه طهزنه وسربوا سرو وازديه متولا بموجدته بغنته باقرمنا يسعنيد دوحفيد وبعسل خالص متو مقد البواص ارتد فقى رغم مرام من ول الما روالما روال والدور مراد وعد راد وافتون مصرى والمعنى مرواصد</p>
+<p>لمجندوروفن المدمسة بم</p>
+<p>يمم الشد قرنغل الانتجى خدر وسرواصد في عدرود المتدينا ب شدائما المسين الطيري ولا الدرما لمدره مفدين كنها منفول الصغتاج ،</p>
+<p>فقوله المترول رامجرب است ورسمارع ذكر إ فت ا harisan 6 62</p>
+<p>شقصه میالات دانشت و ما نوف الدمارنم * شه . چنا به نزدل الما د بو د فر دو مذاطر خیل استمرخه د و س «به بنور ار و کا لار بان د بنیره سوشانونگ مسج مزوست در وسدت وتفخ بنبل سونده ورشيم متعدر الميان أرتبيون تحكما وميانس اليكر مروست رد ديد مس زطلها وعلم كمان را نزول الماءحا دين شد وخود علاج آن إستد خدا غارا والتبل غذا والتبنياب از شور بالج ومرغ المت والفتهمار سرعليه ياست برمان واستعلال اكتحال محلا يعلفه منو و</p>
+<p>An strange in the ين او راد يتولى مودكردوفي الدائع بركا وتدارك زول المار درايتدا إين تدسير موده شايك سيشيد العضا صاحب دا لاشكوس التي ي » از عارضا جنبا شده بودنس از جهد بعبد الفاق الاقات اقرا وأنقد ربصاريته دامنت كدتها بيته سبكراد جون أستعنها رسبه دين آفت ظابر الحديثة كم عديث برك مبنا لوختك ساخته إلنا عنف إتنباكو بطريق ستاف مدام من فوروم از واظبست اين بنا شدم الصها دربياض تستا دمر توحراست كرشفت وازعاجنة جثجر بعبارت رفته بود باستعال حسب بإرج قدرجار ماشه بمرا وست تصارتش كال الاغش أمست كدمروكه سالم بود والوجروة ن بصارت بالكل إطلكر د دداز وي والمر وزار زول المادخا في باشد الأتخا كم معد فاخرا الزول المار شرك بو دامتان بطبيك كرد ومدالفته اندكه بركاه ورزول بقدح حاجبت افتد شفسة تنقيد وماخ بالم معا متانا بند مجده يقدح بردا زندواكرا حياناً قدم تخروه باستنددا زآن بصارت جال زايد توان دادست كدم يحسبهماره واقع است مرين صق المبس ازمدت علاج سده موده بصاحب قدر بازرجوع كايتد بالطبة وسر تفتيح سده كلين است كمد بعد نضيح ما ودمسهول كروز وس اياس باستورصداع لمنمي شقيد فابيذد ودكيرا إرجات كبارشل الاي لوغاز إ داط ي جالينوس كددر فصل صداع وكرما فيته برسند وحسازك</p>
+<p>لوشد حتم كمندوم بالكوش وتوصيط مدوقاته مالندومحاجم نارى برساق نبتد و</p>
+<p>A 1.1.2 6 3 54 التى كبودى بتم أكرولودى بودعلاج منه يذيرو وأكريارض بالشدواين بالطفال منتيته افتد بالدكم سنتك خريقطون مرا ماريك ساكريده سبل يوه د رسینه کم ندوا داست آنهای اندوگلاب سب ماگرسیل سنگل ترفیر و برند و کم به ده جم کنشد بسیا رمفید بود وکذا دا دستک اضد بر محادة الأر الزمة، رطور بهته ورلافيه، شهرواز مسهول كرنيم وحسبه وليارج وسيستودد والعلمي شنبتهه ما بنهار وتقر المنقبة دوارغ وعطوسا مة متحشاكه فع فالمج وجران فرا افته على أرار ومراجين حار وخور الغار وروغهات كرم متل روعن إدام كلخ وبريد الجيرور وعن خار در سي حيكا تعد وا مرجوان شاويخ ودارفنال وتشبل وزبرا جرو بلياسماه ورجيج كتها واكريزار مخ صريفال كرم لوداد ويدور وغنها مصادده در افراجها شاروس بالمدوسة الدوسرى وطويا شيروت تم كشف وجطاتها والاغون في ورميني بزاج كم وسرو مرد ومود است وآخا ارزر تحدازه برسنته باستدينيا توبسب بتنايل يطوقومت وصلبية تجم بيران وجايدا تركر دجا رحمة خلكي متركا باستنهارز فت ميشو دوز لاستري يتجه و بطلان بصارت و فقدان آرزندول المادسفل تقدم خالات ورما فند بترطيب كوست درخاخير ورصداع جرى ويد مدسود وي وسيل</p>
+<p>المسرية كريزاره وواقتصا بالوتي فالمراحد</p>
+<p>10, as بندق ما برط فور الاكتيد زرقد جم المان والبسارى بدل كنها و تكل و بيكر زعفرات عدقدا ست وروغ الري في وبن الحلوق الم النفار و ترج المحال معاره من التعلي براوست سنبد برو و تشخر ، مدبوست المرترض وحثيم كنيدن ومدينة بران ما ومت ارون ومتلاحة طركول من عصرتي كرض با مساولان الثان سرمد وروم و وديرا فارمة و دور من الم اي كم وردم مردا اركر، وسائيده ورشيم شدالين مخارق سوعة واصدف ومدوق در روفن وسب ما مدد ورافور طلانا روز بخرا اسماد مد الم ار قد مدوان المن الرئيس مرمدام فالى مد ورم وقال جراع زين بازنبى و ودرم</p>
+<p>الدي و عفران سرك مك وروم منك كا فدر سرك و ودانك كوفته بخبته ويد سك ماق فر سك الالندو واستنال فاميكه ،</p>
+<p>يبوز الخطي خيل ليول alugar ) مرد قسم سب دومزاین که دخمرست دوستند با شد مجر سااز زکانی زیدا ایجرینا د ندوری دار فلفل زمیسل ایله زروشن عولی لنستد - طل - الم درقة بجم اطفال سرمه وحنا راسخق نابيد وبريسد غين طفل طلاكتند كالبفت ر وزور مدينة صابح كد مريد ونيال</p>
+<p>57,203 عدرالتراطيم وبرودر ما في حكى</p>
+<p>يعت بصررا بالخاصيت العناير وتناول شلواس</p>
+<p>برامت علاج افسا مرال جلاحد الفشرا برواجد</p>
+<p>يسيدانه والبينالحوص فاعى حدرون و Sun</p>
+<p>مر روز می روز شون</p>
+<p>وسل طلا والخبر "عنرا ست عمين</p>
+<p>مفراغ وكريه وبرون براغ معده داندا مد وترج وبرجا بت</p>
+<p>6 Jos jorkes</p>
+<p>19 808 20013</p>
+<p>ولأنكه طبع وإقبقن كأير</p>
+<p>مارا شلادهنا فكدخدا وتد سمعت مصدرا واحتد ما سيت كد جرزان م سرتل وكمطعام ممتحم شعدد وسف فقح سبك رمرور ... اقد جد جد جام واس کی</p>
+<p>ليوسي فتحد المسالي الم</p>
+<p>كمشقى محد دامت ومزجت تأجابن تيثيبت كدميركه وداح موا دوباغ وكرشيه وميرانجد</p>
+<p>واستحام وخواب مفرط حناراست وكذكب شراب فليط وكدر وكندنا وباردوا وروم وتحرز ترون المتدامة</p>
+<p>والحرز وازان الدرمه است النون اقسام منهجت دم in the will and solve and instant (no</p>
+<p>بر صحصف المسرا (مرود من الزبر و دم ورام مر الاست برو دم المل الم</p>
+<p>In con Sile server care la</p>
+<p>وفتان بدودت وركوبهت أكمر تجريجه زاده انطال حت تايد جزيد 4 Plan word &amp; gl</p>
+<p>وصعف وربعدارا بعدار تورون طعام ونواب وتخدر لاه مردوط فركر واسط فلاد تنافيت داوين برجر مغروبزرك</p>
+<p>والقدوموالات غليط ازاك مرتفع شنده باعمت ضعت بسركرود ورين وريشه مرضمها الده فرسستين الناكم سيطور والنا a ser for</p>
+<p>Cipe Jury r. Frie creers - Co Us s. A. C.</p>
+<p>le alange</p>
+<p>ر فرووس داراتها ورآب بوشا شده وساف مود و منا متد دا عل کرد. و برز وگوش</p>
+<p>ما تدور وفي إن والمستعين ورجي كاما ورج الدو يرم أنها ب المراون الده</p>
+<p>60 Sty</p>
+<p>بالتحرم تنديبها زالناس and the silver وسرمحوا فتقدكه وليج</p>
+<p>مالى وم متبرار ورد با مورد ور 6 1. 6252000</p>
+<p>ومواكن وكريا فتدو مصطكر وورج تخابذ اجد محراد المحقف والمرمد والمرار وتجرفان ومعيدوا تد ومرعدارت</p>
+<p>وسالق تقيه كاجذ والأج فمقل والايجل مخبر وكلقت أس</p>
+<p>ل جنسون و تو اذرار مراوست تا بندوا سنها وزار و ن مدين كندم الخ و بر صام</p>
+<p>+ die fring bin age</p>
+<p>٥ ما وى بودا جرمادى الآمن سوادية اوى تشب كر المنتج وسرخ وكره بالتدو فتلاني بادى ألغ</p>
+<p>Patrop ward Star Il</p>
+<p>بيتم لاغراد ودوركد وحود وماله</p>
+<p>354 B</p>
+<p>11 . 17.</p>
+<p>094, 691,10<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">2</a></sup> من اعط حلالول غرائمات مرض از دباد ذیر دلیبس اگر باعث بوست کنرت جاع و اسههال وتعب باشند تقدیم وسے نیز بر آن کواچی در دوا بعداً عتاسے مقابل جثيم معلوم شود والرسسيش عندخل عصبه بود برست رسبت برم ميت المورد درشيم خودنا بد وأكر موحب آن قلت ورقت روح المصرم باشد نظر بر دبدن استساب روشن قادرنشو دجیز بچه از مرکان بعید در ایام صحت وید مین اکنون آن جز از سافت ند کوره کما مینی ظرنیا پید و بنا عسر اببر علاج در ترشیب بدن کوشند بد ایجه درصداع میسی و در تشیخ یا بس و سبل یا بس وروزکو ستاحلوان دخوزاه مرغ وسبقيه نهيه بشمة وبإلك وكدو وشلخموآ ش جفورا ننا دوبآ ب انتيرين نيم گرهم مبلن التبوينيد</p>
+<p>بنيلو فيردر وغن كد وكبيسر بإلىندور وعن بإ دامع شيرين درمبني طحمو</p>
+<p>او بسرد بذلا و بعدا زطعا م خاص روند جذله الحد سوق منا ور د وروغن</p>
+<p>ونتيبرزنان ورينهم يكا نمدو البدن مسكدكا وبرسر تا ومست وسر فرم ون ورأب سنيرين وحنيم درانجا كنا دن مخت</p>
+<p>بنيرزنان سوده درحتي كشديدن وربن باب انريس تماه ولدرد وازجميع مستفرغات ورستهادا ومبداجتناب لازم إست وتركنكه ازلب</p>
+<p>ول طبائلير كمديك ماشه ووه درايغ ستدار وسا وحالولوى سفنت ماشدآ مبخته ورق طلا بجيده لإشرست وكيوثره وسحرف عنبربا صنا فهتمه ولنجيئك وشرسبته نبوسنت يوسعبون تبوب بإخميرة مروا رمذحورند واكتحال متح مونتك بران بروعن با داهم يجن ازمجربات است وغذا مقوى دباغ خورند ضعصك فصهرا ثرتكدير بطويت فيتصبيه وحلب بيزنان كدورت سبينية نست كهمر تعني ينبرح</p>
+<p>سا دبتيد ونظرا وبطرف آسان نسبت بديدن سوست زبين صاف مروستن بودوعلا تميت كمدرطلرارير أتتحد يتحر</p>
+<p>عننت كهسنب يحسوسات دروب سنطيع نشود وبا وحودتان آثار نزول الماروا نتشار بهيج نبود وسركا وتنقيله سودا منوره شو علرج أكريلامات غابهمو دادن سربور استفرائع سوداكنند باستوريجه ورماليخوليا اسودا وى نكوركشته وتطيف تدسرنا بيد وازبولدان أسوط</p>
+<p>وانجه بهرا بتدا رزدل الماءمغمد استأحب حاجت نعل آرند وآخاكه رطوست فضلي ياا فراط جاع باعث تكدر رطوست س دعلاج آ نها از صحاول صنعت بصروآ تحداز بیوست با شد استنباط نمایند فی عله ۵ صنعت بصرکه لسبب صنعت حرارت غزیزی واقع شودواين مخصوص بربيران است علاج فيريني دميكن براس حفظ بابقى تنغيله دماغ نا بندمدائخ در تسمرا ول راسه احراج ما والطوبي</p>
+<p>فكورشده وبعدازان مقومات دماغ وكحل فسي مقوى تصرتك كحل الجوامريكا ومراد</p>
+<p>600 10,00 يرعر تونيا وسفت روزورة ب ا ديان ترنا بذليس ختك منوده سائيده التحال كنيد بصررا تيزكردا بد وحفظ صحت حشم خابر و يحتر كاريجي جثهم دادر بكتاعت سرود يتجرط روشن ساندد مجرب صاحب خلاصه بيج كثابي درآب ليمون مسايند ودريتي شند وتطبير كضعف تصررا مة ازكتاب من كوما لجوما من دودرم قند بغبيد برايرًا ن كوفته بنجيته مرشب وقت خواب تهن قدرخور ده ما مشند وسركه برين دايت شد وبرگز در علت کورنی در سری متبلانشود مجرب است وسمی است مبغوت با دیان و سیکر غنیه کل اسمین شدی یری برابرآن آمیخته که لی منوده در شیم کنیده اِ شدنافع ضعت تصبراست و منگر که مطافط خطر سن ورای خصی مبسركه ميه ورمن ورطوم بنه مود ماضح توتيا باسمرمه سفت نوست بآب مزرخوش نزكر و ه ختك منوده اكمتحال نابزيد و ملخط ازساص قبله كل از سفید باسنسها بنا لفس آمیخته و قت خواب در شیم کنند با سے ضعف تصرر طوبی و نزول المار معنیا است - و سیکر از با صل مذکور زر وجوب ورشیره با داین حل کرد مدور شبه که شند و سبکته حبت د مبند مرب از دکانی کر ، بلدی در نبهو کا غذی منا و مبلدان تاكدىميوختك شودىس مدى رابراً كوروه سائيده وريني كمشند وتشكير التحال معنسن نفع سكند ينيم لا وحفظ قوت آن مص تايتا، رتي لو منجر المحال عملا كدمها يدر دالملاب نافع است سركا ه رطوست رقبته مع حرارت وحكه با شد.</p>
+<p>منعف ليعر طريفل داياج كه درجنعت بصر تعل ينود در فصل صداع وكر إذت الحمير لو لو حى - كمف دعن با صره دامعنيد است در فعسل سب ازمشت برو ورجا كيبنوسى كدبغايت مقدى وحا فظريتم وقاطح ومعدوقائع برياض وحكه وجرب مزمن وتحلل اوراه است ازعجالة أتم وقا درى مىرفلغل دارفلفل شادرنج منعدول متناطيس سوخته معنول بركيه نصعت جزءترتيا مسكراني ساذج سندى مس سونعته بركيه كمجزد</p>
+<p>ا ينا از وشبسيري انزروت كعت دريا بركب رمي جزواب كستاخته باسه الارين نبج مرتبه بيروز و در سرمرتب در آفتاب گذارند و مرو وخرار بالتك ازكتاب فكورباي زخار بالنك الدوخر وومجوف كنب وتوتيارا دران بركرده در تعيركرفته وزمور كمذار ندكه خسير خيتر شوو نعبدا زآن توتيا سرآ رند مصلا يدميني منوده إستهلل آرند وأكرتوتها را مدرآ ساكد وتا زه بسا سارست برخوام لبو درد نيزتو خارا يغير بخبتن ددآب كدواخيارتا زدخوب سايتبده بكاربزندتهين شفعتنا دار ووأكرنونتيا داجند هرنته كرم منووه ددكلاب سروكرده مسلايشة</p>
+<p>استعل نابند ورسكين يحرار ينجتم وتقويت آن نف عظيمه داروي مهورب ومجرب بجبت تقويت خثيم وازا المضعف بصراست ازقا درى المارشيري وترش مينى</p>
+<p>بر قد و ر کال کے بہرودنقاشین سن ميغوش كجيرندوبالتم وشحم اوتجو نبا وتفبنيه مدوآب سافى تسبتا تركد ودرمك صد درمة مبعسل سيصف يتجاه درم بياميزند ودر تركي شكين با نقرد برأتش نرمه بنيند و مغوه بددارند تا تقوام رسمد ورطرف نقره بارتكرينه دارند ومحند المحاجب استعمال نايند واه فقد نوده الجلاب. برو و كدور خط معت جتم انريس تا هردارد در خلاصد بستانية آب المرشيرين وأب الم رترش سركيه وعليماره در آفناب كذارا ومنظر ونه سيجتضنة ازكر ووغبا رمحنونا كالدازاهل سريران تا أخرآب وواسراء ازتفل إكريهي كنسه بعدا زآن تحتج منوده ورميامه رطل ازأن صهر فلفل</p>
+<p>ووار فلفل نوتها وراز سركداه كبه ورم كوفته بخبته ورظرف جيتي إأكمينه بدارند واستخال منوده باستقد كمعجبيب الانتراست ، برو ومصمرهم كضعف نصرحارا أفع انطعب الأكبر عجيزة توتيام والدكي وابدك ما ندده ورآب موره يرورند ودرسا يختك موده وسيحد ارصلا ببكنيد ولتجرير ينجته استعال غايندو ليصف اطهاجته بالس وتحير بحراه توتيا بروروه داخل سصنا بندحينا يخد تسخد دسجرة تن درسل جهر فركورست مروو لورسى - قوت اصره بفيزا بدومحا فطت يتم نايدتو تا مرقت الليميا- القره از سركيونج در مستبل ساذج</p>
+<p>بهندى زعفران ازبرك كيه دردم مرداريذا مفته دوورم كالذردود أنك متك كيه دانك صلابه رده وسنتعال فايد بر و و براسه مفظ وتقویت بصر صفت آن بوست سفینه مدیر مهار و ره صفت کی سه درم زعفران د ونست درم کافور یکی دانگ</p>
+<p>حال نا بنداز علاج الامراض - بر و و - انتظار د حکیم علی تقویت مصر سیکتد در فصل نزول الما، گذشت ، تجدا مرسه معد تاليف حكيم محد رضاخال عميم طوى خان ساحب معلى بتينى فيروز دنينا يورى شاريخ عديني سنسول مرقنية منادى سفيدار جلهى شسته فتاريش يك درم مردررية اسفته ورورم بسد مرق خسول طباشير سفيد ومنهه فترعى اقا فياحضمض كمى ازسرايه كيفيم درم انزروت مدير دودرهم ونيم بيست بلياي زروسد درهم كافور فيصورى كيد دانك سريد اصفها فى آب غور ه درد د دهشقال بيستنو بمقرر عل سا زند حسب كنوا في مدداخ وجرج اعضا وسرويدن واستقى ازاخلاط فاسداست وجرب فالج وتقوه وداد انتعاب والان وسركاه يب ورجهاوماكي درج فيقدا ضم كرده غر رنديور مصراخزا بدوست نرول كناد منقول ازخط استاد وخفور صبرزرد منغرا دام يوست الميدوزر ومركيه كه درم وفته بخبته حبها سا ذندة حسب الوكو ألى م مفيدد وسرو فرج صفرا وحمي فضالها مدد وعن ويرك دا دانتعاب وروستها بی حتیم سیار شف چنا بخد و وست آزموده دیوت نزول الما د نیز سود منایست صبز عوطری سقر پنایست متروی شخیر غل عصاره وفسنتين صطلى مركب كبه نيم دانك تقل كمه دانك كتيرا نجم دانك نيجلها يستسرب است ودرجرج ا رقات شخاكه تعبسه رسين العطم عطد اول</p>
+<p>متدمشا ليسر وتغوست بصرودا فع بياص است زرد</p>
+<p>ل حکیمتذیف غان صاحب سجبت اکتربهاری حثیمہ متغبيل فلفل كروبوست ببيله باب برنك سنك بعباري وسل ويسوس تمك متك موتهدا زميرك كي درم مثل سرمديسا يند ومعدازات إشيره برك نعى وشهر بزرسها و وشيره كبرتوه خميركنند ديك شب لكالهار مدوم مج كولى مقدا رهيد سد ند ودرسا بدختك ساخته بكا ريرند دوال بأب كالبخى وبراست بماص كمنه باشيره كمرتوده وتجهبت كل حتى تو مابنير عورت وجهت بسيار بهات وكير باستير بتربيا ه وسا دیان سائید و در شیم کشند حسب بنار فی - تاخ صعف بصراز معمولی مفز تخربندق بناری و داب ایمو کرل ده وارتد وسيح بعاب دمين سائيده ورحيته كشند حسبيه ويجر ازكتاب وكورعفران سرمه صندل سفناروا ريبني استنه</p>
+<p>رفلفل سا فدج ارمناك برابركر فته باركا فيد ومسط زندو ورآب سروسا بيده ورشيم كمشدد ف ۵ نویست ملسله نافع منسف مصرازکتاب مسلور مغز تخر بربار زر د دوازده فلفل دراز بنجرد دقاغل سیاه که عد د درس</p>
+<p>تود بستدارند و ورا ب ما بده ورخ م الند العنا المعن با</p>
+<p>أطيازه كبرل كنها يجد يحدسكان</p>
+<p>تخريب برك سدا تتدفعنا كروست وك عدد ورشيره ببودهاس كه</p>
+<p>يج أسبا سيده ورشيركشند حسب السب بصارت مغزوا ندميله ولمبله فلفل دراز دارطيني ألمه سنك تعدى ا اوی کو فته بخته سب ساخته آب سرو در شبی کنیدا زهیر با ته اکبری وسعمولی و و ونتخه صب که دستد رامض یو و در فصل بهان گ ن حبت روستنانی حیثها زمیاض استا د مرحوه فلفل کرد موتهدر خبیل تر بهیا ، مک سنگ مسلک معبری میر کمیا یک در مرکزته ارجه يترانووه ويشيركومسينا يتشيته مفدار تخودهوب سندند ودرسا يدخنك كروه كم حساكم ساسيته سائيده درشي كشند العثال جهت</p>
+<p>غنا وهوقنبا ر واكثرا صراص عني غيريد محرمها وزيقاني برا و دارسرب د وجفر وقلفل دراز كمه هجر و مررور اخوب ص</p>
+<p>فلمل درا زازين كم ( ندازندنان تر ويے اذبيت با شد مده منت جم سب في نصح ابن است دور برا ض والد مفقور وباكريك واطرفطعه قطعه فابيد وبابك داح فلفل سماه كهرل سازندوه يدان كهرل كنهاركه أنبايه مركر ودارسيل ورشته كمتسارق وبالدونتراق وسلاق واكترامرانس منهم دامفيداست - الصمكاكيم على دررسالة حربات خودم توبيها. كدايين دار ودر حميج امراض م نافع است ومجرب الادرسيل ونزول أب كتر مرمنتده ودرا وايل رمدنير جايز سيت يوست الميكرمن دربا سيتميرك وشيرشيركه دربا مان شده مصا بدوزاك سفيد وكان بنبدى كدجها رجز وتوتياسه بنبدى سينبو بغاستانا زك بسابيد وكإب شابا فهاسا زند ووقط است که بسارت رزمته را مجال ارد وجا لدو میجاله واستدا دنترول را سود و بدا زمجر بابت آسستا د مرحوه تكبرند لادر یک عدد میتکری</p>
+<p>199 بقد ر دونو دافيون مقدار كي توديموس كاغدى موعد داول بهلانو درانسوز، تا دودان ناندوا تحتت شودمين سرسه دوارا درشكم ب لیمواندک، اندک، انداخته از دسته آنان نسا سند تا آب سر دولیمو صرف شود بس در طرف جنبی با رند وقت خا</p>
+<p>فأساليموسا ميده ورشيم كمندر ومنجولة شيم مست كروانوا آب لبسباريرا بدد كدانواع منسعت بصر وريد وسترجى شبتهم ودسعه ما سو ودار و وبياض وظفره دا د وركزيد از دكاني شكر سفيد شو دبخلمي</p>
+<p>-199 سراك جار ورم ونقل ميل مرك ودعد وجبت كنت ك ورم متك كمط شد برك نيم برك بكاين سرك با ودام فغداد عمس سكار كر قبية از کمس بسبی دودر م در کلاب تیب نیده سا در منا در اعبر اکوفته بخته در بتهایی برخی د دسته مان مدرمها بیزد وسبت را در فارت آنهای برخی ر الشود بها کلان بن دام موست وتنم جالکر داندک ان که داخل نایند. ومبل امین بریم زنر، تاکشه نامود و سد شخه دوا تا سه و تنجر که ارتبکی بسرم بنهار دا ناخ در خدس باص گذشت و و است کان خدمت بد فاغل دراز کا شه سرسد بوست بلید زرد و برداد مدور ما شد تبلا ب اگر با شکه</p>
+<p>رمور اعطم حلداول د الاباب صلایه کرده محل سازند و در شیم کشندا زعلاج الغربا کو بیضه مهند کل درخت نسیب ختک کرده درسایه وسرا مرّان شور زنهمی بالموده وقت خواب وريتيم تشذر بسبل ظفروتهم اخ صبت الميصما المض صعف تعبه وازا دوييعتد لداست تجيرند حور دوعد المرابيل زروسى عد دسر و ورانبوز تربعد فلفل سما ويك شقال أسيفته بسا يندو استسعال تا يتدمنعول ازموير وقانون و</p>
+<p>الهضم منه يكه إلخاصيت نافع است آب ومارسينوش وبطرف نقيره بحوشتا مندتا برنصدف رسداسيدي سهدينا لص نجرجه</p>
+<p>وحرآ فناسة تا دروا ه بدارند دجده قدر سصفلفل وصبر آمينه ندسر جنيد كهنه شود مهتهرا شد واگرهها شير ولاجور دمنع</p>
+<p>حف بمركدان ورح باصره باشراجه يتنقيه وماغ ازطبي فواكد وسب بمفشهمول است ا</p>
+<p>[مستنق الرال حبب انتلاق دائي جبتهم وامراض بإرده مزمنه وتقويت بصريجا ببت مجرب است ازعجاله ناضح ونخفه زيخبيل قرنغل اميران فلفل دار فلفل توتياسه كرماني مفسول سلن عربي حله برا بركوفته بخيته استحال نايند + فر مرو مر - كرنسعت بصررا أفع بودد فوسل</p>
+<p>دمعه وكربافت روستشركا في ناخ ازباسه صعف بصرونعتا وه وسبل وجرب وطفيره وياض مزم باص عمصم شريف خان</p>
+<p>شا ويج مغسول مخاس حمرق افليميا وفصنه لمح مبندى بوره ارمنى ازمر كم جهار درج فلفل سياه فلفل سفنيد إليج از سركم المه درم دا فلفل صهب الطيب تونفل از برك حبار درم ونيم زينجد بل وشحره نيل از بركيها دو درم زعفران نوسًا در از سركيه كمب در مرخوسا سلايد اخا ينارشل غبار والتحال نابيند سمهر صهر برايس تينري بصروحا له ويهوله وحبيج امراض حثيما زمجرات والدمرحوم سرسهك دام مريتينبي ربيع</p>
+<p>ورآب باديان سنركيه آثار يجندنها بنارجون ممة آب جذب شودصبع وشاه وجيبته كشند سعر مهركه براسي صنر مف بصبركه اذرطومين بما شيسود</p>
+<p>منقول نطلاسة نسخة أن بان كمل مقوى است كدوف لزول الماركد شت 4 سقمو فسيسطأ طمهة نافع عنهجا رت معقوى دماغ أطه درشير بحوينها نرزكه نتيه حذب متو دليس نتشك بمنعدده سفوف سازنا ودنبات براير</p>
+<p>آميخة بهرروزيك تولدتنا ولكنند منقول زمفتاح وسقوف إويات كدور مفردات ابن فضل فركور شديم بستور يعذبد ا ا من الم ) ... موز صنعت بصر الحرسة واغ الع بخارات از دماغ كل مندى إذ أكر شكر سويد سهايد وركا اليد آل آب ترمنود ه صباح بجوشا نزدبرگا دآب سوی محصد با ندحیا فنه منووه شکرآمینی توا ا مشربت منوده نگا بدا دند شریبته تا بها رتولدا زطال متصبها فنسف حيلا حببت فنهدت وجررطوني بغاميته الجرب داز ستسابات مدارا منا برشرو مبغا كدست وحميت نزول أب وحنا لاست</p>
+<p>توتياب كراحي مغسول مسبت وردهم بم ب مزر يخوش از 6 كشب ديوشينه دمات كرغته باستهار سيسته كذار با له ختابه سود تحسيل فليقل المفرل مهركداهم دودرهما ميران دودرهم فرمننا درزعضران جضص كتيراصين عربي اشت مس سرخته زلكارا تليهيا سيضعنهما سركيب نيم درهر تإسبا ديان bille and low la</p>
+<p>بأزه مائيده منها فتدساخته استنتال كابنا تعسي</p>
+<p>سفيد صمن عربي ازمرك نسدور مرتعفدان كب ورم حجله ينج وارد است كومنته سجته كب إ ديان</p>
+<p>یت که ورفعسل جرب ملک مذکورا ست و تفظ عجری رصفت آن تیز خلوشد ولیکن ورطب لاکر</p>
+<p>معمد - حميم - حميت اركوبي تسليم ودند</p>
+<p>نوشا ورجم ورمه تنظرورا مره وباقى التجرا كاستنور فتستع توتنا مصفسول فب مثقال منتك قيراطي عنبرو ودائل جينه حذ ورع حضص را درآس الم اندرد درو به داموس لمن بدان مشينيد وزمن مارزه مستعظم المديم ولي معمر في - تاخ إكثر المراص عن خوا و ورافيقات و علوا بناخوا وورا قين إينها يعصوس وقليك الغذاس موجود أند وصاحدت مفتاح ابن سنيات وأماض فلفده مرسيل وومعد فاستبته الأعمر ودافا فالمنعبة على إسمين سرسيت كالوتياسة لاروكى وعجرا شور وقلمى مفر تخرم سرس ممدسا وى كدفت ازمار به ما فت كذرانيد ودر سمك سواق باست يد نيم ون ما كب مهضد على كرد ومتسوا تما ساخته تكامدا رفد del de terlin د آب مشبخ پر سیسکے کرسا بندہ نشود سا مُبارہ باسل جسد ورشیم کشند واگر درشتم کل ایر وہ با شد اموسے مزہ ریختہ باشد آب سن سائبد ہے،</p>
+<p>اندخواب برخا ستديمته اليصحا مثعه حبت غثا وه وطفيره واكثرا مراض حثيم نافع فلفل دارفلفل قرنعل توتياسه اجيني مركى متك صنص مهادي مركبه كمه جز وسنك معهري سرمة عند سرمة ساه مركبه بنج جزوكوفته تجتيد سدر وز رراب تعيون بسا ومشيات سازد ست بل ف جبت ظلمت وغيره امراض مول است واز بهكوان كل شميرى منقول نيارتهو تهدسه ماشكف دريا اصل اسوس مهرئه سفيداز المتغشر مغر المبلة فلغل سفيد ماميران حيني توتياسه لارو بن يوست بليله سركيب ش اشهطاكسو ووضطخيسة كمايتك يقبر</p>
+<p>سريك يك تواريا ما عنور ولأب إران سنا فها سازند ويك تسخد سنا ف كصعف مصررا مجرب ورفعال طفر وكذشت ا عنها و برونسون اعبررا افع است ازمعهوای وفعمل ریدکذیت عرق مشار محک به مدناخ صنعت بصراست و فعمل مدکذشت يحصها به م آ بليدازيا سيصنعت اعبروسوزيش شيم وابتدا، نزول ورفتن آب از يتم محرب وآزمو د ماست و درايتدا، ر ما تعلل نا پرکر د وطریق ساختن اوآنست که گبیزند آمله ازه د در با ون شکین با جومبن بجویند وآب آن دا در بارچه بنینا رند و درآنش ملا یم بنرند وازجوب بنيب حركت دمنيدتا بفوا مرعسل غليظ أيد بعدازان درخط ضاعيني بإجسارتكا بدارند وغنا يحاجبت قدرسه ازآن استعال مسل ... مقودی عین نافع امراص شیجه و روشتی شیجه افنرا به ومعه ول است فلفل شا نز ده عدُ دانطفل شمت عد مفتر بین نیجا ه عد دگل کنجانشا بإركب سائيده لكاربر ندمنقول زمفتاح ويقابئ البصكما متنه دافع ضعف يصرجرك ننفع مغزسمندر يهيل حيارعد دفلغل سفيد يتبت عددكات سعيد برابر سر دوسهاً، تصبري برابر سرسيخق من منوده تا د ومفته اكتخال تما يزيد وأكروررس برگ سرس معلاية نمايند توي ال اردد ا بهت الحث بالمسيضعف بعمارة وباص علين مغر تجرسرس كمدرد دم برأيد سنك بسرى ماميران الليميا ونقرد شور وتلمي</p>
+<p>كل ياسين كهُ شكفته نباشد وغنجه بود مرواحد دوما شهر سها نوله مار يك سائريد ه لكار برنديد محسل از اكما ل محصر بربت با من تقويت تصرا محادوا علار سياب اسرب صبر نبات سفيد تونيا حلمه ساوى كا فور منك قارب سريه ينلكل احزامه غول زز هروبضر إ فيضما مته كه خصك كثيرا تنفع است برا ده نظيره مروار يصبر نابت سفيد كا فورتم نيل بالسوي سرمشكر ر ب زبد و قت سحق داخل کند. - محصل برای اکثر با ربیا ب ختیم دور خاصف دم روم ه و جمرت مربا عن وظفره و سبل وجرم برگ پوست الما زر و پوست مبیله آمله سر واحد مقدر نیم رطل گرفته د ر دورطل آب شیرین اینسا ته ر در ترکذند داً ب سا ت گرفته جست مقدر نیم با د</p>
+<p>۵۰ صد ونسست بازگذاند کرده در آب ند کورسرد نا نید که نفار د و و دام ماندا ز آن جست مسار ساز ند و ورج سب نیب ام</p>
+<p>سعند كرفتدازة ن مسارا بريك بسايندك رنك تنوره مسياه كرد و ورجيم كمل منوده استنداز معمولى ، ال الوسم مستر الواقع صعف بعدار الماب فركور سل بعرى بقدرتيم فلوس ريزه ويزه كرده ورسهاد وأب ليمو تركنند ودرخاف للى نها وهكل حكمت بموره بباحك دشتى أنش دينبد وبرآ وروه سائيد ه درستيم كشند تحتل كه عكيم كمل خان صاحب براست نوا مي الدو تنارانوده بودندحبت نقويت بصرمجرب است وبقايا سے رمدو رمعہ لانیزنا فع صدت سوّحتہ جار ماشہ توتیا رکرما فی مغسول مست تبات سفيا يشمش ماشه كوفنة جزيته سرسها زند كمحط ازآبيف عكيمة شريف خان صاحب حبت تقويت بصروندب رطرابت ويقالي تخرل ستاسترئه العهمها بى دوتوله مردا . بدسا ئرا.. دستاك تصرى مراكب شمنا شه سيد كي شقال شا در تج عد ستى ط موده دركلاب خوب حل ساخته بكاربرند العضما مولقة عجبهم موصوف بهرن فيتى حسبت كنسته كمه ازستي تكريسة آيدكيه توارس مدوقول مردار بيني توارينسيا عتابا فتانيم توارا وديرجد جدا سا مريده دجدانيات مبردا فخلوط مووه ورة بيها ران</p>
+<p>مد مسا بنا و برستور معبل رز براستانظوست مصرون باسبرو بتها باست رد ومسبل و دمعه اخ م است ا</p>
+<p>موراعظم صلداول</p>
+<p>كةثابيهان بإدمنتاه خود أستعال سيفرمو دمربنده سم ساخته بو دمنا فع لسد بإرمشا بده منوده كافور بكدانك زيعفران مترك</p>
+<p>منقال مردار مذا سفته و مرسقال تغلبها م وربی اقلیمیا م صفنی سرو احد سفستر بشقال ماقضيتا زمهي توتيا س</p>
+<p>باذج بندى بركم ت شتقال سرمداصفا بی دوارد د متقال با بن طریق بسا زند که سرسه و مروار بد دسرمد و اقلیمیا د مارتشین بر کب راعلیم</p>
+<p>ساق آب الران صلايدكن دودواناس وريجر يزارك مشل عنادكرده الم بم الميخن درطرف أكميند دما مارند محل معمول ومجرب عكيم ينروف خان صاحب حبهت روشى يشم ورفع غباريني وسند ويقاداس رمد وتقويت تعبروسلاق جست بال غهانى يك دام اميران عيني مرزج سفيدداند وتبعذيه از سركب كب المته سسنك تصبري ينج الشهكلاب لا وآأد كلي خام للمتنها ول جبت را درکرچهٔ آبتنی گداخته از گل حبیبلی کنشنداز بارحد با فته گمذ را نه اگر چنرسه یهاند با زمّان را کمشند تا به مدکنه ته نود زیج گلاب نزمنوده دوروز تمکا بدارندیس د دینتل غباریسایند ودرست ۱ ندینته کهرل کنید و وقت حاجیت گلاب با قنی ماند ۵ را نیز داخل تا ويرجيد يمكلاب خواميندكر وكبرل جواميند ساخت خوب خوابد شد ويداند زكركل جنبيلى كداز بالي كمشتن مذكوراست سواس كلم ينبلي خام كرآن درادوم داغل بيشود م بد محل متفوى متعل درضعت بصرار حكيم علوى خان ترتجام مد براوتيا مد برسرمه مد بركيب توله یاسی خضی و زمینی محتدق خسول کمد سفت ۱ شه ۱ بریشیم محرق شا دخط مغسول کمد شنسته ما میران حینی سه ما شه ورق طلا</p>
+<p>دوا شد سرخ البوز سرط دراج مكديك الشد مشك نيم التدسي لمبيخ منوده ليكار برند ،</p>
+<p>مکل بابت را حبر سے سستکی جمبت تقویر نا نصر وسبل وزرول و دیچر امراض خیم از با دِس حکیمہ واصل خان اتوله سمندر ميدن داربلدا ميران حبني سركي سنستن طبشه سون كمهى مردار مدمرحان مشك كالفرر بهيم مينى نيله تهوتهه نوتيي مادار بر کم سدا شد جا کسوشیرا ده شیر ارجینوری مرک کم تولد جاکسورا در سرمین کا زمتر</p>
+<p>متكر شنعيه عاتى بوستشته مربقي سم</p>
+<p>جوش دا ده و قليكه نيم غيته شو ديرآ در ده خشك كنه دومها دويه را عليها د مليحاره كليحاره كوفته بخيته در كهرل الداخته سن</p>
+<p>از صبح ما منا م معداز جبل إس برآ وروه جبل روز نگا به استه استهال نما بند ؛ محل بابت واسع خان كدازميان شاه عابردر وكنيس با ويتان رسميده كفت كه درتهام عمر شنن بار درخيم كشيده بودم تاجال كه عمر بز</p>
+<p>ومسمده است محتاج عديك أيتم وتعكير شراعين خان مص نوك زر مده بهم يك مرتبه ساخته بور نغ ب نیا فترصید قسم اول دودا هر ساک جولانی در داه قرنفل دو داه فلفل گردههار دا هر سبک مزیب سبنر ا برزا آرسته که بصری در دا هر سبک که کوار</p>
+<p>د ما میران بهم دارم قرنفل دفنفل را علیحده علیحده در آب تبسیار با را سا نبیده در بها احینی حدا حداقگا ما</p>
+<p>در مالذُامِنِي باكَشْ تيزَّكداخته درأً بقر فضل مفسة بارسه دكنها. ويهبن مستور دراً سافلفل مفت بارسر دكنه ند بازگراخته</p>
+<p>لهبكها وسرد فنبذ مفت مرتبه بازتكذار ندوبا ومستتدانهني دربان ببالذاتيني حل كنسانا كاحسار ندكورخا</p>
+<p>ستركرد وبعبدا زآن</p>
+<p>سا تریده داخل نا بزازگرخوا به زکر سرمیه سیا ه شود برگر نیم و ساک چولانی که ند کوراست با د و دا حفل گر د منجله جها ر دا ح د روقت</p>
+<p>وافل نما يندوآن خاكته را با دوروز ريسناك صلامة ساز، كرسر مد شود ليس برحة بينركر ده منبع وستاهم در ختيجه سيكشد،</p>
+<p>غبا كمشدد ودر مواسط سرام سرتيسها مكبشند ولححل مسا الركر فمسوب سيجفيرت اميرالموسنين على علاك سلاهكال ا صفهانی د و درم ترتیات کرانی ملح ا ندرانی سریک مکیف ره امیران جنی رفع شقال کا فوریک جو طریق ساختن این است که بینج عد د کمیارزر درما خسته دورکرده بحو بند و باب شیرین یا و آثار بحو شا نزد تا رفع جاند عها ف کرده در چان آ</p>
+<p>متعف للهم ی کی تولیه مردار بد و د تولیها سیران شعش اشه مرحان کی تولیوسه اشته ورق طلاحیار از شه عیرا رطلاح بد (ارلیک اختر بايه كهرل كغند وناحيار روز ديگر تكلاب كهرل نايتا در وزيهم ا ورانق نيز سفيزايند و تكلاب مبايند و دخاف تركمينه يا</p>
+<p>طلائى بدارند ومبل درسيت كشند وايدكه كهرل ساق المتد إحفاق واين تركيب سندى است + جبت حدت بصرور طوسبت فيتم محرب ازبيا خس أستا دمرجوهم زعفران فلفل كردا فيون ليست للبلد زر دمرتكي بورة ارم ر) التدريخ زرد بك نهم الندا قليميا الاي جاردرم الصما منه برك</p>
+<p>اجهار درمه سنيا من المثا الزروت بتركيك فصرطومت مافع سهرم اصعفا فني حيارتوله مروارية ناسفته ما سيران حيني بإرون تونيا كف ورياسك تصري لسد سوخته متنا وينج معنه فمتر المته الحك بجبت غبار يتيم مجرب حكيمه ذكاد المدخان شوره كمد درم كردهبت درمهان ظرف بهول جبل إس كهرل</p>
+<p>نابيد ودمت كم تندو تحل فلفل بأسب ومند نيراز معروات حكيم موصوف اسبت ودرسب كور مي كدست ابصركهازسوا مزارج باردورطب باشتد طفيد فلفل يك درمردا رحبني نصف درم زردحوب ربع درم نانخوا الخ لتنهدا بن نسخه را دا در الطاکی مرتذ کرهٔ خو دیسها ستوده و حکیم ذکارا دمد خان سے نول مذکر کمترین در میں خ</p>
+<p>ورم بجد بحق مليتج ورشيتهم نی با بریم المجزاد صافت عبل آ ورده نها میته مؤتر یا فته است محمل مقوی عجرب بیاسے سحد ید بصراز خدکا نی شّب بیا نی بت وينج حزوستك بصرى مغسول سدجزو توتيا بيفران دا رعينى بردا حدثك حزد كوفته تجرير يبخبته استعال نانيد وغسل نكلصبح این است که در کهرل انداخته تاب خوب مسایند د آلیے که بالاسے اوبا شد متبیلاز ند و دیگه بار بسیایند و معبن دستوریها ر مرتبه تبدیل آت د</p>
+<p>يفقى نمازي الدين خان سهرينياري كه احضرلا نسخه الن تطبر لقي شحفه فرستا ده يد دند س باه یک کیک تولد گرفته در بید گرده بزغلولد مبت در آبخشت بالاس نسوزند جون دو دموقوت شو و مرد و دی مدکور ۵ در گلاب خالص سر نها پیند معبده مایه ان صبغی زعفران در دو ما شه منتک خالص دوسین افزوده سمه را درعرق با دیان سبزسخی ملیغ بموده ختک کروه بالمایند محسل ما زرو - تقویت بصر اید مدمدرا با زدار دو حکومتن را سود دار دارکتا بد مذکور شادیخ عدسی سا فیج شدی سک دوررم دار فلفل دم الاخوين مركبه نيم دَم روي سوختها زواز سركيه يك درم قا دايتك سرك داشك كافرر يك طسور عكوفته مجنية بدان محل كد صحت حتيم رانكا بدار دازعلاج الاهراض و قادري توتياً ده درهمت يا ف ، يتما سه درم صبر تقوطري صفعن</p>
+<p>رهركافور واستح كوفته جيته بالسردد إآب ساق بروروه ورسا بدختك كننا ومنى شام رتبتم تسند - الجيسا</p>
+<p>م ونشفت رطوست وتلوسیته نفار سوه دار دستها ف این بزرالور د سرکیه دور تی سرسهٔ و مسلها ای کلو کم ب بار مخوره اليحوريك درم كالوردا بيطح ييستورم تهب سا زند ودوفسته كحل كدد مند ولللمت را ناخ جد ودرخصل سياض كذشت ويك تنو</p>
+<p>ورزز ول الما، وكاجل كم تقويت وجدكمندو فصر في سبل وكرا فت + المجتوا تتهمر تصهريا غربت وبردة يتركر ووندازكتا مبالنا فيجتمع وقا دري سرمته اصفعها بن ارقتيه شاينج درهما قليمها رطلا وواز ده در</p>
+<p>تدسه و م تعقدان نيم دره سازج برندي دود مطل يركر ده در شخه المند-</p>
+<p>شازابران وكم معظم بهند وستان ورورتد آبا ويراسه مداب</p>
+<p>باصره را قرمته ديد وحفظ صحب آن تايد محمار مزارج را بسيارا فح است مرواريدا سفته الوقومة را في مند وتر تباسي كرا في مدرا زمر مامیران بینی سافرج بهندی اقلیه باسد فنسی از سرکاب کیا بیم منتقال سرسلاصونا فی وه متقال سرسدرا ایرجه با جورکرده منتل نخود دیا قرار در در بینیدر قرکر و ه با نش انگر سیز دانیارا در به سوشد شو و دمسرسه مورا جشرا من سرسا بسین</p>
+<p>مور اعطم حلد ول a Lan</p>
+<p>ورأب يج بدورد وما يند وأكرز باده فالبند ستراست ميل زأب ينج برآ ورد وخشك كرده</p>
+<p>ت لاحدا جدا سرستگ ساق صلا بد منو دو این اد و به را کوفته سخته فموع را کمیا الاسے سنگ سابق وازين جزء كاجل وخل بمنو دة تشيم كمنسد نسخه كاجل اين ست موم سفيد يجنت ونيم مثقال بروغن كانو آبزه كداخته سي فيت</p>
+<p>قال كدجها رونيم متقال درآن بذركه إخترا سنند محموع را درجواغ كرده فتهادانه إرجدكتان درآن س آن دوده با گلاب کدوران برگ مور دجوشا نیده با مشند در با ون سنگی با ان وقط ه</p>
+<p>نطره واخل نايتدانا مرجذب شودنيكو بمواركر ودس باسرم مسطور مزوج شووه بكار برند ا ل از قادری دستریفی از مخترعات متاخرین کدور تطویت نظر و از ۱ یکالت مصر نظیر ندار در کافورز خیسل سر کمک</p>
+<p>.ان ان ان ان ان ان ان ان ان ان ان ان ان ا رطا ن جری ا قلیه یا د مبر کیه، کامه درم تر تیالا با شیه د دنیج سرکیه کابه منتقال معل فیرو زه مارقت پیتا امنیک</p>
+<p>تادنه اقاقمات</p>
+<p>بدر بوست بليله زروم كميا سدورهم الزروت جيار درهة مبعوره بنج ورم سرميشت درم به</p>
+<p>السجر سمحة بعيته درسها رنواب زيب النسابتكي تنا رسيت كافرنيم دائك متك كي ولائك تل بيدى ترنغل دوالدبرك</p>
+<p>باة سيتل الطبيب سدمد اصفهاني سريد سرخ زعفران فب</p>
+<p>نونتنا درزر دحوب مبركيب سه درج بومست بليله زر دحر واريرنا-</p>
+<p>فيتاكي قويته فيروزه مركب ينج ورحركف درما القليهيا دطلااتحلهيها انقده مركني درهطب ودساله تمهردا درست يهلق كهرل تانيد يون شرش د و معبل آرند - تحلل البحو العبر - سرسدا صفها بن با قرت را بن مرتشعیتا شا مربخ مدسی مغسول فلغل دا رفلفل از سرک و و شقال ماتبتى خالص يك دانك ترمتيا ركرانى مغسول جها رشقال بيستور مقرر كمل سازند فا</p>
+<p>الاجور دسنسول ازمير كمسا كمه متقال منك المجتوا لهم - كه جبب تفويك باصره وطبقات عين وابنان ورفع عنا و ه وه معدو حرب وسبل رقيق دانتنا را فع</p>
+<p>ولف تحفيكو يدكين يتبيرو والدجفيرابين تسخد رااستعال نموده وماعتدال اتخرب اسبتاء</p>
+<p>مارضيتها ذبيي مرجان سرخ وسنه فرنك عقيق سرخ فيردزديت نقيره ماسيران</p>
+<p>نوتها ر سندی که غیرضمرجا دا وست متن د م مروار بذا نفته د وورم سا زج ښاري جار درم افوت سرت در در م</p>
+<p>فليميا زنقره باذتهبي ازمر كمياحها ر درم سرطان نهري س س سوخته منا دینج منفسول زم کمیه عیارورم مسد معل زمرد ز برعبد در ق طلا دا رفلفل سرک ف</p>
+<p>دمام زحضران سدورم توبال رالي العمر كمع يتربعن خان ماحب ازموات مركبات بتابئ نفتل كرده اندمنك كمه دانك</p>
+<p>متعل تابيد - عط شفته مساساتي مبتدى دار فلفل سركب د ودره اميران كافرت</p>
+<p>وواقليميا فبروزه زمرد ويتج فريحي تولاجرر دمغسول مرداريدنا</p>
+<p>مل سرطان مجری مرکب سه درم لوتیا، کرما فن منج درم محل صفها بن ده درم علی ال سم مر شب سا زند و خه و تحراز شریقی مروارید ناسفته مرجان قرمدی اقلیمیا ہے ذہبی اقلیمیا سے ضعنوی یوسٹ ملیلازر د و</p>
+<p>سبر یمیه د و منتقال مرجان سفید ما میدان طبنی فیروز ه نیتا بوری تعل بزشتی دار فنغل سن ع as l'an</p>
+<p>طى زعفدان شا دينج عدين از سرك يك منتقال بيستور مرسب سازند ف هجو این اصره رابطاینه قوی و تبزگر داند با بسه انتشار فظلمت شتیره ابتدا مزدل نیز کا فع دست ازخلاصه زمنه بل وی ترکی الح فق بركدا مركبه حزوطلتيت ربيح حزوكوفته جنيه بأربا بإريان بأزه وتنهيه بايوني باديان وبحسل فتواص تعدده فسيتنه ندوس وزيقة زقط</p>
+<p>Vous average for the former رموز اعطم حل اول معنا بصارت وسرخى جثم عماب بنا بتره بعبرق شابشره جوشا نيده شيرته كابوشيرة خشخاش شربت نيلو فرلعاب اسيغول دادند و يستصفتكوه صعف بصارت دركي حتيم كرداط يفيل كشدنيرى فرمود ندوكفتند معجون نوست يتخرابهم داد تعبده كفتندكه دراط يفيلا السنبيل إيدأ سيحت اليصما تبدنه لدسجه روشى حيثم موقوت شد وتشنكى وصلابت سيج نبود مصطط عردسوده باطريفل شنينرى ستشرته بخرندگا وزبان جدشا منده مات ظاهر ابخارات معده به ماغ الكثرت نفاس باشد آلبيش ا ما حب كتاب الرحمته آورده كد يشغط ضعف بصرعاريض شايفيا تخديدون دلسل براه رفتن فا درنبودا ورا متدمين مسكه واخضناب حنا برسر وجميع مدن امرفو مودم دغله ا ورابغیر ما ره گا و و شکرونان گنده مخصر داشتم در چیکه بروزیجانت اسلی ! ز آمد ا فیضاً جالینوس سیگو دیرکمن جاعتے را دید می بغضاً</p>
+<p>نفردرافاب برقت كموف مشرف برعى كرديد نيطلاج أن ملازمت مكان ارك وخواب وراحت ميفرايد ، ىن حلوس مظلمة يبينه رفتن تصبارت الكثرت نشستين درجام تاكر كم يسببنش غلط وكترا فت باصره است زعاره تغليبل انجره غلينطه وسطوا ورتاريجي يلانتشار توكن سابحت دفعة برآمدن ازغلبت بروستنان علآج كحلهاب طلفهشل إسليقون وسنلاف مرارات وعيره درجني شندو دوادغذا ملطف بكاربرند وترشجا كه دختة ازناريكي برآمدن سبب بود برروشن آفقاب شكرند وبرقع آساتي برروآ ونيرنده</p>
+<p>برنرا د داسرب نظركرد و إستنهد وتجويد غذا نما يدو ا زصوم وحاع بر بنيد * داین موض است که ورروزروش تصبارت منعیف شود کمپس اگرمولو دی است علاج ندیر بنود مگر جهت تسوید بلک وطبقات شتم رابزگر سیتن روشنی نوب ددد دخان روغن نبغشه در شبته اکتحال سے منود و باستید واگر مرض بذکور با تری یک با شد بهر نتقيه وتجفيف ربطوبت انجبه وررد المبغرى وغيرآن ذكرا فته تعجل آرند وأتيعنا بعارتنقيه توتياست بهندى وسرمه وخاكشه بعرك مور دوخاكته</p>
+<p>للنار ورتبهم كشيدان تقوست جنم وتجفيف رطوابت وبإكى طبقا ستدمي عايد</p>
+<p>و)ودو کردر فور دآن كدور شي سبب كه بصررا عارض شود بداسطه د وواحه نظر عامنه بسنا يحنت سعنيد وروش جون برف وجزان سببش تفرق باحتر از سعنیدی و روشنی تری چنا خد تعدد در دشتی برا رغ مقابل نور آفتاب و علا تسن تقده مسبب است و رولان رجه مطلقاً یا زمرکان بعید ديخيل ببإعن درحميي محسوسات غلك بخرفه سساه برحيره أويزه ويساس وفراش كم يسساه سازند وشيرد دختيرد ومنسند دمغز بإدام خاصه اکر بلخ بود کوفته سرختیم ضعاد کنند و آب گره تخمید نایند واگر از دیدن برف رمدحا دت گر د دستید بسرش که درآخر فضل رمدوکر ک</p>
+<p>اوع والمرار السل العين كوينيا وآن لا غرى شبم استدكه اكتر لبسبب نفصان رطوب السلى به بيران افتدواين لاعلاج است وكالمب بباعت يوست لز وستعفرا غامتنا كشير وتجرع مفرطا وتولع سدد ورعروق مشيمة يستبكيه بالمتعمال مخدرات بجوانا نعارض كردد ودركيه جثيم بود ومتعت تصبلازم</p>
+<p><em>Scan pages 194–223 of the <a href="https://archive.org/details/dli.ernet.438733">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p202-1">
+<p>إكرازين جم تسكيهن نسود بهين نبنى مرشل مسبر لمرئا يندوآكه جاجسته بزيادتي تعطيس فتدكمندش تم مدسوط أكور مبقيزا نبيد وتنتاج يردين ض لبربطيت</p>
+<p>مسل توزوج در مو قرم الينى البند شدان مسابري تنجر از سعنياري آن شبيج كد عادآن خاربر في بينيا تبغد لمتحمد برقر شيه علومسه يترير و رورد في وخا حدّ نتو آ نستا له بحنه بيا شه وزيريس تعهير في ترودا ز ومعدونه زبان خالى سنه بدر نجلان تنبور قرينيه بالبلة سبيش خلط رسي است كدزيرا بيناطبقه درآ بإعلامش اول تتبيه&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>1 9 9 8 C 35 181</p>
+<p>موتقره تدكير ويده مدوغتها مصروه تريون ر عري بحديده منوكه وتربر سركالمدور ويرجع بالمدر وروطن بإحدا هرمتيه بالماعج بيتعمل متيروشون ورتبهم وجدتها متعطيها فيعمر الرجي معتف علامت المستاك بالتقر وحبكا بالستكي درياش&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. مقالة ووس وراهرا فترتج">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. مقالة ووس وراهرا فترتج
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. فضل ول دراسترخا رالجفن">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. فضل ول دراسترخا رالجفن
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,764 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-commentaryonhind00wise-text/book-ii.html">
+<link rel="prev" href="chapter-v.html">
+<link rel="next" href="book-iii-therapeutics.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e8ec730c0f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. BOOK II - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-book-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Commentary on the Hindu System of Medicine (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY REMARKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="commentary-on-the-hindu-system-of-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. COMMENTARY ON THE HINDU SYSTEM OF MEDICINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-book-ii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 BOOK II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-iii-therapeutics.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK III. THERAPEUTICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BOOK IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-book-ii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 BOOK II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-book-ii">Chapter 3: BOOK II<a class="headerlink" href="#chapter-3-book-ii" title="Permanent link">&para;</a></h1>
+<h2 id="31-book-ii">3.1 BOOK II<a class="headerlink" href="#31-book-ii" title="Permanent link">&para;</a></h2>
+<p>ANATOMY AND PHYSIOLOGY. UNDER THIS HEAD WILL BE CONSIDERED THE THEORY OF THE ELEMENTS;</p>
+<p>GENERATION, AND GROWTH OF THE BODY; NATURE OF THE COR-</p>
+<p>PORIAL (ANATOMY), VITAL, AND SPIRITUAL PARTS; OF THE TEM-</p>
+<p>PERAMENTS ; AND OF DEATH.</p>
+<p>CHAPTER I.</p>
+<p>Elements of the Body. At an early period the Hindu Philosophers reduced the material world to five elementary principles, and primary qualities; by the agency of which, they explained the appearance, composition, and condition of the world, and the structure and functions of the Body. The five elementary principles were earth, water, air, fire, and ether. The peculiar qualities of each of the elements are as follow :---- The Earth has smell (gandha); the water, taste (rasa); the air, touch (sparsa); the fire, colour (rúpa); and the pure ether, sound (sabda). Besides these they have likewise the following qualities :--- Earth, which is the heaviest element, is possessed of the qualities of smell, sound, tangibility, visibility, and taste. It enters largely into the formation of the body, and of all solid and heavy substances.</p>
+<p>Water possesses sound, tangibility, visibility, and taste; bestows the sense of coolness, fluidity, weight, and smoothness on bodies; and has much the quality of happiness (satwaguna), and of inertness (tamaguna), and is transparent producing light, and weight. It forms the different fluids of the body.</p>
+<p>Air is possessed of sonorousness, tangibility, and lightness; and from having the quality of action (raja guna) in excess, it has the moving powers, and qualities of bodies. Fire possesses sound, tangibility, and visibility, and gives taste. The medical property of fire is to afford heat, digestion, colour, light, and beauty to the body. It produces the passions, bodily strength, and valour of the individual; and from possessing much of the quality of goodness (satwa), and passion (raja guna), it gives it lightness, and movement. In viewing the wonderful operations of nature, the Hindu Philosophers seem to have been soon arrested by the beautiful and varied adaptation of design to the end, by the order, harmony, and mutual dependance which pervades the whole of nature. This seems to have led them to the conclusion, that inert matter was insufficient of itself to produce such effects, and that there was a fifth element for performing the operations of the body, like the great soul which regulates those of the world. This induced them to add, at an early period, another or spiritual element to those of inert matter, which they called pure ether (ákása); which was supposed to be separated from the others, and possessed the property of sound, and form. It predominates in the organ of hearing, and fills up the porosities of living bodies, and their hollow cavities, as those of the bones, &amp;c. ; and is full of the quality of goodness (Satwa guna). This Element is altogether undistinguishable by our senses, and is only made known to us through the evidence of our understanding. These elements are all nourishing to the body, and are contained in different proportions in every sort of food; so that after digestion, each element, by an inherent property, joins with that which already forms a part of the fabric of the body, in the following manner ; skin, vessels, bone, hair, and flesh, are made up principally of the element of earth ; alvine evacuations (mala), urine, semen, blood, and phlegm, of water; hunger, thirst, and insensibility, are produced by fire; movement, conscience, termination of a work, retaining happiness, by air; and desire, revenge, stupidity, fear, shame, is produced by an excess of pure ether. There being both an active or warm, and a passive, or cold principle, which are increased and strengthened by the rays of the sun and moon. The body or microcosm, is also divided into different parts, which correspond with those of the globe. It has its mountains, its cold and hot situations, with the various oceans. Each of the fluids are also influenced by one of the seven planets which regulate their condition. The same reasoning, which was supposed applicable to the external world, was used for the explanation of the constitution, and fabric of the animal system. Hence, all living bodies, among which vegetable bodies are placed, are supposed to be composed of the five elements, with the element producing action or life superadded. Living bodies are produced from vapour, vegetation, incubation, and parturition; as insects, plants, birds, fishes, reptiles, and animals. Of the latter, man is the chief, and in proportion to the complicated structure of his body so is his liability to disease. The essential or elementary parts, when mixed, form vital bodies, which are divided into two classes, one of which is stationary, the other moveable (jangama). This class is produced from the womb (jaráynja), as animals (pasu), and man (manusha). 2nd, from eggs (andaja), as birds, snakes (sadoso), &amp;c. ; 3rd, from the warmth of the earth, as worms, ants, mosquetoes, fleas, &amp;c. ; and 4th, (udjbidgo) such as break their habitation, and thus gain their liberty, as frogs, &amp;c. The second or stationary class consists of four varieties :---- 1st. Vanaspati or trees in which the fruit is without flowers. 2nd. Vriksha trees with flowers and fruits. 3rd. Verada, creepers. 4th. Asudie, annuals. The same elements and qualities, by their combination and actions constitute the human body; which is governed by an independent principle, or soul, which acts through the medium of the members; and is an emanation from the great soul of the world; into which after certain purifications, it is again absorbed. As long as the soul remains in connexion with the body, the diseases with which it is afflicted may be removed; and it is proper that during all this time, remedies should be employed for the purpose. The following is the Hindu theory of the formation of the body :---</p>
+<p>CHAPTER II.</p>
+<p>Generation. It is stated in medical works, that as the mould receives the seed which is to form the future plant, so the menses of the female receives the semen of the male, which germinates in it. Hence in treating of generation, the secretion of the menses is first considered. When the menses appear monthly, the female is moist, plump, has desire; and is happy, with her hair flying about. Her eyes are languishing; her sides, arms, breasts, thighs, and hips are in a state of excitement. The menses continue for seventeen days, during which the woman may be impregnated, and not at any other season. During the flow of the menses the mouth of the uterus, which is like the mouth of a rue fish, is open like the water lily, exposed to the rays of the sun ; and after this season, the mouth of the uterus again contracts, and closes like the petals of the lily, when the benign influence of the sun is absent. The menses are of a red colour, like the blood of a hare, or of lacdye. It should not stain cloth, when it falls upon it; and should be without smell. The menses are derived from the two vessels of the uterus, which discharge their contents by the influence of the vital air, into the uterus and vagina. The menses remain till the 50th year, when the woman is of a weak constitution; but it continues longer, when the individual is strong. During the discharge of the menses, much attention is required to be observed regarding the conduct of the woman, as the state of the parents at the time of conception will affect the offspring in a very powerful manner. During the first three days of the discharge, the woman should remain pure, she must sit and sleep in a purified situation, upon the sacred grass (kush); she must eat out of a new earthen vessel, or from a leaf, she must not sleep during the day while the menses flow, or her offspring will be very sluggish: should she shut her eyes at the time of conception, the child will be blind; should she shed tears, the child's eyes will be sore; should she cut her nails during the flow of the menses, the child will be deformed; should she anoint or bathe herself during these three days, the infant will be afflicted with leprosy; should she laugh or speak loud, the infant will be unhappy and deaf; and should she fatigue herself, the offspring will be employed in low occupations. The father should neither be very old, nor very young.</p>
+<p>If the father is not twenty-five, and the woman beyond sixteen, the offspring will die in the uterus, if it be born alive it will live but a short time, or if the infant lives the senses and other parts will be in-</p>
+<p>Therefore a very young man, or a very old woman complete. should be avoided. They should be in good health, the genital organs free from disease, and the female should neither be hungry, nor have eaten recently before connexion. The semen should be received into the menses as a seed dropped into a good mould, and like it germinate, producing conception. As milk taken into the stomach nourishes the child, so the semen requires to be animated with the menses to form the germ. Should conception take place on the 1st or 2nd day of the menses, the offspring will die soon after birth. If conceived on the third day, the child will be weak, diseased, and deformed, and will die at an early age. If the husband is not at home on the fourth day of the menses, the wife is first to regard the sun after bathing, as the best object ; in order that her offspring may resemble that luminary in his qualities of bestowing strength_and beauty, and should the first object she sees, after bathing on the 4th day, be a deformed individual, her offspring will also be so. The female is next to perform the necessary ceremonies to ensure offspring with the assistance of the Brahmuns ; she is to eat in the afternoon of the fourth day, bathe, rub her body with scented oil, put on clean clothes, and ornaments, and at night visit her husband. But should there be a great discharge of the menses on this day, she must not visit her husband; as the semen will be washed away as by a swollen river, and will thus prevent concep-</p>
+<p>Such cases are to be treated as other cases of Menorrhagia. tion. When the female conceives on the 4th, 6th, 8th, 10th, and 12th days of the menses they are the fortunate days. It is when conception occurs, towards the last of these days, that the offspring will live long and have few diseases. If conception occurs after the 12th day, it is unfavourable to the offspring. When conception occurs on the unequal days of the menses, a female child will be born ; while on the equal a male will be produced. Numerous forms of irregularities, and diseases of the menses prevent conception, the principal of which are derangements of the humours, in which cases the air, bile, and phlegm stop the flow of the menses, by closing the passages by which this evacuation flows. When the menses are irregular, or are stopped, the woman should live on fish, a kind of pulse called kulotha, linseed (tel), masculi, butter, curdled milk, acids, and sura (a kind of wine). Durga asked Siva the nature of the body, Siva answered ; know, O Durga! that the body is formed by a mixture of the energy of the male and female, in this way: During a fortunate connexion the heat produced gives the semen the quality of the water, and the air conveys it to the urethra of the male, from which it passes into the vagina. When it enters the uterus it mixes with the heating qualities of the sun, which the menses possesses, and forms the embryo. It is when the mixture takes place, and has become solid, by their respective qualities of cold and heat to which the soul is added. Should the germ have more of the qualities of the semen, a male child will be formed, and of the menses a female child; and should the qualities of both be equal, the child will be a hermaphrodite.</p>
+<p>Signs of conception. The indications of conception, during the day it has taken place are; the woman feeling fatigued, languid, and thirsty, a weakness of the two thighs, a retention of the semen and blood in the uterus, and a throbbing in the vagina.</p>
+<p>The signs of Pregnancy, are the skin round the nipples becoming of a dark colour, and the hair upon the body becoming more distinct and prominent. The person feels weak, the eyelids heavy, and the evelashes closed; much saliva is secreted; sickness and vomiting occur; and even pleasant smelling things are disliked, and produce sickness. In this condition the woman must not approach her husband ; she must avoid fasting, vomiting, or strong purgatives ; grief or fear ; stretching or severe coughing ; dragging heavy weights; riding on horseback ; sleeping during the day ; or sitting up at night. She must not be bled, nor strain in passing her dejections. During Pregnancy, if the woman is not gratified with what she wishes to eat, and the air is deranged, the child will be crooked and cripple, or will be small in size, dumb, or cannot speak distinctly; will be blind, or have his eyes defective, or will be an unbeliever in the sacred shastres. In other such cases these defects are produced by acts of previous wickedness of his own, or of his parents in a former state of existence. Whatever is wanted by the pregnant woman should therefore be supplied, when a perfect child will be born. If the woman desires to see a Rajah, the child will be great and rich ; should the mother wish to adorn herself, the child will be well formed and vain; should the mother wish to see a holy man, the child will be holy, and just, and if she longs to see ferocious animals the offspring will be of that description. In like manner the desire for particular sorts of food indicates the disposition of the infant, and the form of his body. When the mother wishes to eat buffalo's flesh the child will have blood-shot eyes, much hair, and he will be warlike; and when hog's flesh, he will be sluggish, and sleepy. If any injury be done to the mother, or she suffers in any way, the child in like manner suffers. The menses, after conception, goes in part to form the placenta, and as the blood flows every month, it coagulates to form the embryo; an upper layer being added every month to the embryo, and another portion to the breasts, of the mother by which the mammæ are increased in size. The period of delivery extends from nine to twelve months, and after this time when the female is not delivered, the abdominal swelling must be considered as the effect of disease.</p>
+<p>CHAPTER III.</p>
+<p>Growth and functions of the Body. There is no peculiar organ for the semen, but it is supposed to be contained in every part of the body, as butter is in the milk; or sugar in the sugar-cane. There is a duct on the right side of the mouth of the urinary bladder, where it is collected, and passes through the urethra in the time of coition. The menses of the woman disappears when she conceives, and it circulates towards the mammæ where it is collected and produces milk. The germ thus formed contains a small proportion of the five elements; each of which assists in promoting the developement of the other elements, and of the body in general. Jiva or the soul is last engendered, and like fire produced by a burning glass, the mixture of the menses and semen produce heat. When the air separates the particles of the semen it produces twins, triplets, &amp;c. When one of the constituent parts of the embryo is unhealthy, the conception will be so; and, if both the menses and semen are impure, as when the parents are affected with leprosy, the offspring will also be afflicted with this disease. The germ in the uterus is like a shrub, the vessels of which are connected with the uterus, by which the blood of the mother is circulated in it, and nourished. The germ is near the fire of the mother at the navel, is inflated by the air (váyu) and fire, which the embryo contains, by which it is expanded into its different parts, forming the vessels, circulating the juices, and from which its members are formed; like the potter giving figure to the piece of clay upon his wheel. In the first month, the mixture of the semen and menses forms a small mass like a pea (kolala); seven days after conception it has the form of a bubble, or inflated bag. On the tenth it is red, and on the fifteenth it resembles a small round piece of flesh : This shortly enlarges in the same imperceptible way as the Moon enlarges in size (Jyotistatwa): At one month it has small fibres proceeding from it, and is animated with life (Prána). The point of the vertebral column, is to the body, what Mount Sumeru is to the world, and in that point the gods of the body reside (Bramha, Vishnu, &amp;c.) Should the germ become of a circular form (pinda), it denotes a male; an oblong form (Pashie) a female; and an iregular form (Arbuda) a hermaphrodite. In the third month five eminences appear, which when developed become the hands, feet, and head. The other smaller parts of the body are then but imperfectly formed. In the fourth month the members are more distinctly developed; and the heart of the fetus being perfectly formed, life receives its active powers, and has a desire for the assistance of sense and activity. Life then acts as in its former state of existence. In the fifth month, the powers of the mind are increased ; and life performs its usual actions.</p>
+<p>The nose, mouth, eyes, throat, and abdomen may now be distinguished ; and at six months all the members are formed, and the understanding is added. At the seventh month, the body is completely formed, and the members can act separately, and possess life, mind, and understand-</p>
+<p>The essence of the strength of the system (ozah) is imperfectly ing. formed, even at the 8th month; and on this account, should the infant be born during this month, it will die. During the 8th month the joints are formed, the parts move on each other, the fetus requires food, and, by the heat of the mother strength is added. At nine months the mind and memory are active, it moves about, and it receives nourishment from the mother.</p>
+<p>According to some, by means of a vessel which passes from the mother's breasts to the mouth of the embryo; by others it is stated that the vessels of the umbeliacal cord have a communication with the vessels of the mother, and convey blood to the fetus, by which it is increased in size. In the 9th month, the woman is to remove to the house (sutiká grirah) prepared for her delivery. At the tenth month* the fetus acquires knowledge, and prays to God, and sees the seven heavens, the earth, and the inferior regions. By the air of the pelvis (opana bayu) the fetus is then expelled; as an arrow is shot from a bow, and the child falls insensible to the ground. All his former knowledge is immediately forgotten, and on losing so many pleasing illusions, he cries (Jotis). During the time the fetus is in the uterus it does not discharge its evacuations because they are in small quantities, and the air which discharges them is not present in the intestines (pokasia). The fetus does not cry in the uterus, as the mouth is closed by the fetal membranes, the wind-pipe is filled with phlegm, and there is no passage for air. The respiration, sleep, and turning of the fetus are performed by the mother, as she sleeps, &amp;c. By nature, the situation and form of the different parts of the body are developed. So that the hair is formed on one part, and is absent at another part of the body. If the quality of happiness (satwaguna) be in excess, the child knows the state it held in its former condition; and does good or bad actions accordingly, and acquires its former qualities. The hard substances of the fetus, as hairs, bones, nails, teeth,<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">1</a></sup> vessels, ligaments, &amp;c., are produced from the semen, and resemble the same parts in the father; and the soft parts as flesh, blood, fat, marrow, heart, navel, liver, spleen, intestines, are formed principally from the blood of the mother, and resemble her.</p>
+<p>The growth and strength of the body, the different colours and the duration of life, are produced from the (rasa) according to the qualities of the food of different kinds generally taken by the parents. The senses, knowledge of the arts, and life (jíva), happiness, misery, are produced from the parent's good or bad actions in a former state of existence.</p>
+<p>The fetus in utero is bent on itself with his head upwards, and mouth towards the spine of the mother. His hands and feet are bent, and during parturition the air turns the body and brings the head downwards, and he knows his former history. The uterus is a dark and disagreeable place, which the Brahmans eledge is a kind of purgatory. If the mother eats proper food, the child receives its nourishment from the umbelical cord which is connected with the mother, and by means of the cord the blood is conveyed to the fetus which thereby grows. The sex of the infant is known by the right mammæ containing milk first, the right eye being larger than the left, the woman wishing food of the masculine kind, and dreaming of the water lilies of different species, and her mouth, and the colour of her lips of an agreeable colour. The opposite indications are the proof of an infant being of the male sex. Twins are known by a depression along the centre of the abdomen ; and when the two sides of the abdomen are depressed, and the lower end is a little prominent, with a depression in the middle, a hermaphrodite is known to be contained in the uterus. The small vessels in the embryo produce first its growth, before the members are produced. The mixture of the semen and blood or embryo increase, and life enters it; the air separates the different members, the fire prepares the elements, the water moistens, the earth stiffens, and the sky (ákása) increases the fetus. When the embryo has hands, feet, mouth, nose, ears, buttocks, &amp;c., then it is called the human body, and is composed of six principal parts; four extremities, the trunk, head, abdomen, back, umbilicus, forehead, chin, nose, neck, bladder, are the single parts of the body. The pairs are the ears, eyes, nostrils, eyebrows, temples, shoulders, cheeks, axillas, mammæ, testicles, sides, buttocks, knees, arms, thighs, &amp;c. The body has nine orifices, like a house with nine doors. They are the urethra, anus, mouth, nostrils, eyes, and ears : The vagina forms the tenth in the female. There are ten fingers and ten toes. The other parts of the body are the skin, Kolah, (tissues) fluids (dhátu); dejections, (mala); and humours (dossoh); with the liver, spleen. lungs, pancreas, heart, stomach, urinary and gall bladders; the intestines, kidnies, vessels, ligaments, tendons, membranes, median connections of the body, bones, joints, muscles, vital parts, the veins, arteries, nerves, and capillary vessels, esophagus, windpipe, &amp;c.</p>
+<p>Saunaka says that the head is first formed, because ; it is the principal part of all the organs of sense. Kritabirya says that the heart is first formed, because it is the seat of the mind and knowledge. Others that the umbiliacus is first formed, because from that centre the other members grow. Some say the trunk, and others that the hands and feet are first formed, as they are the root of the active members. Dhanwantari says that all these opinions are incorrect, and that all the members are formed at the same time but are, extremely small, as the first sprig of the bamboo contains the leaves, &amp;c, of the future plant; and as a constituent part of the mangoe is only visible in its state of ripeness, and cannot be detected when the tree is green.</p>
+<p>With the child is produced, the period of his life, his actions, whether virtuous or vicious; his acquirement of riches, or experience of the senses, and death, will be varied according to the actions he performed in his former state of existence. The acuteness of his senses, the extent of knowledge, the duration of his life, and happiness or misery, being produced from the soul; so the strength, colour, health, memory, will be derived from the nature of the food used by the parents. As long as the elements remain in due proportion, the body remains in health, this state is called Prakriti, and when increased or diminished in its proper proportions it is called Vikriti. On these qualities, and to these alone, the physician attends. From the elements, the eleven senses are produced to perform their peculiar offices, as the sound of the ear, &amp;c., and is confined to it. The parts of the fetus are formed in the following manner :---- The Liver and spleen are formed from the blood; Lungs from its froth; and the large intestines (cecum) from its impurities. The essential parts of blood and phlegm are concocted by the fire of the body, into which the air (váyu) enters, and forms the intestines. anus, and bladder. The tongue is formed from the essential parts of blood, phlegm, and flesh. Air, with the assistance of a proper degree of heat, separates the soft parts, and forms canals, and passing between the flesh forms the different muscles. When these canals are filled up with marrow they form nerves. This opinion arises from their supposing that the brain and spinal marrow are the marrow of these bones.</p>
+<p>The air entering among the soft parts forms the different receptacles of the body, as the stomach and kidnies, which are derived from the essential parts of the blood. The testicles, and its appendages are formed from the pure part of flesh, blood, phlegm, and fat. The heart is formed by the essential parts of blood and phlegm, to which all the principal arteries are connected, by which life is preserved. It resembles a water lily, with its head turned downwards. When the person is awake it is in activity, and when asleep it is sluggish. It is the seat of the understanding ; and if the quality of darkness and ignorance predominates (tamaguna) the person sleeps, and when the (satwaguna) prevails the person remains awake. Sleep is a kind of death, derived from Vishnu, and the ignorant sleep much, and those who have much sotwaguna sleep about midnight, and those who have much rajoguna sleep occasionally and without any reasonable cause. When the tamohguna and phlegm predominate in the heart, a kind of sleep (syncopy) occurs, from which the individual cannot be awaken : In this it resembles death. Sleep during the day should always be avoided, except during excessive heat, as it is considered a sin, and is unfavourable to health by deranging the humours and producing disease ; such as coughing, asthma, catarrh, heaviness of the body, pain of the body. dyspepsy, fever. Want of sleep at night, produces the diseases of air and bile. But children and old people, and those who have indulged in an excess of venery, who have consumption, drink much, or are much fatigued by travelling, or other exercises, or those who are very hungry, or labour under indigestion, may sleep an hour (48 minutes) in the day time. If the person does not sleep during the night, he may take half the quantity of sleep during the day. Sleeping during the day deranges air, bile, and phlegm, and many diseases are produced by it ; as coughing, difficult breathing, &amp;c. Night watching deranges air, and bile, and produces various diseases; hence sleep should be taken at night. sleeping at the proper time it will prevent disease, and will retain the heart, as well as strength, colour, and semen in their proper state. It will also prevent too great thinness or fatness, and such a person, with a good constitution, may live a hundred years. When phlegm is diminished, and air and bile increased, by passions, and any humour of the body lessened by their causes, the sleep is disturbed. If a person regulates sleep by his will, it will not be favourable. A certain period of sleep daily, is necessary to health. Too much air, bile, or grief, destroys sleep, diminishes the dhatu, and injures the health of the body. In such cases oil with turmeric and other like things applied to the head, and the body will promote sleep. Bathing has a like effect, as also champooing, eating good rice. flower, peas, cakes, sweet-meats, oleaginous food, milk, with the juice of flesh, especially animals that burrow in the ground, or the flesh of birds, rasins, and sugar eaten at night.</p>
+<p>The bed, &amp;c., being soft and agreeable, will also promote sleep. When sleep is protracted it is to be obviated by vomits (songsodhana) and a purge, by spare food, blood letting, and causes producing mental depression. When cough, or fat, or poison have produced it, exercise is to be taken at night. When there is thirst, colic, or hiccough, want of digestion, or diarrhœa, sleeping in the day is proper. Dreaming. It is the soul which dreams. Whatever was seen or heard when awake, is represented by the mind, during sleep; and is the impression of good or bad actions, when there is much rajahguna in the heart. Drowsiness, is indicated by the senses not remaining in their state of activity; the body is heavy, the person yawns, he is tired, is drowsy, and desires to sleep. It is produced by an excess of air, phlegm, and tomahguna. Yawning. During a long inspiration the mouth is extended, followed by a short expiration, and a flow of tears from the eyes, is called yawning. Langour is when the person is fatigued without a cause, and the respiration is weak, and imperfect. Laziness when the person has the capacity, without the inclination to act; and wishes enjoyment without exertion. Nausea is accompanied with an increased flow of saliva and tears, with pain in the breast, and an effort to reject the food, but it does not reach the mouth. Fainting. When bile (pitta) and tamaguna are in excess, it produces this effect. Swooning is produced by an excess of rajaguna, with bile and air. Digestion. Six varieties of the digested part of food or chyle are distinguishable. When the food is astringent, sour, moist, &amp;c., the chyle will become of the same nature. When digestion is accomplished. the respective elements unite with those which had entered into the formation of the body; the earth unites with the earth, the water with the water, &amp;c., and they, acting on the inherent qualities of each of the five elements, mix and increase those in the body; smell, the property of earth, with that of the body ; taste with water, touch with air, and noise with ether (ákása). The juice thus separated from its impurities is called chyle (rasa), which nourishes, strengthens, and gives colour to the body. Some Pandits suppose that it requires a day and night to form and distribute the digested mass, to the last deposited part the semen and menses ; others suppose six days are required, and some one month before digestion is completed. The first class of Pandits suppose the fluids are formed and circulated as a wheel turning round, and supplying the various essential parts of the body (dhátu.) If an article of food or medicine increases much the semen, and fluids, they may require only a day and night to accomplish this, and such an increase cures some diseases of the body.</p>
+<p>As the beard does not grow, nor the flower yield its smell at an early stage of their growth; so in the child, the semen, and the menses remain for a certain time undeveloped which is also the case in old age, like over ripe fruit. The strength, or vital principle of the body (Oja or tej) is situated in the chest along its centre, and is produced by a mixture of the pure fluid ; in the same manner as a bee sucks the juice from different flowers, and produces honey. Oja exists as long as the person lives, and it is this which retains the body in its healthy state.</p>
+<p>CHAPTER IV.</p>
+<p>Structure of the Corporeal part of the Body (Anatomy.) The Body consists of Humours, (Dossoh) and essential parts, (dhátu)</p>
+<p>with their appendages :---</p>
+<p>SECTION I.</p>
+<p>Humours. The air (váyu*), Bile (pitta †), and Phlegm (kofa ‡), are the three pillars or supports of the system. If deranged they are<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">2</a></sup> the cause of disease, and death; and, with the blood, they retain, and eventually destroy the body. Without these three Humours and the blood the individual could not exist. With the essential parts of the body, and the appendages, and impurities, they form the fabric of the body. As the moon sheds moisture, and abstracts the Sun's rays, which dry up and bestow energy upon the earth, and the air moves from place to place, so does phlegm bestow moisture, bile withdraws it by its heat, and air wafts it about in the microcosm, or animal body *. 1st. Váyu, spirit, or air, flows through all parts of the body, and performs all its actions. It is of the active quality (rajaguna); is invisible, is of a cooling quality, is extremely light, and is always flowing more or less quickly; it conveys the essential parts over the body; performs respiration, and all the actions at the outlets of the body, the circulation of the fluids, and activity of the senses, and of the understanding. It dries up the fluids, is soft, but is affected by heat, and cold ; and like the Sun's rays, it prepares and separates the fluids, and dejections. It produces happiness when healthy, and with heat increases the hot state of the system. It is principally found in the small intestines (puckassia), thighs, ears, eyes, senses, and all the canals, the testicles, and the anus. It produces the active properties of the body and its organs, and retains the body in its proper state. There are five kinds of air according to the situations they occupy. a. Vital air (Prána váyu) which passes through the mouth and nose, and by it diglutition is performed. It is situated in the chest, and is the supporter of prána, or life. While this remains in health, so does the individual; it gives movement to the blood, and by it the food and drink are conveyed to the stomach, and strength to the body : when diseased it produces hiccough, and difficulty of breathing, &amp;c. b. Apána váyu is contained in the rectum, urethra, &amp;c.; and is situated under the puckasia, It separates the dejections, urine, semen, menses, and expels the fetus. It is also situated in the buttocks. When deranged it produces diseases of the bladder, and the anus, diseases of the semen, and constipation.</p>
+<p>Samána váyu is situated in the stomach, and small intestines<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">3</a></sup> (amassia, and puckassia); performs the digestion of the food. separates the impurities, produces blood, and fat, and separates the urine, alvine evacuations, &amp;c. When diseased it produces loss of appetite, goolmoh, diarrhoa, &amp;c. d. Udana baya is situated in the hollow of the neck, above the sternum. In health it produces speech and singing; and other functions of the voice, above the colar bones. When deranged it produces various diseases of the upper part of the neck. e. Beana bayu is found acting in conveying the fluids over the body, and in performing its functions, and those of the juices. produces the flow of the blood; and performs walking, jumping, opening of the eyes, raising or depressing things, &amp;c. If diseased all the body becomes affected. Vital air is thus supposed to flow over the body, to produce, and to retain the various vital functions of the body ; as joy, respiration, and its various actions : it also mixes with the humours, and regulates the movements of the body. When the air is diminished weakness is produced, the person speaks little, he is melancholy, and it diminishes the understanding, &amp;c. Vital air, is deranged by carrying heavy weights, by severe exercise, by excess in venery, much study, falls, or walking very fast by always pressing the body, by injuries, fasting, jumping, or swimming ; by not sleeping at night, by riding upon horse-back, elephants, or in carriages ; by much walking, or using much sour, pungent, bitter, or dry substances, or light cooling vegetables, flesh or certain kinds of pulse, &amp;c. Air may be deranged by the quantity and quality of the food which is eaten, by certain actions of the body, and by exposure to the cold, and moist air, early in the morning. If all the varieties of Vayu are diseased the person dies. 2nd. Bile (pitta) is a hot, bitter, oily fluid, having a peculiar smell, like that of raw flesh. It is of a blue colour and sour, when unconcocted ; and is hot and pungent like fire or pepper, and of a yellow colour when properly prepared. It produces animal heat, and it possesses the quality of Satwaguna. It is situated principally in the stomach (Amassia), and small intestines (puchasia); but it is also found in the liver, spleen, heart, eye, and skin ; where it is mixed with the blood, and other fluids. Its principal situation, however, is between the stomach and small intestines, from which it passes to the different parts of the body in which it is found. There are the following five kinds of Bile. a. Pacheka, or that which assists digestion, and is situated between the stomach and small intestines. It digests the six kinds of food ; and separates the chyle, urine, and feces. As the sun imparts its properties (tej) to the moon, so bile imparts its properties to the phlegm, situated in the stomach. The stomach is therefore like a cooking pot containing water and food, which is boiled by the heat of the bile underneath it. In this way digestion is performed, and the blood is rendered more fluid. When digestion is performed its qualities are like fire, and dries up the thin part of the food, and is called onota or fire, and separates the pure part from its dregs. It gives strength to the body, and as a candle enlightens objects around, so bile conveys its properties over all the body. b. In the liver and spleen the bile gives a red colour to the chyle, and is called ranjaka. c. In the heart it produces sense, memory, pride, and is called Sudaka. d. In the eyes it produces sight, and is called alochoka. e. It gives the skin its shining, clear, and healthy colour ; absorbs applications to the skin, and is called brajoka. Bile when not deranged produces the sense of sight, digestion, and the functions of organs by its heating and concocting properties. It produces appetite, and thirst, and retains the body soft, giving the proper colour to the body; and also joy, pride, memory, &amp;c. Bile varies in different seasons; in July and August it is increased; in September and October it is liable to be diseased; and in March and April it is diminished. When deranged, the internal fire or heat of the body is diminished, as also its colour, and digestion. In this case the nourishing chyle (rasa) is not properly separated in the organ called Amassia, and produces the indigestable dejections called icma, or more properly white slimey discharges. If the slime be mixed with air, bile, and phlegm it deranges the seven dhátu. The increase of the five elements, and their five qualities, of which the body is composed, will be best understood by following the course and changes of the food when eaten. The food by means of prán váyu reaches the stomach (amussia), where it is softened and mixed with the phlegm in the stomach, and becomes red and sweet. By the air situated in the navel (samána vúyu), the fire is increased, and it digests the food in the stomach, which becomes frothy and sour, it then passes to the place of bile (grinuí), which is situated between the stomach and small intestines. When well concocted by the bile situated there, the food becomes pungent, being mixed with the chyle. It then passes to the pukassia, or place in which digestion is perfected, and is separated from its impurities. The impure fluid part passes by means of vessels into the bladder; and the solid impurities by means of the apán vayu, passes into the molásia, or large intestines. The pure part of the digested food is of a milky colour, and is conveyed to the heart by means of the domonnic vessels, where it is mixed with the blood. Charaka calls these vessels the chyle carrying vessels (rasyani). Should the fire be too strong it burns the food, and it becomes sour, and generates bile. When the fire dries the food, it produces a hard mass, which is bitter. After digestion the prepared food sometimes becomes sour, by its mixture with substances of this quality. When digestion is not properly performed, the internal fire and strength are diminished ; the person becomes weakened, and diseases are produced, particularly the disease which is called áma. When morbidly increased in the body, bile produces a yellowness of the skin, much heat, a desire for cooling articles of food, and a loss of sleep and strength. The person cannot see perfectly, and his eves, feces, and urine become yellower than usual. The hair of a person with such a temperament, becomes quickly grey, he perspires easily, his body is pale, his eyes are easily inflamed, and he is impatient, perverse, opiniative, vain, and consequential; is amorous, his conversation unguarded, is addicted to falsehood, is fond of abstruse studies, &amp;c. Bile is deranged by anger, grief, fear, covetousness, malice, great fatigue, fasting, by eating roasted articles of food, by excessive venery, by sour, salt, and hot or heavy food, by mustard oil, or cakes; by certain kinds of pulse, as mustard seed; by vegetables, fish, flesh, curdled milk, butter-milk, spirits, and heat of all kinds.</p>
+<p>The Phlegm (Kofa), is the impurity of the chyle, and 3rd. it is conveyed by the prana vayu along the domonic vessels, and mixes with the rest of the phlegm in the body. It is cooling, moist, sweet, and when imperfectly prepared it is salt, and mixes substances together, &amp;c. It is white, heavy, oleaginous, and glistening, and possesses the quality of tomohguna in excess. It is principally found in the stomach, in the breast, in the heart, at the root of the neck, in the head, in the eyes, in the throat, and tongue; and is found in the joints, in vessels, and all moist parts. There are five kinds described :---- a. In the stomach (amasia) it softens the food, and lubricates them together, and is called Kledoka.</p>
+<p>b. Abalambana, is situated in the shoulder-joint, and neck, and it strengthens these parts, and also the breast.</p>
+<p>c. In the tongue and throat, it produces the various tastes, and is called, Rasana. d. In the head, it keeps the brain, the eyes, and other senses moist. It retains their respective qualities, and is called Strehena. e. It keeps the joints moist and ready to perform their actions. and is called slesona. If not deranged it retains the body in its proper state, produces its glistening appearance, and moist state. It strengthens the joints. produces the heaviness and strength of the body, and enters into the formation of semen. The temperament it produces is indicated by a greenish colour, and the person is fortunate, is of a fine colour, and is fond of sweet things. He is grateful, patient, and is without covetousness. He is strong with a white eve, his hair is black, and he dreams of water. When morbidly diminished it produces impurities; the body dries, the internal heat is increased, digestion is diminished, the joints move with difficulty, the person is incommoded with thirst, weakness, and watching. In this state it leaves its natural situations, and passes to other parts of the body. It is deranged by sleeping during the day, taking no exercise, using much sweet, salt, sour, or cooling substances; as also oleaginous and heavy articles of food, as milk, and the like ; barley, various kinds of rice, the flesh of the buffalo, and those animals which live in water. It is also deranged by eating always the same food, or eating too often, or cooling things of all kinds.</p>
+<p>This humour is also deranged by the seasons ; in November and December it is increased, in March and April it is liable to be deranged, and in May and June it is diminished. When much increased it produce indigestion, loss of appetite, langour, lassitude, and vomiting. It is supposed that the phlegm is contained in the parts above the navel, bile in the trunk above the pelvis, and air in and below the pelvis. In the morning phlegm predominates when the body feels cool; in the middle of the day, bile predominates, when people feel hot; and in the evening air is the strongest : at night the same order is observed. When these divisions meet, phlegm and air are the strongest. In like manner the age of man is divided into three periods ; to the 15th year phlegm is strongest ; to the 50th, or manhood, bile is the strongest ; and after that, or in old age, air predominates. In like manner where these periods meet, phlegm and air are strongest. The same changes are observed in the seasons, and in the period of digestion of food, and physicians should be careful of them in the employment of remedies. On this account hot things should be given in the morning or to the young ; cooling things in the middle of the day, or to adults ; and tonic and pungent food in the evening, or in old age. The seven dhátu and the impurities remain at rest and incapable of action until acted on by air (vayu), and are wafted by it over all parts of the body, as clouds are wafted about by the wind, and through its influence they perform their respective actions.</p>
+<p>The air (vayu) presides over the ten senses, and is therefore the natural lord of all the actions of the body; it acts quickly and strongly; often deranges bile and phlegm, and produces many diseases. It is always present in the body, gives strength, and retains it in a state of health. It is diffused every where over the body, as well as in the world, of which it is the ruler, performing all the actions in it. Sometimes the different humours are increased in quantity, either separately, or in combination of two or more together ; but bile and phlegm cannot pass from their own receptacles by themselves, without the assistance of air, which is the only active humour, as a high wind striking upon water, throws it about, so vital air acting upon the other humours increase them in quantity, and they are thrown about out of their proper receptacles. Thus, when air, bile, phlegm, and blood are increased, they pass from their own receptacles and mix with the other humours. Sometimes they are diffused over the whole body; at other times to only a part which is irritated, and then form disease, like the cloud which accumulates over a part, throws down rain there. If air is much deranged, it leaves its own receptacle, and passes to another situation, producing noise in an unusual situation. Bile in like manner produces heat, a burning sensation, and dryness; when phlegm is increased, and is changed in its position at the time of its passage, it destroys appetite and digestion, and produces langour and vomiting. In cases where air, bile, phlegm, and blood are deranged, and accumulated in the abdomen ; they diminish appetite and strength, produce gulmoh and bradrodrí, or large abcesses in the abdomen ; also costiveness, cholera, dysentery, &amp;c.</p>
+<p>If deranged, air passes to the receptacle of bile, the medicines for this disease are to be employed for its cure ; and bile, if deranged, passes to phlegm. This is to be cured by removing diseased bile. If phlegm passes to the locality of air, this is to be cured in the usual way.</p>
+<p>Brumha, the creator of the world, is full of the rajaguna, and resembles air ; while bile resembles Vishnu, and is like him full of satwaguna. In like manner phlegm resembles Siva, with his inactive qualities, and is the destroyer of the body. When these humours accumulate in the bladder they produce diabetes, stone, disuria, and other diseases of the urine. When they accumulate in the penis they produce strictures, swellings, &amp;c. In the anus they produce fistula-in-ano, piles, and the like. In the scrotum and testicles, they produce different forms of Hydrocele. If towards the head they produce the various diseases of the head, eyes, &amp;c. When collected in the blood and flesh, the humours produce leprosy, different kinds of cutaneous diseases, and inflammation. If to the fat they produce different kinds of tumours and swellings, particularly of glandular parts. In the bone they produce inflammation, and other like diseases. In the feet elephantiasis, rheumatism, and the like. When diffused over the whole body, fever and other diseases of the body, as small pox, &amp;c., are the consequence. If such derangements of the humours remain for some time their effects may appear afterwards, and slowly produce the peculiar symptoms of disease.</p>
+<p>SECTION II.</p>
+<p>Essential Parts (Dhátu.) The Essential Parts, or the supporters of the body, consist of the hard and soft parts, and fluids of the body. These are the chyle (rasa), blood (rakta), flesh (mánsa), fat (meda), bone (osthi), marrow (majjá), and semen (sakra). These seven essential parts of the body form the fetus, nourish, and sustain life, and retain the system in a healthy state; they give the soft feel, the colour, and the strength of the body, and the action of the senses. When diseased or diminished, the body wastes, and the person dies. Thus will the period of life vary with the kind of food which is used. Good chyle produces good health, and with it bravery, strength, and a fine colour of the body, and retentive memory. a. Chyle (rasa) that moves in the body is obtained, and is separated from the four kinds of food which is digested, and is said to be the essence (sára) of the food. It has a glutinous, cooling, and liquid appearance; is sweet, and is of a white colour. It is principally situated in the heart, liver, and spleen; and by means of the vessels called damanee, it is conveyed to the different parts of the body by the samana vayu; and nourishes the dhátu, and is changed by the bile (ranjaka) into blood (rakta) in the liver. This kind of bile is supposed to redden the fluids, when It is called blood. The chyle thus changed mixes with the blood, by means of the samana váyu. If the Bile be either too strong, or not strong enough; or the food is not properly digested, it becomes pungent, leaves a sour taste in the mouth, and like poison produces disease. The chyle then passes along to the heart, to nourish and increase the dhatu and parts of the body, as fields are irrigated by canals of water, which moisten, and afford them its qualities. When chyle is much increased it produces nausea, and an increased secretion of saliva. There are two varieties of chyle ama (chyme), slightly impure, and pakwa or chyle in its pure state which nourishes the body.</p>
+<p>There is a difference of opinion as to the uses of the chyle, some supposing that it nourishes the parts directly, others suppose that by means of vital air (Prán-váyu), it is conveyed to the damanee vessels by which it is sent to the blood, and mixes with it in the spleen and liver, where it becomes red, is purified by the bile, and remains there for five days and a half. It then passes to the flesh, and remains there some time, and is purified by the bile (pitta), or a kind of internal fire, and is conveyed to the different parts of the body, which it retains at its proper temperature, and nourishes the flesh. In the same way it passes to and remains in the fat, bone, &amp;c., which it nourishes, and purifies with one part; while another impure part (mala) is rejected. Perspiration is the impurity of the blood in the fat; as the tartar is the impurity of the teeth; and other secretions have impurities which are in like manner thrown off. The last dhatu to which the chyle passes is to the semen, which has no dregs : so that the chyle, like sugar, requires different processes to purify it, and at each stage it throws down impurities. The chyle retains the person in good spirits, increases the blood, &amp;c., and if not properly prepared, it becomes sour ; and deranges the the dhátu. If diminished there is pain in the breast, the person shakes, has swimming in the head and moistness in the eyes, with thirst. In one month the chyle changes to blood, flesh, fat, bone, and marrow, from which semen, and the menses are produced. b. Blood (rakta). The blood is derived from the digested parts of the chyle, and by being concocted by the bile becomes red, when it is called blood ; which combines, and nourishes the other essential parts of the body (dhátu). The blood is thin and limpid, like water, has a peculiar smell, is of a red colour, and light. These qualities are derived from the five elements; as the smell from the earth, the fluidity from the water, redness from the fire, mobility from the air, and lightness from the ether (ákása). When blood predominates it produces the redness of the eyes and body, and fullness of the vessels. In a healthy state it keeps the body of a good colour, increases strength, and the flesh or bulk of the body, nourishes the organs, and moves, lives, and retains their being. It preserves vitality (jíva) which it distributes over all the body; but in different quantities, being derived from the heart as its fountain. The blood is known to be in a healthy state, when the nails, eyelids, palate, tongue, lips, palms of the hands, and soles of the feet are of a reddish colour, and of a shining appearance. It retains the fullness and hardness of the abdomen, gives the yellow tinge to the skin, reduces the heat of the body, and renders it heavy, and listless. The blood is changed and produces the menses, which differ from the pure fluid, being formed by the internal fire of the body, and flowing continually three whole days during every month; from the 12th to the 50th year of age. When the blood is diminished in quantity in the body, the skin becomes dry and rough, the vessels feel lax and feeble; it increases the internal heat of the body, and produces fevers, and other diseases; in which sour and cooling food and drink are desired. Blood is never deranged by itself, as whatever acts unfavourably on it produces first its effect upon the air, phlegm, and bile, and then it acts on the blood. On this account the diseases of the blood are cured, by first curing the derangements of the humours. c. Flesh (mánsa, muscles). Is produced by air (váyu) thickening the blood, which is digested by heat. This increases the firmness of the body. The air passes through the body, and being accompanied with the proper degree of heat, forms the large canals, and divides the flesh into different muscles; in which the vessels are lodged that contain blood. By means of these, it proceeds as the lily rises from the ground, and is nourished by water, &amp;c., in its progress upwards. When the blood is digested in the flesh, with the internal fire, its essential parts nourish the flesh, and its dregs produce the wax of the ears, &amp;c. When diminished and dried up in the abdomen, cheeks, and lips, pelvis, thighs, breasts, armpits, nates, and neck ; it produces pain, and the principal vessels are diminished in size. When it predominates it increases the size of the buttocks, cheeks, lips, thighs, arms, and calves of the legs, and gives a general heaviness to the body. d. Fat (meda) is generated from the blood in the flesh, and is in large quantities round the eyes, throat, and breast, when properly digested by the action of its internal fire. It produces perspiration, keeps the body shining, and hard ; is oily, and heavy; and is the cause of the growth of the body, its obsity, and strength. It is diffused over the body, but its chief seat is in the abdomen. When the fat is diminished the spleen may be easily felt, the joints seem dried, and moving them gives pain. In such cases animal food is always desired. When fat predominates, the body appears smooth and glistening, the abdomen and sides are increased in size; cough and asthma are produced, and the body has a disagreeable smell. It is supposed that the essential part of the blood and fat produce bone. e. Bones (osthí), and cartilages (toruna) as new bone, are usually considered under the same head. These give form to the body, and to them all the soft parts are attached. When the bones are all united together, they form the skeleton (kankála). Bone, with blood are the parts from which the marrow of long bones, including the brain and spinal marrow, are formed. When digested the excretions (mala) of bone form the nails and hair. When the elements of bone are diminished in the system they become painful, the teeth and nails crack, become loose, and the body becomes dry. Where bone predominates, another portion grows over the old bone; and a more than usual number of teeth are formed. Some authors say there are 300 (Susruta), others 306 (Charaka), bones in the body. This difference is owing to their counting the cartileges with the bones. The bones are connected together by capsular ligaments. The Bones are :---</p>
+<p>1st. Extremities.</p>
+<p>Number-Sanscrit Authors.</p>
+<p>True Number.</p>
+<p>Up. Lr.</p>
+<p>Up. Lr.</p>
+<p>Bones in the fingers and Fingers and toes .....</p>
+<p>14 14 Metacarpus and meta-</p>
+<p>Long bones of each hand tarsus .....</p>
+<p>and foot ..... Heel bone .....</p>
+<p>Wrist and ankle ..... Carpus and tarsus .....</p>
+<p>mathbf{2} Fore arm and leg .....</p>
+<p>Fore arm and leg ..... Patella ..... Arm and thigh .....</p>
+<p>Arm and thigh.....</p>
+<p>Bones of the extremi- Number of bones of the</p>
+<p>120 ties * extremities.....</p>
+<p>120<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">4</a></sup></p>
+<p>2nd. Head and Trunk.</p>
+<p>True Number.</p>
+<p>Number-Sanscrit Authors.</p>
+<p>120</p>
+<p>Brought over ...</p>
+<p>Brought over ...</p>
+<p>120</p>
+<p>Bones of the skull ..... Bones of the skull ...</p>
+<p>Temples .....</p>
+<p>mathbf{2} Temporal bones .....</p>
+<p>Ears, cartilages ...... External Cartilages of</p>
+<p>Cheeks .....</p>
+<p>Jaws, upper and lower ...</p>
+<p>mathbf{2} the ear ..... Cheek bones .....</p>
+<p>Palet .....</p>
+<p>mathbf{2} Jaw bones .....</p>
+<p>Teeth in Adult ..... Palet bone ..... 2 os nasi, and 1 carti-</p>
+<p>Throat ..... lage Teeth of adult .....</p>
+<p>( 3 Hyoid Car- )</p>
+<p>Bones above the neck tilages</p>
+<p>(Akoka) or clavicles.....</p>
+<p>(24 Vertebræ ... Throat { 1 Arytonoid</p>
+<p>Cartilage</p>
+<p>4 Bones of the</p>
+<p>1 Os Hyoides J sacrum, .....</p>
+<p>Back Neck, cartilages of the</p>
+<p>2 Scapulæ .....</p>
+<p>4 Breast bones wind pipe .....</p>
+<p>2 Cartilages between the sternum and</p>
+<p>Breast Bones above the neck ....</p>
+<p>clavicle</p>
+<p>2 Pieces enci-formed cartimathbf{2} Clavicles ..... Vertebræ ..... Sacrum .....</p>
+<p>lages .....</p>
+<p>mathbf{2}</p>
+<p>24 Ribs ..... Scapulæ .....</p>
+<p>24 Sternal car- Breast bones .....</p>
+<p>Sides, tilages<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">5</a></sup><sup id="fnref:p85-2"><a class="footnote-ref" href="#fn:p85-2">6</a></sup><sup id="fnref:p85-3"><a class="footnote-ref" href="#fn:p85-3">7</a></sup> 3. Cartilages (toruna) nose, ears, neck, and eyelids. 4. Round Bones (bolia) are those of the hands, feet, back, sides, abdomen, and sacrum. 5. Long bones (nalaka) as those of the arms, legs, metacarpal, and metatarsal bones, and the other like bones of the body. Bones are insensible, immoveable, and as the centre of a tree is the hardest, so the bones are the most durable part of the body; and remain after all the other parts have decayed. f. Brain and Marrow (majjá.) The Brain and marrow are situated within the bones and nourish them, and their impurities are the secretions from the eyes. The Majjá gives strength, and the shining appearance to the body. When the marrow is increased there is a heaviness of the eye, and of the whole body; and when diseased it diminishes semen, and produces pain in the long bones. The essential parts of marrow and brain mix with the blood, and produce semen. g. Semen (sukra). Is the last essential part formed, and nothing is produced from it in the body. It retains the body in its proper state of health and strength, is the generative principle, and during its excretion it produces pleasure ; when diminished, it causes pain in the penis, and testicles, and the person becomes impotent. When it predominates there is an increased flow, and it produces stone. The female has desire for the sex during the flow of the menses, which acts in them as the semen does in the male. These seven essential parts of the body (dhátu) are contained in seven organs called kollá, or their receptacles. The Blood retains all these parts in their proper state of health. Some Pandits believe that life is the blood, and others say that life is the sotwa, raja and tama gunas, with the five senses and the soul. Ozah is the essential part to the seven dhátu above enumerated which gives them strength. It is cooling, oily, of a reddish, or slightly yellow colour; is diffusible and transparent, and is the principal supporter of life. It is spread over all the body. If destroyed, the body will soon die. It is deranged by severe wounds, by the diminution of any the seven essential parts ; by the passions, anxiety, much labour, and hunger. If it is in a healthy state the body becomes firm, the proper functions of the organs are performed, a good colour is given to the body, the external and internal functions, and the organs of sense are retained in a healthly state. When deranged the person feels languid, with a loss of strength. The body feels heavy, swollen, and drousy, and its colour changes. If diminished, the person becomes thin, with fainting, delirium, and death.</p>
+<p>SECTION III.</p>
+<p>Excretions (Mala)</p>
+<p>Are the impurities of the seven essential parts, the dregs of the chyle is phlegm; of the blood, bile; of the flesh, the secretions of the ear, nose, &amp;c.; of the fat, perspiration; of the bone, the nails, and hair ; of the brain and marrow, the secretions from the eyes, &amp;c. The semen has no dregs or impurities, but others say that (Ozah), an oily transparent fluid, which is formed all over the body, is the essential part of life, and is its impurity. This is the strength of the body, and is principally situated in the thorax. Alvine evacuations are the superfluous part of the nutritious food, which form the feces; when diminished by dysentery, purgatives, or the like, pain is felt in the breast, and sides of the abdomen. When much increased it produces pain in the belly, with a gurgling noise. When in the proper quantity it keeps the body in a proper state; and it supports the air, and internal fire in a healthy condition.</p>
+<p>Urine is contained in the bladder, and keeps the parts moist. When diminished, pain is felt in the pelvis, and little urine is discharged. When much increased there is a frequent flow with pain in the pelvis, and swelling in the part. Perspiration retains the skin in a soft and moist state. If diminished, the pores of the skin are closed, the skin becomes dry, tough, and deranged in its action. For the removal of this state, oil is to be rubbed over the body with warmth and moisture. When the perspiration is increased there is a bad smell of the body with itching. Milk increases the size of the mammæ and is the food of the infant. When diminished, the mammæ become lessened, and little milk is secreted, and in these cases medicines which increase phlegm are to be used. When much increased the mammæ are enlarged, with a flow of the milk, and pain. These impurities will be diminished by much purging or vomiting; and also eating those substances in considerable quantities which diminish air, bile, &amp;c., will have this effect. One mola when constipated, diminishes the others. In like manner disagreeable food or melancholy; violent exercise, fasting, excess in venery, &amp;c., have the same effect. There is however no certain quantities as they vary in different individuals, according to their size, &amp;c. The increase or diminution of their fluids is therefore stated by comparison. When healthy, all the secretions and essential parts are supposed to be in a proper state; and it is the duty of the physician to restore them to their just quantity; if increased, they must be diminished; and if diminished increased. Others state that oily exudations, seminal fluids, blood, dandrif, urine, fæcis, earwax, nail-parings, phlegm, tears, concretions in the eyes and sweat, are the twelve impurities of the human frame." (Menu. p. 164. Ch. V. §. 135.)</p>
+<p>SECTION IV.</p>
+<p>Joints (Sandhi.) The joints are of two kinds the moveable (chala) and immoveable (sthira). Of the first kind are the joints of the extremities, jaw, and vertebræ. All the others belong to the second, or immoveable class. The moveable joints are :---</p>
+<p>The 4 toes, 3 in each mathbf{2}</p>
+<p>Large toe</p>
+<p>The foot, knee and hip, one each</p>
+<p>17 both 34</p>
+<p>In each leg</p>
+<p>Hand in like manner</p>
+<p>Joints of the extremities</p>
+<p>The Loins</p>
+<p>Spinal Column</p>
+<p>Thorax</p>
+<p>Breast</p>
+<p>Joints of the trunk</p>
+<p>Neck</p>
+<p>Throat</p>
+<p>Connection of vessels with the heart and organ of thirst</p>
+<p>(kloma)</p>
+<p>The roots of the teeth</p>
+<p>Pomum Adami</p>
+<p>Nose mathbf{2}</p>
+<p>Eyelids</p>
+<p>Jaws mathbf{2}</p>
+<p>Ears mathbf{2}</p>
+<p>Temples</p>
+<p>Cheeks mathbf{2}</p>
+<p>Above each eye-brows mathbf{2}</p>
+<p>Carried forward</p>
+<p>127</p>
+<p>Brought up</p>
+<p>Above each temples</p>
+<p>Head</p>
+<p>Crown of the head</p>
+<p>Joints above the neck</p>
+<p>Total</p>
+<p>210 There are eight forms of joints :---</p>
+<p>Kara, hinge joint as those of the fingers, toes, wrist, ankles, knees, elbows.</p>
+<p>Udukhala, as the ball and socket joint, shoulder, hip, teeth.</p>
+<p>Samudga. Like the instrument for cutting beetlenut; as the shoulder-blade, coxis, pubes, and innominata.</p>
+<p>Protara, as the neck, back.</p>
+<p>Tunnosebanee (sown as with thread), sutures of the skull, joinings of the illium, ischium, and pubes. f. Biosatunda, the joints of the lower jaw, which resemble a crows beak (coronoid process).</p>
+<p>Mundala (round) as of the orbits, throat (larynx) and thorax; in which the eyes, wind-pipe, bronchæ, and heart are situated.</p>
+<p>Sunkha burta in the ears, as the os hyoides.</p>
+<p>SECTION V.</p>
+<p>Ligaments, &amp;c. (Snáyu) * Ligaments bind together and strengthen the frame work of the bones, like the strips of ratan which are employed to bind the pieces of a boat together, so as to prevent the entrance of water, and to support heavy weights. These Ligaments are divided into those of the extremities, trunk, and head. In each toe there are 6 ligaments Soles, sides, and joints of the feet Leg Knee Thigh Hip-joint</p>
+<p>150 Opposite side 150 or 300</p>
+<p>150 The proximid extremities</p>
+<p>150 or 300</p>
+<p>Ligaments of the extremities</p>
+<p>600<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">8</a></sup></p>
+<p>600</p>
+<p>Brought forward</p>
+<p>Ligaments of the Trunk. In the Loins Back Chest Sides, 30 in each side</p>
+<p>230 Back of the Neck Head</p>
+<p>Number of Ligaments of the body</p>
+<p>900 There are four varieties of Ligaments.</p>
+<p>Protanobutee, long ligaments, as of the legs, feet, and joints.</p>
+<p>Britto, round ligaments and tendons, as of the penis, &amp;c.</p>
+<p>Prithu, thick ligaments and tendons; as along the sides, breast, back, and head.</p>
+<p>Susira, those with holes in them, as in amasia, pokasia, and bladder (bustee). The physician, by knowing exactly the situation of the external and internal ligaments, will be able to remove extraneous bodies which have penetrated far into their substance. Wounds of these Ligaments (and nerves) are most painful and dangerous.</p>
+<p>SECTION VI.</p>
+<p>Muscles (Pashee) Muscles cover, strengthen, and retain in their places, vessels tendons, bones, and joints. The size of the muscles differ according to their situation and</p>
+<p>They are :--- uses.</p>
+<p>Bahala, or broad and large.</p>
+<p>Peleba, small.</p>
+<p>Unu, narrow</p>
+<p>Sthulah, thick.</p>
+<p>Birta, round.</p>
+<p>Krussa, short.</p>
+<p>Sthera, hard.</p>
+<p>Mirdu, soft.</p>
+<p>Sluckno, smooth and shining : and,</p>
+<p>Korkasha, rough.</p>
+<p>They are as follows :---- In the two hands and feet</p>
+<p>400 Trunk Above the nape of the neck</p>
+<p>1st. In the extremities</p>
+<p>500 Each finger and toe 3 In front of the foot (tarsus) Above the foot (metatarsus) Under the ankles In the leg Knee Thigh Hip</p>
+<p>100 two feet 200 Two hands the same</p>
+<p>200</p>
+<p>2nd. In the Trunk</p>
+<p>400 Anus Penis Frenun of do. Testicles mathbf{2} Hips, 5 on each side Above the bladder Abdomen Umbiliacus Vertebral column Side Breast overline{7} Upper breast Place of life, and amasia Liver, spleen, and rectum, 2 each</p>
+<p>3rd. Muscles above the nape of the neck Nape of neck Jaws Throat and upper part of the chest Pallet Tongue mathbf{2} Lips Nose</p>
+<p>Carried over hat{2}1</p>
+<p>466</p>
+<p>Brought up mathbf{2} Eyes Cheeks Ears Forehead Head</p>
+<p>Above the neck and head</p>
+<p>500</p>
+<p>Total number of muscles Females have 20 more muscles, viz :-- Five in each mammæ Vagina, 2 external and 2 internal Uterus For conveying the semen and blood internally In these positions the muscles vary according to their actions. The muscles of the penis and testicles of the male are retained internally in the body of the female. Besides which there are spiral muscles like those of a shell ; the first circle being the vagina, the second the neck of the uterus, and the third its cavity. In the uterus is contained the fetus with the mouth of that organ turned downwards and shaped like that of a ruefish.</p>
+<p>SECTION VII.</p>
+<p>Vessels. The vessels are distinguished from each other by the names será_{n} damanee and srota. The appearance of these vessels is nearly the same ; but they differ from each other, by their actions. The navel is the origin of all the vessels, and the principal seat of the life (pran), as it is situated there in larger quantities than else-</p>
+<p>The navel may be said to resemble the root of a waterlily, where. from which the different vessels proceed to all parts of the body. The navel is thus the root of the vessels of all living animals*. It is surrounded by vessels like the central part of a wheel which receives spokes from the circumference. Among these, forty principal vessels are enumerated.</p>
+<p>Será are the vessels which convey blood, air, bile, and phlegm. * This idea is derived from the appearance of the vessels in their fetal state. The branches of these vessels are like those of the leaves of trees, which ascend, descend, and cross.</p>
+<p>They nourish the body as a garden is irrigated by a small brook. These vessels, as a river, distribute nourishment in their course, and keep the body flexible, and ready for action. Of the forty principal vessels, ten contain air, ten bile, ten phlegm, and ten blood. Each trunk is attached to its own receptacle dosa.</p>
+<p>They are of all sizes, and life is contained in different degrees in different vessels. The midling size contain principally air. The ten trunks of vessels which convey air are divided into</p>
+<p>175 branches.</p>
+<p>175</p>
+<p>Bile</p>
+<p>175</p>
+<p>Phlegm</p>
+<p>Blood attached to the spleen and liver</p>
+<p>175</p>
+<p>Total</p>
+<p>700 Air vessels have 25 branches in each lower extremity do. 25 in each upper do.</p>
+<p>100 The air vessels of the trunk are as follows :--- In the anus, penis, and buttocks Two sides Back Belly Breast Neck Two ears Tongue Nose Eyes</p>
+<p>Air vessels in the neck and head</p>
+<p>Number of air vessels</p>
+<p>175 The vessels that convey bile, phlegm, and blood are the same in number as those which convey air. But, in the eye, bile has ten, air has two instead of four; and in the ears two. The phlegm and blood have the same number. All vessels, therefore, are supposed to contain air, bile, phlegm, and blood, but in different proportions. When they contain more air, bile, phlegm, or blood, they are called air vessels, phlegm vessels, or blood vessels. The colour of air vessels is red, and air appears in them; those of bile are blue and hot, and those of phlegm are cool, of a whitish colour, thick, and their contents seem to remain at rest. If air circulates properly in its own vessels, the person will act properly, and the functions of the body will be performed in such a manner that the individual will enjoy health; his understanding will be good, and he will possess all the other good qualities of air. If deranged, various kinds of the disease of air, will be produced. If Bile is in a proper condition, the person will have a healthy appearance, his appetite good, the internal fire will be strong and healthy, and he will possess other good qualities. But if deranged, the diseases of bile will be produced. If Phlegm acts properly the skin will be smooth, the joints healthy, and the strength will be good, and he will have the other good qualities of phlegm. If deranged, it produces the peculiar class of diseases of phlegm. Blood. This fluid produces and nourishes all the other essential parts of the body. If the blood is in a healthy state, the persons colour remains good, the surface is sensible, and it produces the other good qualities of blood, and when deranged it developes the various diseases of blood. When the air vessels are alone deranged, disease is not produced, but when deranged, with an increased quantity of bile, and phlegm, disease is the consequence. By the state of the eight principal vessels the physician knows if the patient will die or live. There are two vessels in the hands, two in the feet, two in the throat, two in the temples, and two in the nose, which are thus to be examined. In the foot the vessel is behind the maleolus internus, and is in length two fingers breadth; in the hand it is three breadths of the fingers, in the neck two breadths of the finger, and in the nose two, at which the pulse is felt. The two vessels of the hand are however the principal; and if their contents flow naturally the person will live and do well. In these situations are the vessels containing the indications of life, and a sensible physician will examine them all, and if air flows naturally it will be favourable. If in any of these the semen is deranged in the vessel, and air flows naturally, the person will live, this air produces the pulse*. When the pulse is to be judged of, three fingers are to be put upon the vessel at the wrist; the<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">9</a></sup> first, next the hand, represents or indicates air or Brumha, the second bile, or Vishnu; and the third Phlegm, (Mahesur or Siva). Should air be deranged in the vessels, sometimes it will be cured by pressing, champooing, or opening the vessel; or by perspiration or friction. These remedies must always be employed. When air, bile, and phlegm are deranged, and increased in quantity, they do not remain in the same vessels, but pass into different channels, as into those of one of the other fluid. The vessels carrying principally blood, are very red; but are neither very hot nor cold. Some of these vessels may be opened, others cannot be opened with impunity. Should they be wounded. the person will die, or the part will be rendered imperfect in its actions. There are four vessels which should not be opened in each extremity :--- 1 Ijálá dára 2 Urbee</p>
+<p>} deep seated 1 Lohetaka There are in the trunk 136 vessels, of which 32 should not be opened; 4 are in the buttocks; 3 in each side of the spinal column; in the belly 4; and in the breast 14. Above the clavicles 50 are not to be opened. In the neck 16; in the jaw two on each side; 4 below the tongue, 4 near the nose, 1 in the soft palate, one on each side of the eyes, and one in each ear, one in each side of the forehead, two in the temples, two above it, one between the eyebrows; and six in the upper part of the head. It is stated in some books that there are innumerable vessels consisting of those of a large and very small size, which are like decayed leaves in which the interstices of the leaves have been removed. They are said to form 3frac{1}{2} cotees* of vessels, or 300 lacks of all sizes and figures. These all arise from the navel.</p>
+<p>Damanee vessels †. These include vessels and nerves ; by which the different functions of the body are performed.<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">10</a></sup></p>
+<p>There are 24 of these vessels, which for the most part proceed from the navel. There are 10 that proceed upwards, ten downwards, and two laterally. The upper ten perform the functions of hearing, touching, seeing, tasting, and smelling. They also perform breathing, gaping, sneezing, coughing, laughing, speaking, and crying ; when these vessels approach the heart, the ten are divided into three each, forming thirty branches. Two of these are divided into twelve, of which two convey air, two bile, two phlegm, two blood, and two chyle. Eight others perform hearing, seeing, tasting, smelling, two being allowed for each function. By two speech is performed, two make a noise, two produce sleep, two waking, two convey tears, two the milk of the female, and two in the male convey semen. These constitute the upper vessels.</p>
+<p>The actions of the ten lower vessels, situated under the navel, are to carry the air of the abdomen, for acting on the urine, dejections, semen, menses, and the like. They separate all these parts from each other; and by them the chyle is separated, and the body nourished, and retained in health. These ten vessels become thirty in the stomach (amasia) and intestines (pukasia); two of which convey air, two bile, two phlegm, two,blood, two chyle, two the solid, and two the fluid food, two for the urinary organs, and two for producing the semen, and two for conveying it externally, two for the menses, and by two the dejections are discharged. From these, numerous other branches proceed; the whole body being enveloped by the branches proceeding from the four lateral trunks. These are innumerable and terminate in open orifices on the surface, and convey perspiration, retain the body in a healthy state, and by their communications convey external applications into the system. By these vessels feeling is produced, and by them the oil or water is drawn into the system, and they cool, refresh, and clean it.</p>
+<p>Srotá (or canals). These vessels convey prana or vital air; the food (onna); water (uda); chyle (rusa); blood (rokta); fat of the flesh (mansha); urine (mutra); feces (purica); semen (sukra); and menses (artobo). From each of these numerous other vessels arise. Should the two vessels conveying life (prana) be wounded at the root; which is in the heart, the person screams, bends forward, becomes delirious, shakes, reels, swoons, and often dies.</p>
+<p>Should the two vessels conveying food, the root of which arises from the stomach be wounded, the symptoms will be flatulency, pain in the abdomen, loss of appetite, vomiting, thirst, blindness, and death. There are two vessels, which convey Chyle, the roots of which are in the breast. If wounded the body dries up, and the same effects are produced as when the vessels conveying life are wounded the person generally dies. There are two vessels for conveying blood, the roots of which are in the liver and spleen, and if they, or the roots of the other blood vessels are wounded, the person becomes of a pallid or gray colour, with fever ; much blood is lost, and the eyes become red. There are two vessels for conveying flesh, the roots of which are the veins (sira), and skin (twak), and the root of the vessels which convey blood which if wounded produce swelling, drying of the flesh, and enlargement of the vessels (sira) conveying blood (aneurism), and the person dies. For fat there are two vessels, the roots of which are in the sides and loins, and when wounded produce perspiration, coolness of the body, the palate dries, the body swells, and there is thirst. There are two vessels for conveying urine, the roots of which are in the bladder, and penis; and if wounded the bladder is distended by the collection of urine, and the penis swells. There are two organs for containing dejections, one of which arises from Pakwasaya, and the other forms the anus. If wounded costiveness (ánáha), and a bad smell are produced, and the intestines swell, or become knotted. The semen has two canals the roots of which are in the breast; und two from the testicles. If wounded they produce impotency, and the semen is discharged very slowly, and is mixed with blood. The menses have two canals, the roots of which are the uterus, and the damanee vessels, which convey the menses. When wounded, they produce barrenness, and the menses cease.</p>
+<p>SECTION VIII.</p>
+<p>Cellular tissue, and fascia of the Body (kalá). The cellular tissue connects, and surrounds, the different parts of the body, and separates the seven essential parts from each other. The tissues which thus retain the different parts of the body together are of seven kinds :---- Ist. Mangsadhará * is situated between the muscles, and in which the vessels (rugs) pass, and divide into branches, to nourish the neighbouring parts, as the lily rises from the ground, and receives its nourishment from the water and earth.</p>
+<p>* From mángsa, flesh, and dhara surrounds. 2nd. Raktadhara * in which the blood is contained, in the spleen and the liver. They retain the blood, as the juice of trees is retained, and is discharged when cut into. 3rd. Medodhara † is the organ in which all the fat is retained, the chief place of which is in the abdomen (the omentum). When the fat is contained in the bones it is called majá. 4th. Sleshmadhara 1 which forms the bags containing the phlegm ; With which the joints are lubricated, and rendered supple; as oil is applied for the movement of wheels. 5th. Purishadhara, in which the dejections are retained in the abdomen, it is attached to the pakavása, and is situated between the liver and the intestines. 6th. Pittadhara, or organ which receives from the stomach the four kinds of food, taken by sucking, dividing with the teeth, drinking, and licking. These kinds of food are digested by the heat of the bile (pittateja). 7th. Sukradhara retains the semen, which is dispersed over all the body with other fluids, in the same manner as milk contains butter, or the juice of sugar cane, sugar-candy. The principal seat of the semen, is two fingers breadth on each sides the neck of the bladder; and the semen passes along the urinary passages, and is discharged in a state of pleasure.</p>
+<p>SECTION IX.</p>
+<p>Organs or Receptacles (ásaya.) There are seven of these receptacles, with an additional three in the female. They retain the Humours of the body in their respective situations ; such as air, bile, and phlegm, blood, chyle, chyme, urine, and feces. The receptacle of the blood is the heart; under which the organ of phlegm is situated. Still lower down (distid) is situated the stomach (ámásaya) between the breast and navel. Under which is the (pittásaya), receptacle of bile; below which is the receptacle of air (pavanásaya), or place for the excretions S; and below that is the receptacle of urine (vasti or bladder). The female has three more receptacles; the uterus, and two receptacles for milk, or the mammæ.<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">11</a></sup></p>
+<p>SECTION X.</p>
+<p>Orifices of the Body. (Bahisrota.) There are nine orifices in the body of the male ; the mouth, two nostrils, two ears, two eyes, the anus, and the urethra. Females have the orifices of the two mammæ, and the vagina, more than those of the male.</p>
+<p>SECTION XI.</p>
+<p>Skin. (Twak). The skin is said to be in a state of health when it is soft, and has much hair. The skin consists of seven layers, or membranes ; as milk when boiled, forms a coating like that of the skin. The skin gives the seven different kinds of colour to the body. 1st. Avabháshini (cuticle) this is the external layer, and is transparent. Its thickness is about the eighteenth part of a grain of rice. 2nd. Lohitá is the sixteenth part of a grain of rice in thickness. 3rd. Swetá is a membrane of a white colour, and is the thickness of the twelth part of a grain of rice. 4th. Támrá is of a copper colour, the thickness of an eighth part of a grain of rice. 5th. Vediní is the sensible part, and is the thickness of the fifth part of a grain of rice. 6th. Rohini is the thickness of a grain of rice. These membranes are not found in the head or fingers, but are distinguishable when there is much flesh in the part examined, as the belly, extremities, &amp;c. 7th. Mángsadhara. These parts of the body are innumerable, and retain the muscles in their places.</p>
+<p>SECTION XII.</p>
+<p>Supplimentary Parts. Principal tendons (kandará) are sixteen in Number :--- To each foot two Do hands Neck, and front of the body Back</p>
+<p>Carried up From the tendons of the extremities the nails proceed. Those of the neck bind it to the trunk, and it is a tendon which extends to form the penis. The back and buttocks are bound together by mere tendons; which pass down and form the testicles. There are also 16 Jála (like a net) and are formed of vessels, &amp;c., which strengthen, and bind the joints; and six kurcha which form bundles of parts. Sebani (sowing or sutors), there are five sutors in the head, one in the frenum of the tongue, and one in the frenum of the Penis.</p>
+<p>SECTION XIII.</p>
+<p>Dissection of the Human Body. All the Rishis are said to have recommended the dissection of the human body, as proper and necessary. Menu, the great legislator, and the one most respected by the Hindu sages, says (85) "one who has touched a corpse, is made pure by bathing"; and again (77) "should a Brahman touch a fresh human bone he is purified by bathing; and if it be dry by stroking a cow, or by looking at the sun, having sprinkled his mouth duly with water." Charaka, one of the munis, and Physicians say, that a practitioner should know all the parts of the body, both external and internal, and their relative positions with regard to each other. Without such a knowledge he cannot be a proper practitioner.</p>
+<p>Susruta, a Rishí of the highest rank, says that a jogí (a holy man) should dissect, in order that he may know the different parts of the human body; and a surgeon and physician should not only know the external appearances, but internal structure of the body; in order to possess an intimate knowledge of the diseases to which it is liable, and to perform surgical operations so as to avoid the vital parts. It is by combining a knowledge of books with practical dissection, that the practitioner will alone attain an intimate knowledge of the subject of his profession.</p>
+<p>The body which is to be examined by dissection should be that of a person who had neither been destroyed by poison, nor had died of a long disease, as the structure of the body will be altered by the deleterious substance taken, or destroyed by the ravages of disease. In like manner the person should not have been very old, and all the members should be in a perfect state.</p>
+<p>When a proper body for the purpose has been selected, the dejections are to be removed, the body washed, and placed in a frame work of wood, properly secured, by means of grass, hemp, or the like. The body is then to be placed in still water, in a situation in which it will not be destroyed by birds, fishes, or animals. It is to remain for seven days in the water, when it will have become putrid. It is then to be removed to a convenient situation, and with a brush, made of reeds, hair, or bamboo-bark, the body is to be rubbed so as, by degrees, to exhibit the skin, flesh, &amp;c., which are each in their turn to be observed before being removed. In this manner the different corporial parts of the body already enumerated will be exhibited; but the life of the body is too etherial to be distinguished by this process, and its properties must therefore be learned with the assistance of the explanations of holy medical practitioners, and prayers offered up to God, by which, conjoined with the exercise of the reasoning and understanding faculties, conviction will be certain.</p>
+<p>CHAPTER V.</p>
+<p>Vital Parts (Marma). The description of these parts, and the consequences of their being wounded, afford a convincing proof of the great practical experience of the Hindu writers. The advantages of having a good and attentive medical attendant, compared with that of an ignorant one, is emphatically declared to be as great as the difference of the individual, being restored from weakness and deformity, or even from death after much suffering to perfect health. In Susruta the dangerous parts are all named and described; and the necessity of avoiding them in operations pointed out. The consequence of wounds near the great toe in causing tetanus; in the palm of the hand, in producing such a degree of hemorrhage as will require amputation of the arm ; of the effects of wounds of the testicle and groin, and of the fractured bones of the head and breast, which are tobe raised or removed, &amp;c., are all stated in this practica lwork. There are five kinds of Vital parts :-- Flesh has (mángsa marma) Vessels (sira marma) have Nerves and Ligaments (snáyu marma). Bones (ostí marma) Joints (sandhí marma)</p>
+<p>Carried up</p>
+<p>Brought forward The following are the varieties of vital parts :---- Flesh has Vessels Tendons, nerves, and ligaments Bone Joints</p>
+<p>Varieties of vital parts of the body.</p>
+<p>107 These parts are also divided as follows :--- In each leg there are 11, in both In each arm In the abdomen (udara) there are 3, and in the thorax 9 In the back there are Above the trunk</p>
+<p>107.</p>
+<p>Vital parts of the distid extremities.</p>
+<p>Kipra. The space between the great toes, and the one next it, if wounded or bruised, the person will die with tetanus.</p>
+<p>Hence a bite of a serpent is very dangerous in this part.</p>
+<p>Talahridaya. Under and behind the 4th and 5th toe. wounded death will be produced with great suffering.</p>
+<p>Kurcha, above the Kipra, and on each side of it. If wounded there will be an unsteadiness of the foot.</p>
+<p>Kurchasira, under the ankles, it will produce pain and swelling.</p>
+<p>Gulpha, the ankle joint, which produces pain, and the joint becomes stiff, and the person lame.</p>
+<p>Indrabasti, along the anterior and posterior part of the leg. If blood flows largely, the person will die.</p>
+<p>Janu, or vital part in the knee. When hurt, it will produce lameness.</p>
+<p>A'ni Marma. Three fingers in size above the knee. When wounded it will be followed by much swelling and stiffness of the joint.</p>
+<p>Urbi, middle of the thigh. If wounded much hemorrhage will follow, with death. 10. Lohitaka, a little above the last, and below the groin. When wounded, from the great hemorrhage, paralysis of that side will occur.</p>
+<p>Vitapa. If the part between the testicles and groin be wounded, the person will become powerless with a loss of semen. Both upper extremities have the same vital parts as the lower, differing only slightly from each other.</p>
+<p>Vital parts of the Trunk.</p>
+<p>Guda. If that in the anus be hurt, it will soon kill the person.</p>
+<p>Basti, or urinary bladder, if wounded the person will soon die, excepting after the extraction of the stone. If one side be wounded, a fistula will form, but the person will not die.</p>
+<p>Should the vital parts in both sides be wounded, the person will die.</p>
+<p>Nábhí, between amasia and Pukasia, when wounded where the vessels originate, the person will die.</p>
+<p>Hridaya or heart, which is between the two breasts within the thorax. If wounded the person will soon die.</p>
+<p>Stanamula is in two parts, situated below the breast; and is two fingers breadth in size. If wounded death will be produced by the severe cough, and asthma thus produced.</p>
+<p>Stanarohita, above the breast two fingers breadth, if wounded severe cough and asthma will take place, by the visera being filled up with blood.</p>
+<p>Apalápa, in the axilla. When wounded under the axilla, a great discharge of blood and pus will precede death.</p>
+<p>Vital parts of the Back. Should the loins on each side of the back (Koteekotorna) be wounded above the sacrum, from the blood lost, the person will become of a yellow or bad colour, and die.</p>
+<p>Apastamba. The two vessels which convey bayu in the chest. If wounded cough and asthma will produce death.</p>
+<p>Kakundara. The side of the spine near the buttocks when wounded is followed by a loss of feeling, and the person cannot move the inferior parts of the body, which become paralized.</p>
+<p>Nitamba. When the sensible parts of the two buttocks have been wounded, the lower limb shrinks up, and becomes weakened, and the person dies.</p>
+<p>Parswasandú is situated on each side of the trunk and lower part of the abdomen (iliac region); when wounded the person will die, from the flow of blood from the organs.</p>
+<p>Vrihati, on each side of the spine, near the breast; the man if wounded there, will die from the great hemorrhage.</p>
+<p>Angsafalaka, at the upper part of the spinal column, when wounded, the arm becomes insensible, immoveable, and dries up.</p>
+<p>Angsa. If the shoulder joint be wounded it disables the arm.</p>
+<p>Vital parts above the trunk. There are 37 vital parts above the trunk ; of which two are on each side of the trachea.</p>
+<p>There are four vessels called neela (blue) and two (manya); which if wounded or bruised the person cannot speak, or the voice becomes changed, and he loses his taste.</p>
+<p>Sira Matrika, on each side of the neck, there are two vessels; if wounded the person will soon die.</p>
+<p>Krikatika, or the joint between the head and neck, if wounded, the head is always in motion.</p>
+<p>Bidura, under the lobe of the ear, if wounded the person becomes deaf.</p>
+<p>Fana, should the inside of the two nostrils be wounded, he cannot smell. 6. Apanga, below the extremities or above the eyebrows, if diseased or wounded the person will become blind. 7. Abarta, above the eyebrows, if wounded, they produce blindness, and diseases of the eye.</p>
+<p>Sangkha, the temples, if wounded the person will soon die.</p>
+<p>Utkhapa, above the temples, if wounded, the individual will live as long as the instrument is in the wound, but if removed he will die. Should it be allowed to remain, and medicine be given to discharge the instrument it may drop out of the wound, and the person may live.</p>
+<p>Sthapaní. Between the eyebrows, the same effects will be produced as in the last case.</p>
+<p>Simanta, the five joints of the head, if wounded, will produce fear, insensibility, madness, and death.</p>
+<p>Sringataka, should the vessels at the union of the eyes, nose, ears, and tongue be wounded, the person will soon die. 13. Adhipati, inside of the upper part of the head, at the passage of the vessel along the bone (lateral sinus) wounds will soon destroy the person. In operations, sensible parts are to be avoided and a surgeon and Physician should know all these parts.</p>
+<p>When a member is cut off, the parts contract, and less blood will often flow; but if wounded in a vital part it will generally cause death, by the number of vessels that are divided, while the deranged air produces much pain. The person dies in such cases, as a tree will die if the roots be divided. Hence if the vital parts be wounded, as in the palm of the hand, the arm is to be amputated to save the individual's life. Should a person live after such injuries, the parts will be left in a state of weakness, and his recovery will depend entirely upon the skill of his medical attendant. If a bone of the head or breast be broken, it is to be raised or removed by the assistance of instruments. Wounds of the legs or arms will not be fatal, if the vital parts have escaped. In these vital parts the qualities of the moon, air, strength (tej), and raja, satwa, and tama gun, and also life (Jívátmá) are retained in considerable quantities. Hence, the fatal effects which usually occur from injuries of these parts. The senses become imperfect or destroyed, the understanding becomes changed, and various kinds of pain are produced in such wounds, followed by death. When the fatal termination of wounds of vital parts is prevented at the time of the injury, death will be produced, some days after, with much suffering and weakness. In those situations, where injuries do not produce fatal consequences, but an imperfect action of the part, they are cured by the skill and care of the surgeon. By wounds in such situations death is produced on the instrument being withdrawn, by the escape of air (váyu), &amp;c. If wounded near a vital part, and there is a bad surgeon, the person will become a cripple. There are five varieties, or degrees, of vital parts.</p>
+<p>In one variety the person when wounded dies quickly, of which there are 19; another in a few days, of which there are 33; one when an external substance enters, it produces a fatal effect, as soon as it is withdrawn, there are 3 such parts; another kind produces lameness, 44 are of this kind ; another produces only pain, of which there are 8. When any of these parts are injured, it destroys the individual, from the portion of life it contains. Those that produce death suddenly, have the quality of fire and, like it, quickly destroy. The kind that destroy life only on the instrument being withdrawn, which had inflicted the wound, is in consequence of the part having the qualities of air (vayu): In this case, the external instrument closes up the air, &amp;c. ; and as soon as it is removed they escape, and the person dies. That which produces pain and lameness has the qualities of the moon ; as it is cool, and steady, and retains life. That which produces pain has the quality of fire and air; by increasing which, the pain is produced. Some Pundits suppose that pain is produced by the injury of the five elements. When the five varieties of sensible parts, the vessels, &amp;c., are wounded; the effect is increased by the number, and the person dies. If only four are wounded, he will live a few days. When three are wounded, and the instruments removed, the person will die soon after its extraction. If two are injured, an imperfect action of the part will be the consequence; and if only one be injured, there will only be pain. These four varieties of vessels are generally contained in sensible parts; and retain the body in a healthy state : but if the sensible parts are wounded, the air is increased ; it passes through the four species of vessels, produces much pain, and causes fainting, and death. Should an external substance be required to be withdrawn from a wound, the surgeon must first carefully observe the sensible parts, and then remove the instrument. If the vital parts are wounded towards their centre it will produce death in a few days; and it will produce an imperfect action of the part, when</p>
+<p>Those vital parts which produce death wounded on one side. on the instrument being discharged, when wounded near the edge, will give much pain.</p>
+<p>The other parts give much pain when wounded directly; but will produce little pain if wounded on one side. The same symptoms and consequences will take place should the parts be lacerated, crushed, or burnt, as when wounded with a cutting instrument,</p>
+<p>CHAPTER VI.</p>
+<p>Spiritual part of the body. Life (Prána) consists in the combination of the soul (bhútátmá purusha, jívátmá); the mind (manah); the five senses (Indriva); and the three qualities of goodness, passion, and inertness, (Satwa, Raja, and Tama) The soul (purusha) is a shadow or emanation from God (Paramátmá, Ishwar), the eternal, who is without beginning or end, is invisible, immortal, and is only known by reflection. When it bedews the five elements it produces the living body, and becomes by its actions evident. It is liable to decrease, and is influenced by medicine. There is no difference between the human soul and the soul of the world ; this being only the exterior and condescending manifestation of God, while the human soul is its reflection into itself, and its elevation above itself is the Divine soul. The presence of the soul is necessary to animate the body ; is full of knowledge and happiness, and is possessed of judgment. It produces waking and sleeping ; and combined with mind is like a coachman who directs the senses, and regulates the body, suffering from its wickedness, or enjoying its beatitude. The soul is always in a state of purity, when separated from the body; but neither acts usefully, nor otherwise, useless when united with mind, and the female energy (prakriti). When the soul enters the embryo it forms the knowledge (vidyá), and ignorance (avidyá), wickedness, &amp;c., of that individual. In some medical works the soul is represented to exist in beasts, animals, and demigods according to its conduct in former states of existence. When the soul (Jívátmá) has bedewed the body with its twenty four qualities, it performs all the corporeal functions, and sensible actions; as vision, hearing, touch, &amp;c.; and by it we speak and act. If it acts on good works, the person will be good, and his soul will go to heaven after death. When the soul is united with the mind (manah); it produces desire, activity, enmity, happiness, grief, misery, intelligence, exertion, judgment, memory, dexterity, and useful knowledge. It produces expiration and inspiration, closing and opening the eyelids, understanding, reflection, consideration, memory.</p>
+<p>the exercise of the arts, and performs the action of the senses. The mind (manah) is a quality or power of the soul by which the person thinks and reasons. It is incomprehensible, and is known by its actions through those of the senses. As it is single only, one sense can act at the same time, as it requires the presence of the mind for the comprehension of any thing, and the understanding with ideas of its own operations. The mind is chiefly situated in the head, between the eyebrows; others suppose that it is in the heart, and resembles the light of a lamp, by which the person knows, sees, hears, tastes, and moves. It proceeds from itself, as the silk worm weaves its thread from itself, and forms its own house, which it regulates, and in which the different qualities (guns) are produced. When disposed to separate from the body it is drawn back by these qualities, as a loadstone retains a piece of iron, by their mutual influences ; in which situation it remains immoveable. (Tantra). Some Pundits say that the soul (Jívátmá?) and the mind (manah), are the same essence; as there can be no soul without mind, nor mind without the soul. The five elements form the five organs of sense, (Indriya) as the nose, ears, &amp;c.; the five objects of sense (Indrivártha), as sound smell, &amp;c. ; and the five perceptive judgments. Above these is placed the mind, which is incomprehensible by them, and is alone rendered evident: through the action of the senses. These are deranged by too great or too little exercise, while moderate exercise retains them in good health. From these remarks it appears that the soul, the emanation from the deity, united with the mind and senses, perform all the vitalactions of the body. The body, mind, and soul are considered, therefore, as the three pillars which support the living system.</p>
+<p>CHAPTER. VII.</p>
+<p>Nature of Temperaments. The opinion of the Hindus as to the formation, and condition of the world, afforded a natural means of explaining the temperaments, or peculiar qualities, of the body. The predominance of one or more of the humours ; and the qualities of goodness, passion, and inertness, explained the peculiarities of habit, and character; and, as more shades were observed, in these the simple excess of one or more of these agents, were explained by their peculiar mixtures which produced the dispositions of the Gods, sages, demons, and the lower animals. The latter being only supposed to be inferior states of the animal body, which in a higher condition form man.</p>
+<p>These explain the theory of the temperaments found in Hindu Medical works. At the time of the mixture of semen and female blood whatever humour, whether air, bile, and phelgm, is in excess produces that particular temperament. Hence there are seven temperaments, one being produced by an excess of air, another of bile, and a third of phlegm; a fourth, fifth, and sixth, from an excess of two of these humours; and a seventh temperament is produced by an excess of. three humours, air, bile and phlegm.</p>
+<p>When air is in excess the person is not inclined to sleep, or to become warm. His disposition is bad, and he becomes a thief; is proud, and has no honor ; is always singing and dancing ; his hands and feet split, his hair and nails are dry, and he is always angry and boisterous. He speaks untruths, he is always grinding his teeth and biting his nails, he is always impatient, is not a firm friend, is changeable, and forgets good actions. His body is slender and dry, he always walks fast, is always in motion, and his eyes are always rolling. He dreams that he is flying about the air, friends are few and his riches of little value. Such persons as have an excess of air have the disposition of the goat, jackall, hare, camel, dog, vulture. crow, and ass.</p>
+<p>2nd. A person with an excess of bile perspires much, and he has a bad smell. His skin is of a yellowish colour, his flesh is soft; his nails, eyes, pallet, tongue, lips, and the palms of his hands, and soles of his feet are of a copper colour ; his fortune is bad, and his hair becomes soon gray, the upper part of his head bald, and his skin wrinkled as if by age. He eats much, and dislikes warm articles of food, is soon angry, and is as soon pacified, is of moderate strength, and does not live long. His memory is good, he is a good man of business, and speaks accurately, and to the purpose. His appearance is fine, and in company he excells in speaking. He dreams of gold, and yellow flowers, fire, lightning and falling meteors, dislikes saluting a person, and is angry at others not doing so, is never content, &amp;c. His disposition resembles serpents, owls, cats, monkies, tigers, and bears. 3rd. Phlegm in excess produces a light greenish or blue colour of the body. The person's fortune is propitious, he is pleasant to look on and handsome, likes sweet things, is grateful, constant, just, and forgiving, and is not covetous, is strong and understands with difficulty, and is an implacable enemy. His eyes are white, his hair is fine, black, and waving. He is wealthy, and his voice is strong and loud. He dreams of lilies, geese, and large fine tanks.</p>
+<p>The angles of his eyes are red, his colour pleasing, and his members are well formed. His regard mild, his disposition is very good (satwaguna), and he is charitable. He is active, honors respectable persons, and is kind to them; and knows the sciences. retains his friend, and health remains constant; he is careful, but gives much. He is of the nature of Bramhá, Indra, Shiva, and Varuna; of lions, horses, elephants, cows, and bulls, and of the bird upon which Vishnu rides (Garura) (something between a man, and æ bird like a goose). When two or three humours are in excess, they are known by the combination of the two or three classes of symptoms. Some suppose that the disposition is derived from the elements of the body. In this case air, fire, and water resemble the temperments of air, bile, and phlegm ; and the temperament of earth produces a large and strong body, and the person can suffer much. When there is an excess of pure ether the man is holy, lives long, and the external openings of the body are large. The disposition of individuals are either satwa, raja, or tama; that is good, passionate, or inert. When the qualities of the Gods predominate in the embryo, the following will be the indications. When the qualities of the God Bramhá predominates in the body, the person will remain clean, religious, and learned in the Vedas ; is charitable, hospitable, performs ceremonies, and prays to his Guru. If the quality of Indra be in excess in the body at conception; the individual will be great, magestic, and powerful, and employs many dependants. If the qualities of neptune (Varuna) be in excess he is always desirous of cool things, is patient under suffering, is of a yellowish colour, and his hair is like that of a lion. He speaks pleasantly or kindly. The qualities of the God of riches (Kuvera) predominating, the person will be a peace maker, have much wealth, have many children, will be careful, rich, and fond of collecting wealth. With the disposition of the God of music (Ganddharva) predominates, the person will have a desire for good smelling things, and flowers, and will be always wishing to dance, sing, and play. The disposition of the angel of death (Yama), or judge after death, are as follows : The person acts agreeable to orders, and acts properly, has no fear, has memory, is always clear, is not angry, is not ignorant, has no hatred. The person with a disposition of the sages (Rishis) is always pronouncing the names of the Gods; follows the orders of the shastres, and always remains pure and prays frequently. He has much knowledge, especially of the arts. When the Satwa gun predominates in the embryo, the individual will possess these qualities.</p>
+<p>The bad in disposition are those in whom the qualities of the demons (Asuras) predominate. These persons will be very rich, and inspire terror; they are great warriors, fierce, and always inclined to oppress people. The eat once a day, and require good things and never perform the usual ceremonies, on such occasions.</p>
+<p>With the qualities of Serpents, such persons are always hot, are jugglers, fearful, fierce, forget persons, and do not act fairly.</p>
+<p>Birds. A person with this disposition is not inclined to change his work ; indulges in lust, is always eating, angry, and restless.</p>
+<p>Rakhyasa or Giants. Such a person is constant to one work, he produces fear, and calumniates, acts unfairly to others, and has much pride. Pihsách or devil. The person always wants to eat the fragments of others meals, is of a hot disposition ; rejoices in wickedness, is courageous, and has no shame. Preta (demon). His disposition is difficult to discover. The person is always lazy, and always wishing to act improperly, is covetous, and is not generous. The above six disposition have much passion. Persons with much of the qualities of Beasts (Pashu gana), have a bad memory and act badly ; they are always dreaming that they are with women ; do not work themselves, and entice others from work. One with the disposition of Fish is always changing, has no sense, is always fearful, always wants water, and will injure others. Men having the disposition of Trees, always wish to remain in one place, are always eating, will not work. A physician is to notice such dispositions, and in his practice to act so as to remove an excess, or increase a deficiency.</p>
+<p>CHAPTER VIII.</p>
+<p>Ages. There are three ages, childhood (Bálya), manhood (madhya), and decrepitude (várddhakya). Ist. childhood extends to the 15th year. and is distinguished by three stages :--- a. Period of suckling to 1 year. b. The period in which milk and rice are the food; which extends to the second year. c. When the food is rice; which extends from the 3rd to the 15th year, during which time Phlegm is in excess. 2nd. Manhood (madhya) extends from the 16th to the 70th year; and is divided into four periods.</p>
+<p>Vriddhi or growth, which extends from the 16th to the 20th year.</p>
+<p>Jauvana. From the 20th to the 30th year.</p>
+<p>Sampúmatá, from the 30th to the 40th year; when all the humours, senses, strength, (bala) are in their full developement. d. Háni, from the 40th to the 70th year; when all the powers of the organs are gradually diminishing. Bile is at this period in excess. 3rd.</p>
+<p>Decrepitude (Várddhakya) extends from the 70th year till the person's death ; during which the humours, senses, strength, and animation diminish daily. The muscles become soft, and flaccid, the hair turns gray, and falls off, the body becomes bent, and the person is afflicted with coughing, asthma, and other such diseases. He cannot perform any work ; and other signs of decrepitude appear; like an old house in the rainy season with many props. In this period of life, air is in excess, and nervous diseases prevail. It is supposed the male at 25, and the female at 16 years of age, arrive at their perfection in figure and strength. In youth and in old age, the application of fire, caustics (actual and potential cauteries), blisters, &amp;c., and the use of strong purgatives are to be avoided; or when required they are to be administered in a weaker form than usual, and administered by degrees. There are likewise fat, thin, and middle sized individuals. In the first the humours are to be diminished ; in the second increased ; and in the third the humours are to be preserved in the same state. Some of these thin persons are strong, and fat individuals weak. Among all the principles of our treatment the strength of the person should first be observed ; as without it, the administration of many medicines, and the performance of operations is improper.</p>
+<p>CHAPTER IX.</p>
+<p>On death (Mrityu) Death is the separation of the soul from the body; of which there are one hundred and one ways in which a person may die; one of which at the time appointed, is natural death, which takes place about the hundredth year of age; the others are accidental, which occur from numerous causes, as bad living, intemperance, poisons, fire, lightning, drowning, sin, &amp;c.; these are to be guarded against by care, medicines, and prayers. Man is like a coachman driving his own carriage; if this be well made, and if he continue to drive -cautiously, it will go a long time; but, if he drives it upon bad roads, the wheels will get injured, and the carriage will be soon worn out. Should he indulge too much in the gratification of the senses, he will die like a deer, which is supposed to be deluded to its destruction by the sweet sounds of the lute which the hunters use ; should he indulge in lust, like the Elephant ; in sight, like the butterfly in approaching the lamp; in smell, like the bee which is inclosed and crushed in the flower, which has attracted it by its smell; in taste, like the fish by the fisherman's hook: So beware of indulging too much in any of the pleasures of sense, else it will lead, in like manner, to your destruction ! Death is always near; and when it occurs, nothing but the sins and virtuous actions which have been performed, accompany the soul*. "When a person leaves his corpse, like a log or a lump of clay, on the ground, his kindred retire with averted faces ; but his virtue accompanies his soul. Continually, therefore, let him collect virtue. for the sake of securing an inseparable companion with which he may traverse a gloom, how hard to be traversed ! For, in his passage to the next world, neither his father nor his mother, nor his wife, nor his son, nor his kinsmen, will remain in his company: his virtue alone will adhere to him. Single is each man born; single he dies; single he receives the reward of his good, and single the punishment of his evil deeds t." The wise and foolish, the great in rank, the low in condition, all die in the same way. As a rich man has more foresight than the poor and ignorant, so the former is more anxious about his death, which must happen to all; but it is the holy man who has least dread of its occurrence, as being more prepared than others for the necessary change. After death, the body is like a house without a tenant; and the five elements slowly separate and join their like; the atoms of earth join the earth, the watery mix with water, &amp;c. Death is therefore called in Sanscrit Panchatwa, or separation and passage to the five elements. To promote this separation of the elements after death. which would be defiled if buried, and to purify them in their passage from the body, so as to enable the earth, air, fire, water, and ether, of which the body is composed, to join the mass of the same elements which compose the world, the bodies of Hindus are burnt. "What then dies? not the body, for it only changes its form; and certainly not the soul! Why then regret the death of relations and friends, if they have passed through life with propriety ! such grief is indeed natural, for it is universal, but it is the offspring of our igorance and our selfishness. As the body is continually changing in its progress through life, so death is merely one of these changes. The body is frail, but the soul is incorruptible. Some say that an infant is born, that a person<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">12</a></sup> is dead ; that this one is the murderer, and that body the murdered but these are foolish exclamations ! The body is alone destroyed, not the soul ; as it only changes its position, like a person who casts off his worn-out garments. Cutting instruments may wound him, water may purify him, and air may dry him up, but the soul remains always the same. Those who are born must die, and whoever dies must be born again; and as the elements were invisible and separated, before the formation of the body, in like manner they are again separated and dispersed upon its dissolution. At the moment of death the material elements of the body separate, and the vital soul, which has an invisible body (linga sharira), resembles the form of the body it had inhabited, and retains the organs of sense and of action. On separating from one, it joins itself to another, and according to the actions the person had performed in his former state of existence, so will be his future condition. As a seed of an inferior or superior order, so will the plant be; thus may the soul animate a man who will grow old in a deformed and diseased body; with a mind wicked and miserable. This union of the liberated soul, and its juncture with the seed of another body, takes place immediately ; as a leech on leaving one piece of grass, must immediately attach itself to another.</p>
+<p>Thus that immutable Power, by acting and reposing alternately, revivifies and destroys, in eternal succession, this whole assemblage of immoveable and locomotive creatures.</p>
+<p>Beatitude is to be obtained by the coercion of the members, by abstaining from hurting and afflicting, or giving pain to sentient creatures ; when the individual becomes fit for immortality." Menu. § 60. When the vital soul has been purified by the good deeds which have occurred in the body, it is absorbed into that supreme essence. the divine soul of all beings, which withdraws his energy, and placidly slumbers. Menu adds-"" Let him not wish for death let him not wish for life ; let him expect his appointed time, as a hired servant expects his wages." (Chap. VI. § 45, page 178).</p>
+<p><em>Scan pages 62–114 of the <a href="https://archive.org/details/commentaryonhind00wise">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p69-1">
+<p>Nine Calender months seem necessary for the perfection of the fetus; that is 39 weeks or 273 days from conception. The Hindu Shastres allow ten calender months or 300 days.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Váyu from Va, to go, was first formed.
+† Petu, from Tapah, hot ; from which the heat of the Body is derived. t Kofa, siliso; from siliso, to embrace.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>This ingenious theory which has been so frequently renewed, andwas for so many ages universally believed, seems to have been derivedfrom the Hindus; from whom it was adopted by the Egyptian andGrecian Priesthood. It i of the Body.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Sesamoid bones are not counted. Cartilages between ster-&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>in&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-2">
+<p>Cartilages num and clavicle .....</p>
+<p>mathbf{2} Enciformed Cartilage ...</p>
+<p>each.</p>
+<p>tubercles and</p>
+<p>the transverse Sternal Cartilages .....</p>
+<p>processes of</p>
+<p>vertebræ..... J Cartilages, tubercles, &amp;c.</p>
+<p>Pelvis. Coccyges .....</p>
+<p>Coccyges ..... Sacrum .....</p>
+<p>Sacrum, ..... Annominata .....</p>
+<p>Annominata .....</p>
+<p>117</p>
+<p>Bones of the trunk ..... Bones of the trunk .....</p>
+<p>117</p>
+<p>Number of Bones in the Number of Bones in the</p>
+<p>300</p>
+<p>300 There are five varieties of bones :--- 1. Flat Bones, kapalá; as of the knee, hip, shoulder, cheek, palet, temple, and head. 2. Teeth, Ruchaka.&#160;<a class="footnote-backref" href="#fnref:p85-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-3">
+<p>Charaka says there are 32 alveolar bones, and 30 teeth. † Charaka says 25, with 24 ribs.&#160;<a class="footnote-backref" href="#fnref:p85-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>This includes nerves which are not considered separately.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Physicians feel the pulse at the wrist, ankles, temples; and sometimes at the nose, or neck.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>One cotee is equal to one hundred lacks. † A tubular vessel of the body, as a vein, nerve, &amp;c. Other shastressay that they proceed from the turtle situated in the navel with four legs; ten vessels from the proximid extremity, ten from the lower, two from the mouth, and two from the anus (Tantra).&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Rakta blood, and dhara retains. Meda fat, and dhara retains. Maja brain, saroia marrow.
+Sleshma phlegm, and dhara retain. [Skt.] Charaka divides these into large and small intestines, and gives each a name.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>" A mansion infested by age and by sorrow, the seat of maladies, harrassed with pains, haunted with the qualities of darkness, and incapable of standing long; such a mansion of the vital soul let its occupier alwayscheerfully quit” Menu, Ch. vi [Skt.] 77 p. 183. cheerfully quit” Menu, Ch. vi [Skt.] 77 p. 183.
+† Menu Chap. IV [Skt.] 239, 240, 241, 243. The same idea is thus ex-
+pressed in another sanscrit work. “The wise man meditates on the ac-
+quisition of knowledge and riches, as if no and cultivates virtue as if death had already seized him by the hair." (Hitopadesha).&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-v.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. CHAPTER V">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. CHAPTER V
+</div>
+</div>
+</a>
+<a href="book-iii-therapeutics.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. BOOK III. THERAPEUTICS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. BOOK III. THERAPEUTICS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

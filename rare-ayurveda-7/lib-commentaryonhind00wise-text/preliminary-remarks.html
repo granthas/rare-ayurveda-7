@@ -1,0 +1,514 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-commentaryonhind00wise-text/preliminary-remarks.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="commentary-on-the-hindu-system-of-medicine.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e8ec730c0f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>PRELIMINARY REMARKS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#preliminary-remarks_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+PRELIMINARY REMARKS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Commentary on the Hindu System of Medicine (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+PRELIMINARY REMARKS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="preliminary-remarks.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+PRELIMINARY REMARKS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#preliminary-remarks_1" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY REMARKS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="commentary-on-the-hindu-system-of-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. COMMENTARY ON THE HINDU SYSTEM OF MEDICINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii-therapeutics.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK III. THERAPEUTICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BOOK IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#preliminary-remarks_1" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY REMARKS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="preliminary-remarks">PRELIMINARY REMARKS<a class="headerlink" href="#preliminary-remarks" title="Permanent link">&para;</a></h1>
+<h2 id="preliminary-remarks_1">PRELIMINARY REMARKS<a class="headerlink" href="#preliminary-remarks_1" title="Permanent link">&para;</a></h2>
+<p>In every country individuals are to be found who occupy themselves in endeavours to discover the means of alleviating pain, and of curing diseases. In Europe especially, the different countries were so connected together as to enable the physician to profit by the discoveries of his neighbours, and the historian to trace the progress of the sciences among the various races of mankind from the Indus to the Atlantic, and from the time when medicine emerged from the obscurity of ancient fable to the present age. During this long period we know the individuals and the people who have added to our medical knowledge, and can prove that all these different systems have a common source; being originally derived from the family of Hippocrates. Those distinguished benefactors of mankind first explained the nature and treatment of diseases, and reduced to theory the various phenomena of the human</p>
+<p>The Grecian Philosophers were assisted by the body. Egyptian sages, who appear to have obtained much of their knowledge from some mysterious nation of the east. Egypt, after having had her institutions destroyed by the sword of the conqueror, became the seat of Grecian learning; which was afterwards transferred to the east, where under the fostering care of the Caliphs of Bagdad medicine was cultivated with diligence and success. It received still farther additions from the east; and thus improved it was conveyed by the Muhammadan conquerors into Spain. From thence it was communicated to other parts of Europe; where it has exercised the genius of many great men, with so much advantage to suffering humanity. Among the sacred records of the Hindus there is a system of medicine, prepared at a very early period, that appears to form no part of the medical science, and is not supposed to have enlightened the other nations of the earth : a system for which the Hindus claim an antiquity far beyond the period to which the history of the heroic age is supposed to extend. The following commentary is intended to describe the Hindu science of medicine. Insulated in their position, and residing in a rich and fruitful country, the Hindus appear to have been satisfied with the knowledge and power which they had acquired at a very early period, and affectionately attached to their own country, they retained for ages their own opinions and practices, amidst various revolutions. Their country was repeatedly overrun by the Muhammadans, who destroyed and persecuted them with the most relentless cruelty, without making any impression on their religious belief, or diminishing the respect and veneration which they bore to their sacred records. Freed for a time from their persecutors, their luxuriant country quickly resumed its former fruitfulness; and the intelligent and industrious inhabitants, under peaceful and sagacious princes, who promoted the happiness of their subjects rather than increased their own power by conquest, were soon restored to their former prosperity. The description of the medical profession by a people, so remarkable for the early period at which they reached an advanced state of power and learning, must be interesting, as it will enable us to trace the extent and modifications of civilization in a nation unconnected with any other, and instructive as pointing out the means by which such an advancement in the social state was accomplished. In tracing the progress of Philosophy among such a people, it is necessary to observe, that human nature exhibits a general resemblance among all nations; while the absence of absolute identity, is accounted for by the influence of climate, habits, customs, and political state. Hence there exists a certain resemblance in the general speculations of different nations, which, however erroneous in many respects, must be acknowledged to have some foundation as regards the facts upon which they are based. This will be pointed out in the following work, and will be of use as defining, with more exactness, particular opinions. Doubtful facts in medicine may thus be illustrated and established, and distant analogies between tenets detected, which will corroborate the testimony of history, and lead us to compare those first principles, upon which systems are founded. With this intention I propose, in the following work, to follow the classification pursued by the Hindus, in some of their minor particulars, and shall add as much of their reasoning on facts, as will enable the reader to understand their system; but, in order that the value of these ancient records may be better appreciated, I have reduced the medical knowledge of the ancient Hindus to what I suppose to be, the order best adapted for exhibiting its real value. In a second part, it is my intention to trace the decline of the medical profession in India, and the best means of removing the state of ignorance, which now prevails over the whole of Hindustán. This work has grown upon me imperceptibly. Interested in the History of the medical science, for a number of years I had employed my leisure in noting the development of systems in different schools and nations, and was induced at an early period of my residence in Bengal, to examine the Hindu medical Shástras. I translated and compared what I considered the most valuable parts of different manuscripts, when I found that my materials had accumulated so much, that they were too bulky for my original purpose; it then occurred to me that the following commentary might be worthy of being published separately, as containing interesting information, which had not hitherto been placed before the public. An accomplished scholar had indeed given an interesting account of Hindu opinions regarding certain diseases ;* a persevering traveller had afforded a sketch of certain opinions contained in the Hindu medical Shástras, as translated into the Tibetan language ;† an antiquarian, and a distinguished physician had given some of their peculiar opinions, as found in the medical works of the south of India; ‡ and an able lecturer had combined all this information with im- * Professor Wilson, Tran. Med. and Phy. Society Calcutta, vol. 1, Oriental Magazine for March, 1823. + Mr. A. Soma de Köros, Journal Asiatic Society, Calcutta; No. 37, January, 1835. ‡ Dr. Heyne's Tracts on India, and Ainslie's Materia Medica Indica, Lond.-ED. portant additions of his own ;* but a comprehensive view of their system of medicine, which it is the intention of the present work to supply, is still wanting to complete our information on the subject. While other branches of Hindu philosophy have been made the frequent subject of discussion, and much that is curious and important has been discovered by European philosophers, it is remarkable into what neglect the medical Shástras have fallen; from the contempt with which the conquerors of Hindustán regarded the scientific knowledge of the Hindus. This explains, why their system of medicine was despised, and their works neglected, and forgotten. When the English student directed his attention to the Sanskrit language, he seldom extended his examination to the medical Shástras, with which the bráhmans were rarely conversant; and when he did study the subject, it was in a cursory manner, and he in general was incompetent to judge of the real value of such professional works. Under such circumstances Sir William Jones asserts, "that there is no evidence that in any language of Asia there exists one original treatise on medicine considered as science." " Even Medicine and Surgery," says Mill, "to the cultivation of which so obvious and powerful an interest invites, have scarcely, beyond the degree of most uncultivated tribes, attracted the rude understandings of the Hindus." The following Commentary on the most ancient records of the Hindu medicine will sufficiently refute such opinions; and will at the same time prove, that these works contain much that is interesting and instructive. Another cause, which produced the neglect of the Hindu Medical Science on the part of the Muhammadan conquerors of Hindustán, is that they were so prepossessed in favor of their own system of medicine, as to have little respect for that of a vanquished people. More lately, the diffusion of the European system of medicine operated as a discouragement to the study of the Sanskrit works; and the prejudice against the national system grew stronger, as the ancient Medical Works became more inaccessible from their rarity, and imperfect copies were substituted, as the ignorance of</p>
+<p>* Royle on the antiquity of Hindu medicine, 1838. the people increased. The expense of drugs was also considerable, and the difficulty of procuring them genuine became greater, as they were less sought after and appreciated, which led to the introduction of inferior substitutes. Thus confidence in these medical prescriptions diminished still more; and the consequence of such neglect was, to increase the prejudice against the ancient science even among the Hindus, and to lead to the substitution of superstition and quackery. The system of Bhutaredya, which included the offering up of certain prayers and incantations, was introduced; as well as the worshipping of village gods, for the cure of diseases, as proper medical assistance became more difficult, to meet the pressing wants of the people. The native practice of medicine may now be said to be in this lamentable state of depression over all Hindustán; but, it was far otherwise, as cultivated by the ancient Hindus. A very few practitioners may still be found in the neighbourhood of cities, in the service of rich individuals in whose families the ancient treatises of their forefathers are studied, and transmitted from generation to generation. I have had the happiness of knowing such a family of hereditary physicians, rich, independent, and much respected.*</p>
+<p>Among such, the ancient Medical Works are so highly valued; that the influence of station, rank, and money, will often be ineffectually exerted in procuring these manuscripts. some cases, it is even difficult to obtain permission to copy such works, at the owner's house; from a belief that all the good to be derived from their possession, which God had bestowed on the individual and his family, would vanish on the work being sold, or even the precepts communicated to unauthorized individuals. The climate, and the materials of which these ancient Works are composed, render them very liable to be destroyed. Some are already lost, and the difficulty of procuring correct copies of the remainder, is yearly increasing. Under these circumstances, it is believed that the following Commentary will be considered interesting, as embody- * After some enquiry I find there are not more than four or five persons, in this part of India, who are acquainted with the Hindu Medical Shástras. ing all that is considered worthy of preservation in the ancient Hindu medical writings. These treatises appear to have been prepared at a very early date. In order to investigate this very important fact, it will be necessary to make a few remarks on the history, literature, chronology, and sciences of the Hindus; which are all so combined with each other, and interwoven with their theology, as to require elucidation, before the originality of their medical system can be proved, some of their theoritical notions understood, and the probable age determined, in which the medical writings were prepared. 1st. History. That portion of the Caucasian race of mankind, which inhabited the fertile plains south of the lofty range of mountains extending eastward from the Caspian Sea, and forming the northern boundary of modern Hindustán, was probably the original stock of the Hindu nation ;--- a nation which from the most ancient testimony, as well as from the character of its social institutions, is considered to have been coeval with the first formation of men into social communities. These early inhabitants of the world increased so rapidly in number and power, that at the æra of the building of Babel, they are described as "journeying from the East;" and, as resolving, on their arrival in the land of Shinar, to build " a city and tower, whose top may reach into heaven." From them, and from his great progenitor, Shem, Abraham probably obtained all the learning then known. It was the knowledge acquired by the privileged class of brahmans, and the habits of industry of the other classes, joined to their skill in adding to the comforts and elegancies of life, that explained the power and riches of these eastern nations at that remote period, and which caused them to be regarded as proverbially possessed of the "wisdom of the East," (1 Kings ch. iv., v. 30.) Little, however, was known of the Hindu nation previous to the conquest of Alexander. That great monarch carried his arms beyond the Indus; and one of his successors, Seleucus Nicator, advanced as far as the Ganges. It is interesting to note the language of the historian of the Macedonian hero. After his victory over Porus, Alexander, in his harangue to his troops, assures them, "that they were now going to enter those famous countries so abundant in riches, that even what they had found and seen in Persia would appear as nothing in comparison to them." (Quintus Curtius, lib. x., ch. 1.) Herodotus, Diodorus, and Arrian, describe the strength of the Hindu armies, the number of their warchariots, the excellence of their arms and appointments, and the strength of their fortresses; and Strabo and Plutarch agree with them in asserting the high state of civilization to which India had then attained; and that it was full of large and rich cities, had roads with mile-stones, and inns for the accommodation of travellers, and carried on a considerable trade with their neighbours. A people, who had distinguished themselves at such an early age, by their power and riches, as well as by their successful cultivation of the sciences, may be supposed to have studied with much care the means of succouring the wounded and maimed, of alleviating pain, and curing diseases. The Hindu history of medicine proves this to have been the case; for one of the fourteen ratnas, or precious objects, which their gods are believed to have produced by churning the ocean, was a learned physician. This proves of what importance they considered the healing art, and accords with the opinion of the best informed of the ancients. Arrian informs us, that, in the expedition of Alexander to India, "the Grecian physicians found no remedy against the bites of snakes; but the Indians cured those who happened to fall under that misfortune." "For this reason," Nearchus tells us, " Alexander, having all the most skilful Indians about his person, caused proclamation to be made throughout the camp, that whoever might be bitten by one of these snakes should forthwith repair to the royal pavilion to be cured. These physicians are also said to have made other cures ; but, as the inhabitants have a very temperate climate, they are not subject to many varieties of disease. However, if any among them feel themselves much indisposed, they apply to their Sophists (brahmans), who, by wonderful, and even more than human means, cure whatever will admit of it."* 2d. Literature. The Sanskrit language, so majestic, so richly reflected, and so ancient, is still viewed as the na- * Arrian's Indian History, Edited by Mr. Brooke, Lond. 1729, vol. ii. ch. 15, p. 232. tional language, not only from its being that in which the oldest works in Indian literature are composed, but also as it was at one time the language of a considerable part of India, especially of those regions near the Ganges, as the Province of Bahar, in which were laid the scenes of many of the most ancient Indian poems. The early period at which Sanskrit was cultivated, and the success with which the study was attended, prove the great capacity of those who made it the object of pursuit. In some cases, it seems to have been blended with other languages, and in others it probably absorbed the dialects of the aborigines. Its analogy to the languages with which scholars are familiar, and its connection with the local religion, arts, and sciences, like those of Greece and Rome, render the study exceedingly interesting, and excite a desire to become acquainted with its literary remains, containing as they do memorials of an ancient theology, of poetry, science, and philosophy, which have exerted an influence over the most distinguished nations of antiquity, and to which even Europe is indebted for the rudiments of her learning. 3d. Chronology. The Hindus divide their Chronology into four ages (yugs). The three first were probably fanciful. During each of these ages, mankind was supposed to have lost a part equal to one fourth of truth and moral rectitude, until the last, or wicked age (kali yug), in which man becomes wholly depraved and sinful. It is probable that the second age (dwapar yug), is the renovated world, described by Moses, in which we find a chaos, or the wreck of a former world, upon the surface of which moved the Spirit of God. The Swáyambhara, Adimo, or Adom, was the man-woman of the Hindus; who was separated into a male and female, like our first parents, and became the first progenitors of mankind. both accounts, the life of man extended to one thousand years ;* and the days of their gods were as a thousand years of mortals, to which St. Peter seems afterwards to allude.+ The Hindus pretend that the present age, or kali yug, began in the year B. C. 3101; or with the entrance of the sun into the sign Aswin, the first of the 27 Nakshatras, or man-<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup> sions of the fixed lunar zodiac. This is now considered to be merely an assumed era. According to Menu, Noah lived in the third or in the beginning of the fourth yuga, when the age of man was fixed at one hundred years. The long interval that intervened before oral traditions were recorded in written characters, and the advancement which such a step proved, accounts for the pride which marked these first efforts of genius; and the superiority which such a knowledge indicates, explains the authority which the Bráhmans usurped. As these sages were occupied in the investigation of the operations of nature, they soon acquired great authority from their being likewise employed in the service of the divinity, to whom they were regarded as allied in friendship, and from whom they were supposed to have derived their accurate knowledge. This is said to be so extensive that their geometry, arithmetic, and astronomy, " surpassed that of Ptolemy; their music that of Phythagoras; their mechanics that of Archimedes; their theology that of Plato; and their logic that of Aristotle." In proof of the early and high civilization of the Indians, Colonel Call, chief engineer at Madras, states as follows : " It may safely be pronounced that no part of the world has more marks of antiquity for arts, sciences, and civilization, than the peninsula of India, from the Ganges to Cape Comorin. I think the carvings on some of the Pagodas and Choultries, as well as the grandeur of the work, exceeds any thing executed now-a-days, not only for the delicacy of the chisel, but the expense of construction, considering, in many instances, to what distances the component parts were carried, and to what heights raised."* Nor do the Hindus appear to have derived their knowledge from any of their neighbours. The Greeks were the only people from whom they could have borrowed their information; but, besides the distance, and the absence of frequent communication between the two countries, the Hindus were naturally so averse to travelling, and so little desirous of intercourse with foreigners, their having borrowed their literature seems to stand on an exceedingly slender basis. 4th. Sciences .- The knowledge the Hindus possessed of medicine, as well as of the other sciences, may, therefore,<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">2</a></sup> be considered as forming a criterion by which we may judge of their pretensions to originality. The date of their astronomical tables cannot now be determined, but their accuracy is unquestionable. According to their astronomy the Zodiac was divided into twenty-seven constellations; the ecliptic into signs, degrees, and minutes; the planes of the sun and moon, the length of the solar year, the accelerated motion of the moon, the inequality of the precession of the equinoxes, &amp;c. was probably obtained by the Europeans from the Hindus, and formed the foundation of the astronomical knowledge, which was improved and extended by the genius of the west. The Hindu notions of Philosophy are likewise original, and as they explain some of their opinions regarding the physiology of the body, or microcosm, I shall add a few remarks on this curious subject. According to the Hindu philosophers space was first created by Brahma,* in which the five elements of the material world (ether, air, fire, water, and earth), + were confusedly mingled together. He separated them, and assigned to each its proper place, for the performance of its office. He first separated the subtile ether, which has the quality of conveying sound, from which was derived the pure and potent air, a vehicle of scents, and endowed it with the quality of touch and sound; from ether proceeded light or fire, making objects visible, dispelling gloom, and had the qualities of figure, touch, and sound. From light proceeded water, with the quality of touch, sound, colour, and taste; and from water was deposited earth, with the qualities of touch, sound, colour, taste, and smell. each of the elements of organs was contained more or less of the qualities of happiness, action, and inertness. From satwa-gun, the first quality in space, arose the power of hearing, in which organ is contained much of the element of pure ether, and in this manner the perception of sound is conveyed to the soul by means of the mind ; air, in like man- * Brahma (ব্যু, the Great God; Paramátmá (পর্যায়া), the Supreme Being; Pradhána (প্রধান), Nature; Irshwara (লখর), the Supreme Ruler of the Universe. + See page 30. ner, conveys the sense of touch or feeling through the skin; fire, sight through the eye; water, taste through the tongue; and earth, smelling through the nose to the soul.</p>
+<p>The whole of these five elements, and their functions, give birth to the power of thought and decision. From the second, or active quality (Raja-gun) in space, arose speech; from the same quality in air, arose the power of the hands; in light, that of the feet; in water, that of generation; and, in matter, that of expulsion. The five senses, the five organs of action, the heart, which comprises sense and action with mind, are animated by the soul from the embryo state. The soul desires knowledge, and, through the channel of the mind, acts on vision, and produces the perception of visible objects; through the ear, the perception of sound; through the skin, touch, &amp;c. It invigorates the five active members, the five perceptive members, five elements, &amp;c. It is pure, beholds everything as an indifferent spectator, while united with matter; in the same way as the eye is affected by light, the pot of water by the fire, iron by the magnet, fire by fuel, the shadow by the substance, the arrow by the string of the bow, so does the Divine particle act through the material organic world. The soul, when it exists in the body, has the qualities of piety, morality, and justice,-of happiness and misery,-of continence and lust,-of anger, folly, arrogance, avarice, and ignorance,-of energy, breathing, dejections, will, and understanding,-of mental judgment, memory, knowledge, effort, and sensibility. The combination of the soul and body gives rise to the different dispositions of persons, which are derived from Prikrití, or Nature. 1st. A happy disposition (Satwa-gun)* is said to be derived from Vishnu.† If, in excess, it affords light, and produces knowledge and happiness, the person avoids bad, and strives to perform good actions; he has patience; is a lover of truth, holiness, faith, knowledge, and understanding; has no bad desire ; possesses a good memory ; is charitable, just, firm,</p>
+<p>* From Satwa, good, and gun, a quality.</p>
+<p>+ From Vish, to overspread. and is devoid of anger; is contented, and without avarice hence, when "gyáni" (from gyán, wisdom) appears at all the gates of the body, it indicates that Satwa-gun predominates within. When such a person dies, his soul is conveyed to the regions of those immaculate beings who are acquainted with the Most High. He becomes a Deva. 2d. An active disposition (Raja-gun)* proceeds from Brahma, and signifies desire, the love of gain, industry, and commencement of works : and produces unhappiness when</p>
+<p>Such a person is miserable, inquiet, unforgiving, in excess. and pervaricating. He has no mercy; is haughty, proud, lascivious, intemperate, passionate, changeable, and covetous. When a person with such a disposition dies, his soul re-animates another body of a different and inferior nature. 3d. When an inert or wicked disposition (Tama-gun) + is in excess, it proceeds from Siva; and is indicated by a want of energy and love of retirement, secrecy, and distraction of thought; he neither believes in God nor in another state of existence; he is a great sinner; is without understanding or knowledge, so as to be unable to take care of his wealth; and is sensual, slothful, procrastinating, and stupid. When such a person dies, his soul is conceived again in the womb of irrational animals. Each of these dispositions confine the incorruptible spirit of the body. The Satwa-gun, being pure, clear, and free from defects, inspires the soul with sweet and pleasant consequences-the fruit of wisdom. The Raja-gun is of a passive nature, arising from the effects of worldly desire, and imprisons the soul with the sense of sloth, intoxication, and the feelings produced by action. The Tama-gun, being the offspring of ignorance, is the confounder of all the faculties of the mind. As one or other of these qualities predominates so will the character of the individual be formed. The harmonious action of the five elements and their qualities constitutes health; and the increase or diminution of one or more of the humors, formed from the elements, produces disease. To reduce these humors when superabundant, and increase them when wanting, were the principles upon which<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">3</a></sup> their system of cure was based. To accomplish these objects a strict regimen was enforced, and certain articles of food and particular medicines were prescribed to increase or diminish these elements according as they were supposed to have deviated from the healthy proportion.*</p>
+<p>Another peculiarity of the Hindu belief is the supposed separation of the human race into four classes in order that they might be multiplied. Each of these classes has different qualities, distinctions, and occupations.</p>
+<p>1st CLASS .- The Bráhmans, the emblems of wisdom, proceeded from Brahma's mouth; and their occupation is to pray, to read, and to instruct.</p>
+<p>2nd CLASS .- The Khetriya, the emblem of strength, came from his arms; and they are destined to hold the land, to defend, and to govern. 3rd CLASS .- The Baishya (or epitome of nourishment) are sprung from Brahma's navel; and their province is to cultivate the land, to traffic; and, by these means to provide man, in the social state, with the necessaries of life. 4th CLASS.—The Sudra, the emblem of subjection, proceeded from Brahma's feet; and are intended to labour, to serve, to travel, &amp;c. As the Bráhmans were allowed to marry into the other classes, there were, at an early period, other distinctions to be made. The offspring of the Bráhman with the daughter of a Baishya, was called Ambasta, or, more commonly, Baidya; and it is stated in Menu, that their profession is Medicine. The early age at which this division of the Hindu nation into castes took place, each of which was devoted to a particular branch of the useful or ornamental arts, rapidly accelerated the advancement of knowledge. It enabled this people to accumulate the experience of generations, and to acquire a * "There is a class of physicians," according to Megasthenes, " among the Germanes (Bráhmans) who rely most on diet and regimen, degree of expertness, and to develope an extent of ingenuity, that, even in the present advanced state of the arts in Europe, has scarcely been equalled. The distinctions of sects likewise enabled the nation to set apart the most distinguished class, in order that they might devote themselves to the acquisition of knowledge; and the Bráhmans thus became, like the Druids and Monks of Europe, at a much later period, the great improvers, and, by their skill and enterprise, taught the nation how much happiness and comfort might be extracted from the rich resources of nature.</p>
+<p>The knowledge of a remedy to assuage pain, or of a principle in the prevention or cure of a disease, was too important a discovery not to be recorded; and the physicians were so sensible of the vast importance of such knowledge, as to seek not only to retain them in their families but likewise to test their accuracy, and to modify and extend them according to their own experience. The difficulties of the subject, and the importance of health, while these induced the Hindu sages to accumulate observations, must have proved to them the weakness of their unassisted faculties, and their ignorance of the operations of nature, which led them to call in the assistance of their gods either as practitioners, or as counsellors.* The following are the names of Hindu gods, who were supposed to possess a knowledge of the medical profession.</p>
+<p>Brahma, the creator, or creative principle.</p>
+<p>Siva, the destroyer, or destroying principle.</p>
+<p>Indra, the king of heaven.</p>
+<p>Surya, the god of the sun.</p>
+<p>Dhanwantari, the great physician, king of Benares.</p>
+<p>Ashwinikumaras, the twin physicians of the gods.</p>
+<p>Daka, the Prajápati. Rishis-Obree.</p>
+<p>Baradása.</p>
+<p>Parásara.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">4</a></sup></p>
+<p>No goddess of medicine is represented as having flourished until at a late period, when the small-pox made its appearance and committed great ravages in Hindustán.</p>
+<p>Particular gods are supposed to superintend different parts of the body, and it is to them that prayers are offered up before operations are performed or medicines exhibited.</p>
+<p>The following are the chief of their gods</p>
+<p>Ungi, fire, superintends the tongue.</p>
+<p>Báyu, air, .....</p>
+<p>life.</p>
+<p>Indra, firmament,....</p>
+<p>strength.</p>
+<p>Baruna, water, .....</p>
+<p>understanding.</p>
+<p>Surya, sun, .....</p>
+<p>sight.</p>
+<p>Chandra, moon, ....</p>
+<p>understanding</p>
+<p>Vishnu, preserver,....</p>
+<p>courage.</p>
+<p>Brahma, creator, ....</p>
+<p>soul.</p>
+<p>Samudra, ocean, ....</p>
+<p>navel.</p>
+<p>Dhruba, stars, .....</p>
+<p>eyebrows.</p>
+<p>These are the chief, although all the gods have particular duties assigned to them to answer particular ends, and are accordingly propitiated in their several characters. These deities were supposed, at different periods, to have taken compassion on the sufferings of their weak and erring creatures on earth, and communicated to a few favored mortals, the means of preventing and curing diseases.</p>
+<p>The following are the principal medical works that were thus imparted to the Hindus 1. The Ayur Veda is the most ancient system of medicine, and is of the highest authority. The age in which it was written is not known, and fragments only of the MS. are now procurable. From the terseness of the descriptions, there is said to have been considerable difficulty in understanding it, and many commentaries were written on the subject, and it is to them alone we have to refer. In the first part of the following work I have given an account of this curious Veda, which is said to have been prepared by Brahma in the Satya Yug. 2. The second work, called A'yugranta, is said to have been written by Siva in the Tretá Yuga. Part of this work is said to be recorded in some of the Tantras. 3. The nature of medicines and diseases is treated of in some of the Puránas, particularly in the Ugní Purán. These works were prepared by Deities and Rishis, and some of them are still procurable. 4. We find the names of the following authors in the Mahábhárata;* they are said to have flourished under Yudhisthira, in the beginning of the Kali Yuga.</p>
+<p>Name of the Work.</p>
+<p>Author's Name.</p>
+<p>Supposed to be irre-</p>
+<p>Found.</p>
+<p>coverable.</p>
+<p>Atri Sangitá ..... Atrya Ugni Besa .....</p>
+<p>Charaka Charaka....</p>
+<p>..... Bhila Tantra.</p>
+<p>..... Jutukarna Tantra. Jatukarna</p>
+<p>Parásara Sangitá. Parásara.....</p>
+<p>Hárita Sangitá..... Hárita<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">5</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">6</a></sup></p>
+<p>Chakradatta,</p>
+<p>Drabyaguna, a commentary on the last work.</p>
+<p>Mádhaba Nidána, a system of Nosology.</p>
+<p>Bangaja Ratnábali, a system of Pharmacy.</p>
+<p>Rasa Ratnákar, treats of metallic preparations.</p>
+<p>Rasendrachintámani,</p>
+<p>Rasendrakalpadruma,</p>
+<p>Madhumati, a system of Medicine.* The names of Dhanwantari, who is also called the King of Benares (Kásí Rájá) or Debadása, is found stated with those of Charaka and Sushruta in poems written in the time of Nala Rájá. These poems are allowed, from internal evidences, to be of great antiquity. In Charaka the names of the Munist appear to have flourished before mythology was introduced into the Hindu system of religion; as these names have no connection with the names of their gods, who were afterwards most probably introduced by degrees, as the various objects and operations of nature were deified and named by their votaries. Professor Wilson supposed‡ “that from the Charaka and Sushruta being mentioned in the Puránas, the ninth or tenth century is the most modern limit of our conjecture; while the style of the authors, as well as their having become the heroes of fable, indicate a long anterior date. One commentary on the text of Sushruta, made by Ubhalta, a Cashmerian, is probably as old as the twelfth or thirteenth century, and his comment, it is known, was preceded by others." Dr. Royle, in his "Essay on the Antiquity of Indian Medical Science," has cited passages from the Latin translations of Avicenna, Rhazes, and Serapion, in which the Charaka is mentioned. Professor Wilson is of opinion, that the Arabians of the eighth century cultivated the Hindu Works on Medicine before those of the Greeks; and that the Charaka, the Sushruta, and the treatise called Nidána, &amp;c., were translated and studied by the Arabians in the days of Harun and Mansur (A. D. 773), either from the<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">7</a></sup> originals, or more probably from translations made at a still earlier period into the language of Persia.* Others suppose that the Vedas were compiled in the fourteenth century before Christ+ (see Asiatic Researches, vol. viii. p. 489), and the Ayar Veda supplement added probably some centuries afterwards, about the time of Menu's code of laws (B. C. 900?). This remarkable code appears to have been written at a time when the prejudices of caste, &amp;c. did not exist; and when looking at the Sun or stroking a cow were sufficient to purify a person who had touched a human bone. As the result of the above remarks it appears that at a very early age the Hindus had made much greater advances in civilization, and the arts and sciences than any other ancient people; and while the nations of the west have been slowly advancing in civilization during the last two thousand years, the Hindus, by the depressing influence of foreign subjugation, are at present in a lower social condition than they appear to have been in, three centuries before the Christian era. It was most probably at this early period that they studied the healing art with such success as to enable them to produce systematic works on medicine, derived from that source of knowledge which the prejudice of mankind is so much opposed to. Sushruta informs us that a learned physician must combine a knowledge of books, or theoretical knowledge with dissection of the human body, and practice. This explains why the ancient system of Hindu medicine was so complete in all its parts, and so permanent in its influence and warrants the inference that several centuries were required to form it.† In comparing these Medical Works, and compiling the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">8</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">9</a></sup> following Commentaries, I have rejected some portions as worthless, while I retained all such parts as appeared peculiar in theory, or important in practice. I have sometimes been obliged to restore passages altered by the carelessness or ignorance of compilers, or of commentators. It is probable other portions might have been omitted or enlarged with advantage; I believe, however, it will be found, that I have erred more frequently in the latter than in the former particular. For arriving at the true meaning of words and expressions, I have had the assistance of able Pandits, of these I must particularly mention the assistance I have derived from Abhaycharan Tarkapanchánan, now superintendent of the Bengálí department of the College of Muhammad Mohsem, Hoogly, and of Madhusudan Gupta, Lecturer of Anatomy to the Medical College, Calcutta, whose accurate knowledge of the medical shástras is combined with an extensive knowledge of the sciences of Europe. To the general reader I beg leave to state, that I have embodied what I conceived to be important and curious in these most ancient records of medicine; and I trust that the publication will be of use in removing that blind reverence which an imperfect knowledge of the Medical Shástras is so liable to engender among the Native physicians. and which has operated most perniciously in retarding the advancement of knowledge; while at the same time it will assist in giving the proper degree of credit to the ancient Hindu philosophers. An examination of their works will convey an idea of the extent and accuracy of the knowledge of the ancient Hindus, and will enable the physician to compare it with that of Europe, amongst its ancient inhabitants, as well as the moderns. As utility is the principal object of this compilation, I have added such remarks, as appeared to me important in illustrating the history of certain diseases, such as syphilis, small-pox, &amp;c. The orthography and pronunciation of the Sanskrit proper names will be sufficiently correct if attention be paid to the following rules :--- 1st. The consonants to be pronounced as in English, 2nd. The vowels as in the Italian language. The long vowels will be distinguished by the following marks:</p>
+<p>á is to be sounded like a in papa.</p>
+<p>ay in say.</p>
+<p>ee in see.</p>
+<p>o in so.</p>
+<p>oo in too. I regret to find many errors in the orthography of names, and in one or two places the opinions of the Moderns have been stated with those of the Ancients. These errors would not have occurred had I not been obliged, on account of ill health, to leave India; and had I not on my return to this country, been stationed at a distance from Calcutta, as the work passed through the press. I feel most grateful to those friends who kindly, and ably, assisted me in the emergency. Dacca, 20th September, 1845.</p>
+<p><em>Scan pages 13–32 of the <a href="https://archive.org/details/commentaryonhind00wise">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>Methusalem died at the age of nine hundred and sixty-nine years. † See his Second General Epistle, ch. iii. v. 8.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Philosophical Transactions, vol. lxii. p. 354.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>From Raja, to desire, and gun, quality. † From Tama, darkness, and gun, quality. and next on external applications, having a great distrust of the effects of more powerful modes of treatment. They are also said at that early period (about A. D. 300) to have employed charms in aid of their medicines." (Strabo, lib. xv.)&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>"This was more natural from their believing that sickness was a proof of guilt of the person in the present or in a former state of existence; so that even in the time of Alexander it was considered disgraceful for the holy sophists (brahmans) to be sick; and they put an end to themselves when they fell into that calamity." (Strabo, lib. xv.)&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Kárparí .....</p>
+<p>Kárparí Tantra. Dhanwantari ....</p>
+<p>Sushruta ..... Sushruta..... These works are supposed to have been prepared by different Munis, on the plan in a great measure of the original Ayur Veda. The anatomical part appears to have been prepared from actual dissection. The following is a list of the principal medical works which are now found in Hindustán, after the great works of Charaka and Sushruta.</p>
+<p>They are arranged in the probable order in which they were prepared :---</p>
+<p>Aupadhanaha, a system of Surgery.</p>
+<p>Aurabhra,</p>
+<p>Bhila Tantra, a system of Medicine.</p>
+<p>Jatukarna Sangitá,</p>
+<p>Parásara.</p>
+<p>Hárita,</p>
+<p>Bhágavata,</p>
+<p>Bháva-prakása,</p>
+<p>Todrananda,</p>
+<p>Chakradatta,</p>
+<p>Prachararantabali,</p>
+<p>Sarangadhara,&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Written, according to Bently, A. D. 600?&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>See also Sir Whitelaw Ainslie's Materia Indica, vol. ii. p. 491. A See Note on Mill's History of India, vol. ii. p. 232. ‡ See Sir W. Jones' preface; and Mountstuart Elphinstone's History of India, vol. i. p. 427 et seq.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>See the Remarks by Professor Wilson on the Indian Physicians at the Court of Bagdad; by Rev. W. Cureton.-Journal of the R. A. Society, vol. vi. p. 105.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Mr. Colebrooke arrived at this conclusion from a passage from the Jyotish of one of the Vedas, when the northern Solstitial point is reckoned to be in the middle of Aslesha and the southern at the beginning of Sravishtha, or Dhanishtha; and then declares what he had elsewhere shown that "such was the situation of those cardinal points in the Fourteenth Century before the Christian era," † See Professor Wilson's Note on Mill's History of India, vol. ii. p. 232.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="commentary-on-the-hindu-system-of-medicine.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. COMMENTARY ON THE HINDU SYSTEM OF MEDICINE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. COMMENTARY ON THE HINDU SYSTEM OF MEDICINE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
